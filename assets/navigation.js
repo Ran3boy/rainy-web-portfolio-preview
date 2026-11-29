@@ -1,4 +1,66 @@
 (() => {
+  const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+  document.documentElement.classList.add("has-anchor-scroll");
+  let anchorFrame = 0;
+  function cancelAnchorScroll() {
+    cancelAnimationFrame(anchorFrame);
+    anchorFrame = 0;
+  }
+  function focusAnchor(target) {
+    if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+      target.tabIndex = -1;
+      target.addEventListener("blur", () => target.removeAttribute("tabindex"), { once: true });
+    }
+    target.focus({ preventScroll: true });
+  }
+  function navigateToAnchor(target, hash) {
+    cancelAnchorScroll();
+    const startX = scrollX;
+    const startY = scrollY;
+    if (hash === location.hash) {
+      target.scrollIntoView({ block: "start", inline: "nearest", behavior: "instant" });
+    } else {
+      // Let fragment navigation set the URL and history and resolve scroll margins.
+      location.hash = hash;
+    }
+    focusAnchor(target);
+    const deltaX = scrollX - startX;
+    const deltaY = scrollY - startY;
+    const distance = Math.hypot(deltaX, deltaY);
+    if (reducedMotion.matches || distance < 2) return;
+
+    // Restore the old position in the same frame, then travel to the native landing point.
+    scrollTo({ left: startX, top: startY, behavior: "instant" });
+    const duration = Math.min(380, 140 + 6 * Math.sqrt(distance));
+    const started = performance.now();
+    function advance(time) {
+      const progress = Math.min((time - started) / duration, 1);
+      const eased = 1 - (1 - progress) ** 3;
+      scrollTo({ left: startX + deltaX * eased, top: startY + deltaY * eased, behavior: "instant" });
+      anchorFrame = progress < 1 ? requestAnimationFrame(advance) : 0;
+    }
+    anchorFrame = requestAnimationFrame(advance);
+  }
+
+  for (const type of ["wheel", "pointerdown", "keydown", "popstate"])
+    window.addEventListener(type, cancelAnchorScroll, { passive: true });
+  reducedMotion.addEventListener("change", cancelAnchorScroll);
+
+  window.addEventListener("click", event => {
+    if (event.defaultPrevented || event.button !== 0 ||
+        event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    const link = event.target.closest?.("a[href]");
+    if (!link?.hash || (link.target && link.target !== "_self") || link.hasAttribute("download") ||
+        link.matches(".skip-link-2, [data-enquire]") ||
+        link.href.split("#")[0] !== location.href.split("#")[0]) return;
+    const target = document.getElementById(link.hash.slice(1));
+    if (!target?.getClientRects().length) return;
+    link.closest("#rw-finder")?.addEventListener("close", () => focusAnchor(target), { once: true });
+    if (reducedMotion.matches) return;
+    event.preventDefault();
+    navigateToAnchor(target, link.hash);
+  });
+
   const mobile = document.querySelector(".mobile-nav-2");
   const services = document.querySelector(".nav-services-2");
   const disclosures = [mobile, services].filter(Boolean);
@@ -97,10 +159,11 @@
       const section = document.getElementById(result.hash.slice(1));
       if (section) {
         e.preventDefault();
+        const start = { left: scrollX, top: scrollY };
         dialog.addEventListener("close", () => {
-          section.setAttribute("tabindex", "-1");
-          section.focus({ preventScroll: true });
-          section.scrollIntoView({ block: "start" });
+          // Back can restore the fragment before the dialog finishes closing.
+          if (!reducedMotion.matches) scrollTo({ ...start, behavior: "instant" });
+          navigateToAnchor(section, result.hash);
         }, { once: true });
         requestClose();
         return;

@@ -98,12 +98,14 @@ for (const group of document.querySelectorAll("[data-sv-switch]")) {
     select(index);
     panels[index].scrollIntoView({block: "start", behavior: "instant"});
   });
-  // A repeated visit to the same fragment does not fire hashchange.
+  // Reveal the panel before the shared anchor navigation measures its position.
   document.addEventListener("click", event => {
     const link = event.target.closest?.("a[href]");
-    if (!link || event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-    const index = linkedPanel();
-    if (index >= 0 && link.href === location.href && panels[index].hidden) select(index);
+    if (!link || event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey ||
+        (link.target && link.target !== "_self") || link.hasAttribute("download") ||
+        link.href.split("#")[0] !== location.href.split("#")[0]) return;
+    const index = panels.findIndex(panel => "#" + panel.id === link.hash);
+    if (index >= 0 && panels[index].hidden) select(index);
   });
 }
 
