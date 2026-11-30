@@ -33,7 +33,7 @@
 }
 .sv-page .sh-inline:not(:has([aria-hidden="true"]))::after,
 .sd-order-links a:not(:has([aria-hidden="true"]))::after,
-.ed-prose section :is(p,li,dd) a::after, .hq-questions p a::after {
+.ed-prose section :is(p,li,dd) a::after {
   content: ""; display: inline-block; width: .34em; height: .34em;
   margin: 0 .14em .18em .18em; border: solid currentColor; border-width: 1.5px 1.5px 0 0;
   transform: rotate(45deg);
@@ -43,7 +43,7 @@
   background: currentColor; transform: none;
   clip-path: polygon(18% 7%, 93% 7%, 93% 82%, 78% 82%, 78% 32%, 18% 92%, 8% 82%, 68% 22%, 18% 22%);
 }
-.ed-prose section :is(p,li,dd) a, .hq-questions p a {
+.ed-prose section :is(p,li,dd) a {
   color: #efc8b0; font-weight: 600; text-decoration: none;
 }
 .ed-contents a { border-inline-start: 2px solid transparent; padding-inline-start: .45em; }
@@ -62,7 +62,7 @@
 .sv-page .sh-proof .sh-source { min-height: 38px; }
 .se-actions .rw-report-link:hover > span:first-child { text-decoration: none; }
 @media (hover:hover) {
-  .ed-prose section :is(p,li,dd) a:hover, .hq-questions p a:hover {
+  .ed-prose section :is(p,li,dd) a:hover {
     color: #fff2e8; background: #382d25; border-radius: 2px;
   }
   .sv-page .sh-proof .sh-source:hover, .ww-sources a:hover { border-color: currentColor; }
@@ -81,5 +81,5 @@
 }
 @media (forced-colors:active) {
   a[href]:focus-visible { outline: 2px solid Highlight; }
-  .ed-prose section :is(p,li,dd) a, .hq-questions p a { text-decoration: underline; }
+  .ed-prose section :is(p,li,dd) a { text-decoration: underline; }
 }

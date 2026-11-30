@@ -24,7 +24,7 @@
 .sl-scope h2 { margin-top: 14px; }
 .sl-scope dl { display: grid; gap: 32px; }
 .sl-scope dt { font-size: 22px; font-weight: 500; line-height: 1.25; margin-bottom: 9px; letter-spacing: -.03em; }
-.sl-scope dd, .sl-proof p:not(.sl-eyebrow), .sl-agreement p, .sl-questions p { color: var(--muted); font-size: 16px; line-height: 1.6; max-width: 64ch; text-wrap: pretty; }
+.sl-scope dd, .sl-proof p:not(.sl-eyebrow), .sl-agreement p { color: var(--muted); font-size: 16px; line-height: 1.6; max-width: 64ch; text-wrap: pretty; }
 .sl-proof { display: grid; grid-template-columns: minmax(0,1.35fr) minmax(0,.8fr); gap: clamp(28px,4.8vw,72px); align-items: center; margin-top: clamp(50px,7vw,100px); }
 .sl-proof-image { display: block; overflow: hidden; background: var(--surface); }
 .sl-proof-image img { display: block; width: 100%; height: auto; }
@@ -36,8 +36,7 @@
 .sl-delivery ul { list-style: none; padding: 0; display: grid; gap: 22px; }
 .sl-delivery li { font-size: clamp(19px,1.7vw,24px); line-height: 1.45; letter-spacing: -.025em; }
 .sl-agreement { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: clamp(28px,8vw,120px); padding-top: clamp(40px,5.4vw,78px); }
-.sl-agreement h2, .sl-questions h2 { font-size: clamp(24px,2.05vw,30px); margin-bottom: 14px; letter-spacing: -.035em; }
-.sl-questions { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: clamp(28px,8vw,120px); padding-top: 40px; }
+.sl-agreement h2 { font-size: clamp(24px,2.05vw,30px); margin-bottom: 14px; letter-spacing: -.035em; }
 .sl-related { padding-block: clamp(46px,5.4vw,80px) 24px; }
 .sl-related > div { display: flex; flex-wrap: wrap; gap: 10px 30px; margin-top: 12px; }
 .sl-related a { display: inline-flex; align-items: center; gap: 12px; padding-block: 12px; font-size: 16px; }
@@ -54,7 +53,7 @@
   .sl-scope, .sl-delivery-grid { grid-template-columns: minmax(0,.7fr) minmax(0,1.3fr); gap: 30px; }
 }
 @media (max-width: 600px) {
-  .sl-hero, .sl-scope, .sl-delivery-grid, .sl-proof, .sl-agreement, .sl-questions { grid-template-columns: minmax(0,1fr); gap: 28px; }
+  .sl-hero, .sl-scope, .sl-delivery-grid, .sl-proof, .sl-agreement { grid-template-columns: minmax(0,1fr); gap: 28px; }
   .sl-hero { padding-top: 24px; padding-bottom: 42px; }
   .sl-page h1 { font-size: clamp(34px,9.7vw,52px); max-width: 18ch; margin-block: 16px 20px; }
   .sl-page .sl-description { font-size: 17px; }
@@ -65,5 +64,4 @@
   .sl-scope dt { font-size: 21px; }
   .sl-page .sl-prices dd { font-size: 38px; }
   .sl-scope dl { gap: 26px; }
-  .sl-questions { padding-top: 30px; }
 }

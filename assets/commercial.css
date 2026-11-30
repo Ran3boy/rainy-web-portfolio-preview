@@ -1,2 +1,2 @@
-/* Shared heading style for the estimate and FAQ. */
-.hq-estimate h2,.hq-faq h2 { margin:0; font-weight:500; line-height:1; letter-spacing:-.058em; }
+/* Estimate heading. */
+.hq-estimate h2 { margin:0; font-weight:500; line-height:1; letter-spacing:-.058em; }

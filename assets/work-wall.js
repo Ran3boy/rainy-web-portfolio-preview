@@ -72,7 +72,7 @@
     const filters = reel.querySelector("[data-reel-filters]");
     if (filters) {
       const buttons = [...filters.querySelectorAll("[data-reel-filter]")];
-      const empty = reel.querySelector("[data-reel-empty]");
+      const emptyViews = [...reel.querySelectorAll("[data-reel-empty]")];
       const status = reel.querySelector("[data-reel-status]");
       const plurals = new Intl.PluralRules("ru");
       const cases = { one: "кейс", few: "кейса", many: "кейсов", other: "кейса" };
@@ -90,12 +90,14 @@
         const count = visibleCards.length;
         track.dataset.reelCount = String(count);
         track.hidden = count === 0;
-        empty.hidden = count > 0;
+        for (const view of emptyViews) view.hidden = count > 0 || view.dataset.reelEmpty !== key;
         destination = null;
         track.scrollTo({left: 0, behavior: "instant"});
         sync();
         if (announce) {
-          status.textContent = count ? `${count} ${cases[plurals.select(count)]}` : "В этом направлении пока нет опубликованных кейсов.";
+          status.textContent = count
+            ? `${count} ${cases[plurals.select(count)]}`
+            : emptyViews.find(view => !view.hidden)?.querySelector("p").textContent ?? "";
         }
       };
       for (const button of buttons) {

@@ -14,9 +14,9 @@
 .ca-jump { display:flex; flex-wrap:wrap; gap:12px 30px; margin-top:28px; }
 .ca-jump a { color:var(--muted); padding-block:12px; font-size:14px; }
 .ca-jump a:hover { color:var(--text); }
-.ca-offer,.ca-landing,.ca-estimate,.ca-faq { scroll-margin-top:105px; }
+.ca-offer,.ca-landing,.ca-estimate { scroll-margin-top:105px; }
 .ca-section-head { display:flex; justify-content:space-between; align-items:end; gap:42px; margin-bottom:26px; }
-.ca-section-head h2,.ca-faq > h2 { font-size:clamp(30px,3.4vw,48px); line-height:1.12; }
+.ca-section-head h2 { font-size:clamp(30px,3.4vw,48px); line-height:1.12; }
 .ca-section-head .ca-kicker { margin-bottom:15px; }
 .ca-section-head > p { max-width:41ch; font-size:16px; line-height:1.6; color:var(--muted); }
 .ca-tabs:not([hidden]) { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; }
@@ -72,17 +72,6 @@
 .ca-request h3 { font-size:18px; flex-shrink:0; }
 .ca-request ul { list-style:none; display:flex; flex-wrap:wrap; gap:8px; padding:0; }
 .ca-request li { font-size:13px; padding:9px 12px; color:var(--muted); background:var(--bg); }
-.ca-faq { display:grid; grid-template-columns:.65fr 1.35fr; gap:60px; padding-block:70px 38px; }
-.ca-main-answer { background:var(--surface); padding:28px 32px; margin-bottom:12px; }
-.ca-main-answer h3 { font-size:29px; line-height:1.2; }
-.ca-main-answer p { font-size:16px; line-height:1.65; color:var(--muted); margin-top:18px; max-width:54ch; }
-.ca-main-answer strong { color:var(--copper); font-weight:500; }
-.ca-answers details { padding:4px 0; }
-.ca-answers summary { display:flex; align-items:center; justify-content:space-between; gap:24px; padding:16px 2px; font-size:17px; cursor:pointer; list-style:none; }
-.ca-answers summary::-webkit-details-marker { display:none; }
-.ca-answers summary > span { flex-shrink:0; color:var(--copper); }
-.ca-answers details[open] summary > span { transform:rotate(180deg); }
-.ca-answers details p { color:var(--muted); font-size:16px; line-height:1.6; padding:0 26px 18px 2px; }
 .ca-related { display:flex; flex-wrap:wrap; gap:12px 34px; padding-block:0 20px; }
 .ca-related a { display:inline-flex; align-items:center; gap:18px; font-size:15px; min-height:44px; color:var(--muted); }
 .ca-related a:hover { color:var(--copper); }
@@ -101,7 +90,6 @@
   .ca-order,.ca-inclusions { padding:26px; }
   .ca-inclusions dl { grid-template-columns:1fr; gap:18px; }
   .ca-budget { gap:35px; }
-  .ca-faq { grid-template-columns:.65fr 1.35fr; gap:35px; }
   .ca-request { display:block; }
   .ca-request ul { margin-top:17px; }
 }
@@ -117,7 +105,7 @@
   .ca-jump a { font-size:12px; }
   .ca-section-head { display:block; margin-bottom:20px; }
   .ca-section-head > p { margin-top:16px; font-size:15px; }
-  .ca-section-head h2,.ca-faq > h2 { font-size:30px; }
+  .ca-section-head h2 { font-size:30px; }
   .ca-tabs:not([hidden]) { gap:4px; }
   .ca-tabs button { padding:15px 10px; min-height:98px; }
   .ca-tabs button > span { font-size:20px; }
@@ -143,11 +131,6 @@
   .ca-fee dd { font-size:15px; }
   .ca-request { padding-top:28px; }
   .ca-request li { font-size:12px; }
-  .ca-faq { grid-template-columns:1fr; gap:22px; padding-block:42px 26px; }
-  .ca-main-answer { padding:24px; }
-  .ca-main-answer h3 { font-size:26px; }
-  .ca-main-answer p,.ca-answers details p { font-size:15px; }
-  .ca-answers summary { font-size:16px; }
   .ca-related { gap:0 24px; }
   .ca-related a { font-size:14px; }
 }
