@@ -1,141 +1,192 @@
 .hq-estimate {
-  color: var(--text);
+  padding-block: clamp(38px, 4.2vw, 62px);
   background: var(--bg);
-  padding-block: clamp(48px, 6.5vw, 104px);
+  color: var(--text);
+  scroll-margin-top: 90px;
 }
-.quote-form {
-  display: grid;
-  grid-template-columns: minmax(0, .72fr) minmax(0, 1.28fr);
-  gap: clamp(24px, 2.4vw, 38px) clamp(32px, 6.2vw, 94px);
-  align-items: start;
+.quote-heading { margin-bottom: clamp(16px, 1.85vw, 26px); }
+.quote-heading h2 { font-size: clamp(34px, 4.2vw, 60px); }
+.quote-form { -webkit-tap-highlight-color: transparent; }
+.quote-formats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  min-inline-size: 0;
+  margin: 0 0 12px;
+  padding: 0;
+  border: 0;
 }
-.quote-picker h2 {
-  max-width: 14ch;
-  text-wrap: balance;
-  font-size: clamp(38px, 4vw, 62px);
+.quote-formats legend {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
 }
-.quote-formats { min-inline-size: 0; margin: clamp(26px, 3vw, 44px) 0 0; padding: 0; border: 0; }
-.quote-formats legend { padding: 0; margin-bottom: 14px; color: var(--muted); font-size: 15px; }
 .quote-choice {
   position: relative;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  min-height: 54px;
-  padding: .62em 0;
-  color: var(--text);
-  font-size: clamp(21px, 1.85vw, 28px);
-  letter-spacing: -.045em;
-  line-height: 1.14;
+  min-height: 44px;
+  padding: 7px clamp(12px, 1.5vw, 22px);
+  border-radius: 99px;
+  border: 1px solid var(--line);
+  font-size: clamp(14px, 1.12vw, 17px);
+  font-weight: 600;
+  line-height: 1.2;
   cursor: pointer;
 }
 .quote-choice input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: inherit; }
-.quote-choice i { opacity: 0; font: normal .94em/1 Arial, sans-serif; }
-.quote-choice:has(:checked) { color: var(--copper); }
-.quote-choice:has(:checked) i { opacity: 1; }
-.quote-choice:has(:focus-visible) { outline: 2px solid var(--copper); outline-offset: 4px; }
-.quote-sheet {
-  min-width: 0;
-}
-.quote-references { display: grid; }
-.quote-reference, .quote-request p, .quote-highlights .quote-prices { display: none; }
+.quote-choice:has(:checked) { background: var(--copper); color: var(--bg); border-color: var(--copper); }
+.quote-choice:active { border-color: var(--copper); }
+.quote-choice:has(:focus-visible), .quote-more summary:focus-visible,
+.quote-reference:focus-visible, .quote-contact:focus-visible { outline: 2px solid var(--copper); outline-offset: 3px; }
+
+.quote-sheet { --quote-gutter: clamp(14px, 2.6vw, 38px); background: var(--surface); }
+.quote-highlights { padding-block: clamp(12px, 1.45vw, 22px) 4px; }
+.quote-prices, .quote-request p, .quote-reference { display: none; }
 .quote-form:has([value="new"]:checked) :is([data-format="new"], [data-prices-for="new"], [data-request-for="new"]),
 .quote-form:has([value="current"]:checked) :is([data-format="current"], [data-prices-for="current"], [data-request-for="current"]),
 .quote-form:has([value="seo"]:checked) :is([data-format="seo"], [data-prices-for="seo"], [data-request-for="seo"]) { display: block; }
 .quote-prices { margin: 0; }
-.quote-prices dt { line-height: 1.3; }
-.quote-prices dd { margin: 0; white-space: nowrap; font-family: Onest, system-ui, sans-serif; font-variant-numeric: tabular-nums; }
-.quote-highlights .quote-prices > div + div { margin-top: clamp(18px, 1.8vw, 27px); }
-.quote-highlights .quote-prices > div { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: baseline; column-gap: clamp(16px,2vw,32px); }
-.quote-service-name { display: block; width: fit-content; max-width: 100%; font-size: clamp(20px,1.65vw,27px); font-weight: 500; letter-spacing: -.04em; line-height: 1.14; text-decoration: none; }
-.quote-service-name svg { width: .7em; height: .7em; color: var(--copper); }
+.quote-prices > div {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(154px, .26fr) minmax(0, 1fr);
+  gap: 0 clamp(14px, 3vw, 44px);
+  padding: clamp(9px, 1vw, 14px) calc(var(--quote-gutter) * 2 + 14px) clamp(9px, 1vw, 14px) var(--quote-gutter);
+  align-items: start;
+}
+.quote-prices dt { grid-column: 2; line-height: 1.35; }
+.quote-prices dd {
+  grid-area: 1 / 1;
+  margin: 0;
+  color: var(--copper);
+  font-size: clamp(25px, 2.65vw, 40px);
+  font-weight: 550;
+  line-height: 1.03;
+  letter-spacing: -.055em;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.quote-prices dd small { font-size: .64em; font-weight: 400; }
+.quote-unit {
+  display: block;
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.3;
+  letter-spacing: normal;
+  white-space: normal;
+}
+.quote-service-name {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  color: var(--text);
+  font-size: clamp(19px, 1.65vw, 25px);
+  font-weight: 500;
+  line-height: 1.17;
+  letter-spacing: -.035em;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.quote-service-name::after { position: absolute; inset: 0; content: ""; }
+.quote-service-name:focus-visible { outline: none; }
+.quote-service-name:focus-visible::after { outline: 2px solid var(--copper); outline-offset: -2px; }
 .quote-name-end { white-space: nowrap; }
-.quote-service-name:focus-visible { outline: 2px solid var(--copper); outline-offset: 4px; }
-.quote-example { display: block; margin-top: 5px; max-width: 52ch; color: var(--muted); font-size: clamp(15px,1.1vw,17px); line-height: 1.4; }
-.quote-highlights dd { color: var(--copper); font-size: clamp(24px,2.1vw,34px); font-weight: 500; letter-spacing: -.045em; line-height: 1.05; }
-.quote-prices .quote-unit { display: block; margin-top: 3px; max-width: 16ch; color: var(--muted); font: 400 13px/1.3 Onest, system-ui, sans-serif; letter-spacing: normal; white-space: normal; }
-.quote-prices dd small { font-size: .7em; font-weight: 400; }
-.quote-more { margin: 6px 0 clamp(14px,1.5vw,22px); }
-.quote-more summary { display: inline-flex; gap: 9px; align-items: center; min-height: 44px; font-size: 15px; cursor: pointer; list-style: none; }
+.quote-row-arrow { position: absolute; right: var(--quote-gutter); top: clamp(12px, 1.55vw, 22px); color: var(--copper); }
+.quote-example { display: block; margin-top: 4px; max-width: 66ch; color: var(--muted); font-size: clamp(14px, 1.13vw, 17px); line-height: 1.45; }
+
+.quote-more { padding-block: 6px 12px; }
+.quote-more summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  margin-inline: var(--quote-gutter);
+  padding-inline: 13px;
+  background: var(--surface-soft);
+  border-radius: 3px;
+  list-style: none;
+  font-size: 15px;
+  cursor: pointer;
+}
 .quote-more summary::-webkit-details-marker { display: none; }
-.quote-more summary::after { content: "+"; color: var(--copper); font-size: 1.2em; }
-.quote-more[open] summary::after { content: "−"; }
-.quote-more .quote-prices { display: none; }
-.quote-form:has([value="new"]:checked) .quote-more [data-prices-for="new"],
-.quote-form:has([value="current"]:checked) .quote-more [data-prices-for="current"],
-.quote-form:has([value="seo"]:checked) .quote-more [data-prices-for="seo"] { display: grid; gap: 8px; }
-.quote-more .quote-prices div { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 16px; align-items: baseline; }
-.quote-more .quote-prices dd { font-weight: 550; }
+.quote-more summary svg { flex: none; color: var(--copper); }
+.quote-more[open] summary svg { transform: rotate(180deg); }
+.quote-more .quote-price-group { margin-top: 7px; }
+.quote-more .quote-service-name { font-size: clamp(17px, 1.35vw, 20px); }
+.quote-more .quote-prices dd { font-size: clamp(21px, 1.9vw, 29px); }
 .quote-more .quote-example { font-size: 14px; }
-.quote-more .quote-prices > div + div { margin-top: 8px; }
-.quote-more .quote-service-name { font-size: inherit; font-weight: 400; letter-spacing: normal; line-height: 1.3; }
-.quote-request { max-width: 60ch; }
-.quote-request p { margin: 0; line-height: 1.46; font-size: 16px; }
-.quote-references { margin-top: 6px; }
-.quote-reference { align-self: start; justify-self: start; align-content: center; min-height: 44px; font-size: 14px; line-height: 1.45; color: var(--text); }
-.quote-reference span { color: var(--muted); margin-right: .5em; }
+
+.quote-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 24px;
+  padding: clamp(14px, 1.35vw, 21px) var(--quote-gutter);
+  background: var(--surface-soft);
+}
+.quote-context { min-width: 0; }
+.quote-request-title { margin: 0 0 5px; font-weight: 600; }
+.quote-request { max-width: 62ch; }
+.quote-request p { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.45; }
+.quote-reference { width: fit-content; max-width: 100%; align-content: center; min-height: 44px; font-size: 14px; color: var(--text); text-underline-offset: 3px; }
 .quote-reference svg { color: var(--copper); }
-.quote-reference:focus-visible { outline: 2px solid var(--copper); outline-offset: 3px; }
 .quote-contact {
-  grid-column: 1 / -1;
-  justify-self: center;
   display: inline-flex;
+  flex: none;
   align-items: center;
   justify-content: center;
   gap: 10px;
-  padding: 8px 16px;
-  min-height: 44px;
-  border: 1px solid color-mix(in srgb, var(--text) 40%, var(--surface-soft));
-  border-radius: 2px;
-  background: var(--surface-soft);
-  color: var(--text);
+  min-height: 46px;
+  padding: 8px 18px;
+  border: 1px solid var(--copper);
+  border-radius: 99px;
+  background: var(--copper);
+  color: var(--bg);
   font-size: 16px;
-  font-weight: 500;
+  font-weight: 700;
   line-height: 1.3;
 }
-.quote-contact:focus-visible { outline: 3px solid var(--copper); outline-offset: 3px; }
+.quote-prices > div:has(.quote-service-name:active) { background: var(--surface-soft); }
 @media (hover: hover) {
-  .quote-choice:hover { color: var(--copper); }
-  .quote-contact:hover { border-color: var(--text); }
-  .quote-service-name:hover { color: var(--copper); text-decoration: underline; text-underline-offset: .16em; }
+  .quote-choice:not(:has(:checked)):hover, .quote-more summary:hover { color: var(--copper); }
+  .quote-prices > div:has(.quote-service-name:hover) { background: var(--surface-soft); }
+  .quote-contact:hover { background: var(--text); border-color: var(--text); }
 }
 @media (prefers-reduced-motion: no-preference) {
   .quote-choice, .quote-contact { transition: color 150ms, background-color 150ms; }
-  .quote-choice i { transition: opacity 150ms; }
 }
-@media (max-width: 1020px) {
-  .quote-form { grid-template-columns: minmax(0, .64fr) minmax(0, 1.36fr); gap: 30px; }
-}
-@media (max-width: 900px) {
-  .quote-form { grid-template-columns: 1fr; gap: 22px; }
-  .quote-picker h2 { max-width: none; }
-  .quote-formats { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 18px; }
-  .quote-formats legend { margin-bottom: 6px; }
-  .quote-choice { min-height: 44px; padding: 6px clamp(9px,1.8vw,16px); border-radius: 5px; background: var(--surface); font-size: clamp(15px,2.1vw,18px); }
-  .quote-choice:has(:checked) { background: var(--copper); color: var(--bg); font-weight: 600; }
-  .quote-choice i { display: none; }
-}
-@media (max-width: 520px) {
-  .quote-prices > div { column-gap: 12px; }
+@media (max-width: 680px) {
+  .quote-prices > div {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0 12px;
+    padding-right: var(--quote-gutter);
+  }
+  .quote-prices dt { grid-column: 1; }
+  .quote-prices dd { grid-area: 1 / 2; text-align: right; font-size: 22px; }
+  .quote-more .quote-prices dd { font-size: 20px; }
+  .quote-unit { margin-left: auto; max-width: 13ch; }
+  .quote-row-arrow { position: static; margin-left: .24em; font-size: .78em; }
+  .quote-foot { flex-direction: column; align-items: start; }
   @supports (grid-template-columns: subgrid) {
     .quote-prices dt { display: grid; grid-area: 1 / 1 / 3 / -1; grid-template: subgrid / subgrid; align-items: start; }
-    .quote-prices dt a { grid-area: 1 / 1; }
-    .quote-prices .quote-example { grid-area: 2 / 1 / 3 / -1; }
-    .quote-prices dd { grid-area: 1 / 2; align-self: start; }
+    .quote-service-name { grid-area: 1 / 1; }
+    .quote-example { grid-area: 2 / 1 / 3 / -1; }
   }
-  .quote-prices dd { text-align: right; }
-  .quote-prices .quote-unit { margin-left: auto; max-width: 13ch; }
-  .quote-highlights dd { font-size: 22px; }
-  .quote-highlights .quote-service-name { font-size: 19px; }
-  .quote-example { margin-top: 6px; }
 }
-@media (pointer: coarse) {
-  .quote-service-name { min-height: 44px; }
+@media (max-width: 390px) {
+  .quote-choice { padding-inline: 9px; }
+}
+@media (max-width: 350px) {
+  .quote-name-end { white-space: normal; }
 }
 @media (forced-colors: active) {
   .quote-choice:has(:checked) { color: Highlight; }
   .quote-choice:has(:checked) span { text-decoration: underline; }
-  .quote-choice:has(:focus-visible), .quote-contact:focus-visible { outline-color: Highlight; }
-  .quote-sheet { border: 1px solid CanvasText; }
+  .quote-service-name:focus-visible::after { outline-color: Highlight; }
 }
