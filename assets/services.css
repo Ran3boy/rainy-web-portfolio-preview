@@ -374,14 +374,13 @@
   font-weight: 500;
   line-height: 1.25;
   text-decoration: none;
-  text-underline-offset: .22em;
 }
 .sd-detail { padding: 9px 16px; border-radius: 3px; color: #211e1c; background: #edc0a2; }
 .sd-proof { color: #f0eee7; }
 .sd-proof span { color: #f0bb97; }
 @media (hover: hover) {
   .sd-detail:hover { background: #f5cfb5; }
-  .sd-proof:hover { text-decoration: underline; }
+  .sd-proof:hover { color: var(--copper); }
 }
 .sd-art {
   position: relative;

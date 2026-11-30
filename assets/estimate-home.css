@@ -111,9 +111,6 @@
   color: var(--text);
   font-size: 14px;
   font-weight: 550;
-  text-underline-offset: .25em;
-  text-decoration: underline;
-  text-decoration-color: var(--muted);
 }
 
 .quote-more { padding-block: 6px 12px; }
@@ -151,7 +148,7 @@
 .quote-request-title { margin: 0 0 5px; font-weight: 600; }
 .quote-request { max-width: 62ch; }
 .quote-request p { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.45; }
-.quote-reference { width: fit-content; max-width: 100%; align-content: center; min-height: 44px; font-size: 14px; color: var(--text); text-underline-offset: 3px; }
+.quote-reference { width: fit-content; max-width: 100%; align-content: center; min-height: 44px; font-size: 14px; color: var(--text); }
 .quote-reference svg { color: var(--copper); }
 .quote-contact {
   display: inline-flex;

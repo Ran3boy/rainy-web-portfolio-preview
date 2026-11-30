@@ -519,7 +519,7 @@ html:has(.rw-lead-dialog[open]) {
 
 .rw-floating-contact.is-form-visible,
 .rw-floating-contact.is-form-visible ~ .rw-audit-offer,
-body:has(dialog[open], .mobile-nav-2[open]) :is(.rw-floating-contact, .rw-audit-offer) {
+body:has(dialog[open], .mobile-nav-2[open], .nav-services-2[open]) :is(.rw-floating-contact, .rw-audit-offer) {
   display: none;
 }
 

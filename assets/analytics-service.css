@@ -42,7 +42,8 @@
 .an-page .an-button { display:inline-flex; gap:9px; align-items:center; min-height:44px; padding:11px 16px; color:var(--bg); background:var(--copper); text-decoration:none; border-radius:var(--radius-ui, 12px); font-weight:500; }
 .an-brief p { max-width:56ch; }
 .an-brief p+p { margin-top:15px; color:var(--muted); }
-.an-page :is(a,button,summary):hover { text-decoration:underline; text-underline-offset:.22em; }
+.an-page .an-button:hover { background:var(--text); }
+.an-tabs button:not([aria-selected=true]):hover { background:var(--surface-soft); }
 .an-page :is(a,button,summary,.an-offer):focus-visible { outline:3px solid var(--copper); outline-offset:3px; }
 @media (max-width:850px) {
   .an-intro,.an-choice,.an-brief { grid-template-columns:1fr; gap:19px; }

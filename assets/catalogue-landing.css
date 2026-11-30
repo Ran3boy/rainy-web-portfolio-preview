@@ -119,7 +119,7 @@
 .cl-extras li::marker { color: #805235; }
 @media (hover:hover) {
   .cl-tabs button:not([aria-selected=true]):hover { background: #aa9b85; }
-  .cl-link:hover { text-decoration: underline; text-underline-offset: .22em; }
+  .cl-link:hover { color: #794120; }
   .cl-image:hover .cl-enlarge { color: #ffd4b8; }
 }
 @media (prefers-reduced-motion:no-preference) {

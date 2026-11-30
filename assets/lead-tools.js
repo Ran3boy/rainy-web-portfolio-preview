@@ -177,7 +177,7 @@
   }
 
   function showOffer() {
-    if (consumed || document.hidden || contactVisible || document.querySelector("dialog[open], .mobile-nav-2[open]")) return;
+    if (consumed || document.hidden || contactVisible || document.querySelector("dialog[open], .mobile-nav-2[open], .nav-services-2[open]")) return;
     if (document.activeElement?.matches('input, textarea, select, [contenteditable], :focus-visible')) return;
     consume();
     offer.hidden = false;

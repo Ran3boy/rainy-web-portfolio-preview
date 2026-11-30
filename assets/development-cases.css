@@ -15,9 +15,6 @@
   color: inherit;
   font-size: 1rem;
   font-weight: 580;
-  text-decoration: underline;
-  text-underline-offset: .22em;
-  text-decoration-thickness: 1px;
 }
 .dc-link span { display: inline-block; }
 .dc-case .dc-print {
@@ -36,7 +33,7 @@
   font-size: clamp(.82rem,1.05vw,.98rem);
   line-height: 1.35;
 }
-.dc-print .dc-expand { white-space: nowrap; text-decoration: underline; text-underline-offset: .2em; }
+.dc-print .dc-expand { white-space: nowrap; font-weight: 600; }
 .dc-case h2 { font-size: clamp(2.3rem,4.3vw,4.2rem); line-height: 1.02; letter-spacing: -.055em; }
 
 .dc-pirr-cover {
@@ -158,7 +155,7 @@
 
 @media (hover:hover) {
   .dc-link:hover span { transform: translate(2px,-2px); }
-  .dc-print:hover .dc-expand { text-decoration-thickness:2px; }
+  .dc-print:hover .dc-expand { color: #85482e; }
   .dc-choices label:hover span { border-bottom-color:#e6b99e; }
 }
 @media (prefers-reduced-motion:no-preference) {

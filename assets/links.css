@@ -1,8 +1,5 @@
 /* Same-page enquiries, reading links and source documents have different jobs. */
-/* The shared link treatment overrides legacy decorations in page styles, including nested captions. */
-a[href], a[href] *, .ww-feature-link, .se-exhibit figcaption {
-  text-decoration-line: none !important;
-}
+a[href] { text-decoration: none; }
 :where(main p, main dd) > :where(a[href]:not([class], :has(img, svg, [aria-hidden="true"]))) {
   font-weight: 600;
 }
@@ -29,7 +26,6 @@ a[href], a[href] *, .ww-feature-link, .se-exhibit figcaption {
   .rw-contact-intro h1, .rw-contact-intro h1 + p { margin: 0; }
 }
 
-.sd-action { border-bottom: 0; }
 .rw-inner .sh-order { align-items: center; min-height: 44px; gap: .6em; }
 .rw-inner .sh-order .sh-link-arrow {
   display: inline-grid; place-items: center; width: 1.55em; height: 1.55em;

@@ -32,8 +32,10 @@
 .smm-brief { padding-top:clamp(40px,5.5vw,84px); }
 .smm-brief p { max-width:62ch; font-size:clamp(16px,1.4vw,20px); }
 .smm-brief p+p { margin-top:12px; color:var(--muted); }
-.smm-page .smm-brief a { color:var(--copper); text-decoration:underline; text-underline-offset:.2em; }
-.smm-page :is(a,button,summary):hover { text-decoration:underline; text-underline-offset:.22em; }
+.smm-page .smm-brief a { color:var(--copper); }
+.smm-page .smm-action:hover { background:var(--text); }
+.smm-brief a:hover { color:var(--text); }
+.smm-tabs button:not([aria-selected=true]):hover { background:var(--surface-soft); }
 .smm-page :is(a,button,summary,.smm-panel):focus-visible { outline:3px solid var(--copper); outline-offset:3px; }
 .smm-action:focus-visible { outline-color:var(--text); }
 

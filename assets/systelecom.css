@@ -108,7 +108,7 @@
 .se-exhibit img { display:block; width:100%; height:auto; }
 .se-exhibit figcaption { display:flex; justify-content:space-between; align-items:center; margin-top:8px; font-size:.9rem; line-height:1.4; }
 .se-exhibit figcaption span { font-size:1.25rem; line-height:1; }
-.se-exhibit:focus-within figcaption,.se-exhibit:hover figcaption { text-decoration:underline; text-underline-offset:.2em; }
+.se-exhibit:focus-within figcaption,.se-exhibit:hover figcaption { color:#85482e; }
 .se-exhibit a:focus-visible,.se-case .se-link:focus-visible { outline:3px solid #aa6036; outline-offset:3px; }
 .rw-inner .se-brief h2,.rw-inner .se-text h3 { font-weight:500; font-size:clamp(27px,2.7vw,43px); line-height:1.04; letter-spacing:-.048em; }
 .rw-inner .se-brief p,.rw-inner .se-text p { font-size:clamp(1rem,1.23vw,1.2rem); line-height:1.5; margin-top:.8em; color:inherit; }
@@ -116,7 +116,7 @@
 .se-brief dl div { border-top:1px solid #aaaFa7; padding:11px 0; }
 .se-brief dt { font-size:.82rem; color:#50594e; }
 .se-brief dd { margin:.3em 0 0; line-height:1.4; }
-.se-case .se-link { display:inline-flex; min-height:44px; align-items:center; gap:.5em; text-decoration:underline; text-underline-offset:.22em; color:inherit; }
+.se-case .se-link { display:inline-flex; min-height:44px; align-items:center; gap:.5em; color:inherit; }
 .se-structure { padding-block:clamp(50px,7.5vw,118px); }
 .rw-inner .se-structure > h2,.rw-inner .se-mobile h2 { font-weight:500; font-size:clamp(38px,5.4vw,84px); letter-spacing:-.061em; line-height:1; }
 .se-service,.se-work { display:grid; align-items:center; gap:clamp(26px,6vw,92px); }

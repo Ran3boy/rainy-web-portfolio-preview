@@ -100,7 +100,6 @@
   align-items: center;
   gap: 6px;
   color: var(--copper);
-  text-underline-offset: .22em;
 }
 
 .case-site-figure a:focus-visible {

@@ -26,4 +26,4 @@
 .paid-case-months strong { font-size: clamp(46px, 4.6vw, 72px); line-height: 1; letter-spacing: -.06em; font-weight: 500; font-variant-numeric: tabular-nums; }
 .paid-case-months > div:last-child strong, .paid-case-link { color: var(--copper); }
 .paid-case-link { display: inline-flex; align-items: center; gap: .65em; font-weight: 500; }
-.paid-case-teaser:is(:hover,:focus-visible) .paid-case-link { text-decoration: underline; text-underline-offset: .25em; }
+.paid-case-teaser:is(:hover,:focus-visible) .paid-case-link { color: var(--text); }

@@ -26,7 +26,6 @@
 .av-price small { display:block; font-size:14px; font-weight:500; line-height:1.5; letter-spacing:0; }
 .av-button { display:inline-flex; align-items:center; gap:12px; min-height:44px; margin-top:auto; padding:10px 16px; background:var(--bg); color:var(--text); border-radius:var(--radius-ui, 12px); font-weight:500; text-decoration:none; }
 .av-button:focus-visible,.av-panel:focus-visible { outline:3px solid var(--text); outline-offset:3px; }
-.av-button:hover { text-decoration:underline; text-underline-offset:.22em; }
 .av-page .av-panel p { color:inherit; }
 .av-panel-body { font-size:clamp(16px,1.17vw,18px); max-width:58ch; display:grid; gap:10px; }
 .av-page .av-button { margin-top:auto; display:inline-flex; align-items:center; gap:14px; color:var(--text); background:var(--bg); padding:13px 17px; font-size:16px; font-weight:500; line-height:1.25; min-height:46px; border-radius:var(--radius-ui, 12px); }
@@ -44,9 +43,9 @@
 .av-brief-options h3 { font-size:clamp(22px,2.25vw,32px); }
 .av-brief-options strong { font-weight:600; color:var(--text); }
 .av-brief-options a { display:inline-flex; gap:8px; align-items:center; min-height:44px; padding:5px 0; margin-top:auto; color:var(--copper); }
-.av-brief-options a:hover { text-decoration:underline; text-underline-offset:.2em; }
+.av-brief-options a:hover { color:var(--text); }
 .av-expense-copy p,.av-brief p { font-size:clamp(16px,1.15vw,18px); color:var(--muted); max-width:57ch; }
-.av-tabs button:hover { text-decoration:underline; text-underline-offset:.2em; }
+.av-tabs button:not([aria-selected=true]):hover { color:var(--text); }
 
 @media (max-width:920px) {
   .av-brief-options { grid-template-columns:1fr; gap:22px; }

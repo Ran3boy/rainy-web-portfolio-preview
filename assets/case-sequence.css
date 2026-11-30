@@ -50,9 +50,7 @@
 }
 @media (hover: hover) {
   .case-sequence a:hover strong {
-    text-decoration: underline;
-    text-decoration-thickness: 1px;
-    text-underline-offset: .15em;
+    color: var(--copper);
   }
 }
 @media (max-width: 600px) {

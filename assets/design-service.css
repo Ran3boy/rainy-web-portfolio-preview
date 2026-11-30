@@ -10,7 +10,7 @@
 .ds-text-link,.ds-case-link { display:inline-flex; align-items:center; min-height:44px; gap:10px; }
 .ds-head .ds-text-link,.ds-case .ds-case-link { color:var(--copper); }
 .ds-head .ds-text-link { margin-top:8px; }
-.ds-page :is(.ds-text-link,.ds-case-link):hover { text-decoration:underline; text-underline-offset:.23em; }
+.ds-page :is(.ds-text-link,.ds-case-link):hover { color:var(--text); }
 .ds-page .ds-case { margin-inline:auto; display:grid; grid-template-columns:minmax(0,1.65fr) minmax(0,1fr); }
 .ds-print { display:grid; align-items:center; padding:clamp(15px,2.15vw,34px); background:#2c2d2f; border-radius:var(--radius-surface, 20px); }
 .ds-print img { display:block; width:100%; height:auto; box-shadow:0 8px 18px #0004; border-radius:var(--radius-media, 14px); }
@@ -42,7 +42,7 @@
 .ds-amount small { font-size:.48em; letter-spacing:0; }
 .ds-unit { margin-top:4px!important; font-size:14px; }
 .ds-order .ds-action { font-weight:500; background:var(--copper); color:var(--bg); display:inline-flex; align-items:center; gap:9px; min-height:44px; padding:11px 15px; border-radius:var(--radius-ui, 12px); }
-.ds-action:hover { text-decoration:underline; text-underline-offset:.22em; }
+.ds-action:hover { background:var(--text); }
 .ds-scope p { max-width:57ch; }
 .ds-scope p+p { margin-top:14px; }
 @media(max-width:820px) {

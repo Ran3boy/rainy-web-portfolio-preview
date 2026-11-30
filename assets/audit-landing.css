@@ -126,7 +126,7 @@
 .al-scope:has(+ .al-extended) { padding-bottom: clamp(36px, 4.5vw, 70px); }
 .al-extended { padding-top: clamp(36px, 4.5vw, 70px); }
 .al-extended h2 { max-width: 15ch; }
-.al-extended a { color: #efbda0; text-decoration: underline; text-underline-offset: .2em; }
+.al-extended a { color: #efbda0; }
 .al-scope header { display: grid; grid-template-columns: minmax(0, .84fr) minmax(0, 1.16fr); gap: clamp(44px, 8.5vw, 145px); align-items: end; margin-bottom: clamp(30px, 4vw, 63px); }
 .al-scope header p { margin-top: 0; color: #cbc9c3; max-width: 46ch; }
 .al-checks > section {
@@ -144,7 +144,7 @@
 .al-handoff h2 { color: #e1b69b; }
 .al-handoff-body section + section { margin-top: 32px; }
 .al-handoff-body p { margin-top: 10px; }
-.al-handoff-body a { color: #f0c2a7; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+.al-handoff-body a { color: #f0c2a7; }
 @media (max-width: 920px) {
   .al-hero { gap: 27px; grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr); }
   .al-action { grid-template-columns: 1fr; gap: 4px; }

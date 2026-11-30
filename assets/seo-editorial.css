@@ -80,7 +80,7 @@
   row-gap: 3px;
 }
 .se-actions .rw-report-link small { font-size: .83rem; color: var(--se-muted); }
-.se-story-link:hover, .se-actions .rw-report-link:hover > span:first-child { text-decoration: underline; text-underline-offset: 4px; }
+.se-story-link:hover, .se-actions .rw-report-link:hover > span:first-child { color: var(--se-orange); }
 .se-next-arrow { display: inline-block; transition: transform .19s ease-out; }
 a:is(:hover, :focus-visible) > .se-next-arrow { transform: translate(2px,-2px); }
 .se-rank-figure { max-width: 760px; }
@@ -160,10 +160,11 @@ a:is(:hover, :focus-visible) > .se-next-arrow { transform: translate(2px,-2px); 
 }
 .se-traffic-pair dd { font-size: clamp(3.4rem, 6.6vw, 7.6rem); }
 .se-volt-story .se-actions { justify-content: space-between; padding-top: 7px; }
+.se-volt-story .se-actions :is(.se-story-link:hover, .rw-report-link:hover > span:first-child) { color: #85482e; }
 .se-volt-story a:focus-visible, .se-volt-cover a:focus-visible { outline-color: var(--se-ink); }
 .se-bread { display: flex; align-items: baseline; flex-wrap: wrap; gap: .65em; color: var(--se-muted); padding-block: 12px; font-size: .84rem; }
 .se-case a { color: inherit; text-decoration: none; }
-.se-bread a:hover { text-decoration: underline; text-underline-offset: .17em; }
+.se-bread a:hover { color: var(--se-orange); }
 .se-bread [aria-current] { color: var(--se-fg); }
 @media (max-width: 880px) {
   .se-north-story { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 32px; }

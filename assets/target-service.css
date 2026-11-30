@@ -11,7 +11,7 @@
 .tg-button,.tg-text-link,.tg-link,.tg-inline-link { display:inline-flex; align-items:center; gap:.7em; min-height:44px; }
 .tg-button { background:var(--copper); color:var(--bg); padding:13px 18px; border-radius:var(--radius-ui, 12px); font-weight:600; }
 .tg-button:hover { background:var(--text); }
-.tg-page :is(.tg-text-link,.tg-link,.tg-inline-link):hover { text-decoration:underline; text-underline-offset:.23em; }
+.tg-page :is(.tg-text-link,.tg-link,.tg-inline-link):hover { color:var(--text); }
 .tg-text-link,.tg-inline-link { color:var(--copper); }
 .tg-choice { padding-block:clamp(14px,2vw,32px) 0; scroll-margin-block:100px; }
 .tg-choice-grid { display:grid; grid-template-columns:minmax(190px,.7fr) minmax(0,2.3fr); margin-top:24px; }

@@ -98,8 +98,6 @@
 }
 .rw-faq :is(.rw-faq-answer, .rw-faq-intro) a {
   color: var(--copper);
-  text-decoration: underline;
-  text-underline-offset: .21em;
 }
 .rw-faq :is(.rw-faq-answer, .rw-faq-intro) a:focus-visible {
   outline: 2px solid currentColor;

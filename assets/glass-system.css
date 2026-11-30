@@ -166,7 +166,7 @@
 /* Only separated overlays and labels with actual content beneath are blurred. */
 @supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
   #rw-finder, #rw-viewer,
-  :is(.glass-2, .services-list-2, .mobile-panel-2, .ct-dialog) {
+  :is(.glass-2, .mobile-panel-2, .ct-dialog) {
     background: var(--glass-translucent);
     -webkit-backdrop-filter: blur(15px) saturate(120%);
     backdrop-filter: blur(15px) saturate(120%);

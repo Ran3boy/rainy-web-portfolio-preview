@@ -114,7 +114,7 @@
   line-height: 1.3;
   color: var(--text);
 }
-.da-zoom { color: var(--copper); text-decoration: underline; text-underline-offset: .2em; }
+.da-zoom { color: var(--copper); }
 .rw-inner .da-credit {
   justify-content: space-between;
   margin: clamp(9px, 1vw, 16px) 0 0;

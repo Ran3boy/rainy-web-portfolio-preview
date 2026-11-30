@@ -3,7 +3,8 @@
 .pc-page h2 { font-size:clamp(29px,3.6vw,52px); }
 .pc-page :is(p,dd) { line-height:1.5; text-wrap:pretty; }
 .pc-page a { text-decoration:none; }
-.pc-page :is(a,button,summary):hover { text-decoration:underline; text-underline-offset:.2em; }
+.pc-intro .pc-hero-action:hover { background:var(--text); }
+.pc-offer .pc-button:hover,.pc-tabs button:not([aria-selected=true]):hover { background:var(--surface-soft); }
 .pc-page :is(a,button,summary,[role=tabpanel]):focus-visible { outline:3px solid var(--copper); outline-offset:3px; }
 .pc-hero { display:grid; align-items:center; grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr); gap:clamp(30px,6.5vw,110px); padding-block:clamp(28px,4.5vw,68px) clamp(48px,6.5vw,96px); }
 .pc-intro h1 { max-width:9.2ch; font-size:clamp(50px,6.8vw,102px); }

@@ -194,7 +194,7 @@
 .sv-page .sp-risk-layout > div:first-child > p { margin-top: 8px; color: #544034 }
 .sv-page .sp-risk-layout h3 { font-size: clamp(1.25rem, 2.2vw, 2rem); line-height: 1.15; letter-spacing: -.04em }
 .sv-page .sp-risk-layout > div + div p { color: #392d24; margin-top: 12px; font-size: 1.04rem; line-height: 1.55 }
-.sv-page .sp-text-link { display: inline-block; color: inherit; margin-top: 12px; font-weight: 600; padding: 4px 0; text-decoration: underline; text-underline-offset: .22em }
+.sv-page .sp-text-link { display: inline-block; color: inherit; margin-top: 12px; font-weight: 600; padding: 4px 0; }
 
 .sp-local-hero {
   --sp-active-color: #e6e5d9;

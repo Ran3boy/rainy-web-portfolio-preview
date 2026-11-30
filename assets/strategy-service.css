@@ -3,7 +3,8 @@
 .st-page h2 { font-size:clamp(30px,3.5vw,54px); }
 .st-page :is(p,dd) { line-height:1.52; text-wrap:pretty; }
 .st-page a { text-decoration:none; }
-.st-page :is(a,button,summary):hover { text-decoration:underline; text-underline-offset:.2em; }
+.st-head .st-head-action:hover,.st-offer .st-action:hover { color:var(--text); }
+.st-tabs button:not([aria-selected=true]):hover { background:var(--surface-soft); }
 .st-page :is(a,button,summary,.st-offer):focus-visible { outline:3px solid var(--copper); outline-offset:3px; }
 .st-head { display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,.86fr); align-items:center; gap:clamp(24px,5vw,80px); padding-block:clamp(28px,4.6vw,74px) clamp(42px,6vw,90px); }
 .st-head h1 { font-size:clamp(46px,6.2vw,94px); }

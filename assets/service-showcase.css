@@ -31,10 +31,7 @@
   font-size: .92rem;
   line-height: 1.35;
 }
-.sv-page :is(.sh-link,.sh-source,.sh-case-link):hover {
-  text-decoration: underline;
-  text-underline-offset: .25em;
-}
+.sv-page :is(.sh-link,.sh-source,.sh-case-link):hover { color: var(--text); }
 .sh-link-arrow { display:inline-block; transition: transform .2s ease; }
 .sv-page a:hover .sh-link-arrow { transform: translate(2px,-2px); }
 
@@ -240,7 +237,6 @@
 .sv-page .sh-evidence-note { color: var(--sh-proof-copy); margin: 12px 0 20px; max-width: 51ch; }
 .sv-page .sh-proof footer { margin-top: auto; display: flex; gap: 10px 22px; align-items: baseline; flex-wrap: wrap; }
 .sv-page .sh-proof a { color: inherit; }
-.sv-page .sh-source { border-bottom: 1px solid currentColor; }
 .sv-page .sh-case-link { font-weight: 500; }
 .sv-page .sh-folio-note { color: #b3b3ab; margin-top: 11px; }
 .sv-page .sh-seo-implementation { background: var(--glass-surface, var(--surface)); color: var(--text); border-radius: var(--radius-surface, 20px); box-shadow: var(--service-edge); }
@@ -291,9 +287,6 @@
 .sh-tool-stamp { width: 19px; height: 19px; object-fit: contain; align-self: center; }
 .sv-page .sh-inline {
   color: #edb394;
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: .19em;
 }
 .sv-page .sh-mast .sh-inline { display: table; padding-block: 9px; margin-top: 3px; font-weight: 600; }
 .sv-page .sh-lead-note { margin-top: 16px; max-width: 36ch; color: #484a40; }
@@ -347,15 +340,13 @@
   font-size: .98rem;
   font-weight: 600;
   color: #eab397;
-  text-decoration: underline;
-  text-underline-offset: .23em;
-  text-decoration-thickness: 1px;
 }
 .sh-scope-dev .sh-offer { border-color: #b2b2a7; }
 .sh-scope-dev .sh-offer-title { color: #21241e; }
 .sh-scope-dev .sh-offer-result, .sv-page .sh-scope-dev .sh-offer-body p { color: #43463e; }
 .sh-scope-dev .sh-order, .sh-scope-dev .sh-offer summary::after { color: #75452c; }
-.sh-offer summary:hover .sh-offer-title { text-decoration: underline; text-underline-offset: .2em; text-decoration-thickness: 1px; }
+.sh-offer summary:hover .sh-offer-title { color: #edb394; }
+.sh-scope-dev .sh-offer summary:hover .sh-offer-title { color: #75452c; }
 
 .sv-page :is(.sh-delivery,.sh-tools) h2 { font-size: clamp(36px, 4.4vw, 67px); line-height: 1.02; letter-spacing: -.05em; }
 .sh-delivery { padding-block-start: clamp(48px,6.2vw,96px); }
@@ -414,8 +405,6 @@
   align-items: center;
   min-height: 44px;
   color: #edb394;
-  text-decoration: underline;
-  text-underline-offset: .24em;
 }
 .sh-catalogue-nav a span { margin-left: .5em; }
 .sh-offer-group, #development-formats { scroll-margin-top: 30px; }
@@ -512,9 +501,6 @@
   min-height: 44px;
   color: var(--text);
   font-size: .92rem;
-  text-decoration: underline;
-  text-decoration-color: var(--muted);
-  text-underline-offset: .22em;
 }
 .sh-page-jump a:hover, .sh-page-jump svg { color: var(--copper); }
 #seo-first-month, #seo-cases, #service-details-seo { scroll-margin-top: 32px; }
@@ -543,9 +529,9 @@
 .sh-seo-start a:hover, .sh-seo-start a:focus-visible { background: var(--surface-soft); }
 .sh-seo-start strong { font-size: clamp(1.12rem, 1.85vw, 1.68rem); line-height: 1.18; font-weight: 550; color: var(--copper); }
 .sh-start-scope { font-size: .9rem; line-height: 1.45; color: var(--muted); }
-.sh-start-action { margin-top: auto; padding-top: .5em; font-size: .9rem; color: var(--text); text-underline-offset: .25em; }
+.sh-start-action { margin-top: auto; padding-top: .5em; font-size: .9rem; color: var(--text); }
 .sh-start-action svg { margin-inline-start: .25em; color: var(--copper); }
-.sh-seo-start a:hover .sh-start-action { text-decoration: underline; }
+.sh-seo-start a:hover .sh-start-action { color: var(--copper); }
 @media (max-width: 960px) {
   .sv-page .sh-seo-mast { column-gap: 24px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
 }

@@ -3,7 +3,8 @@
 .im-page h2 { font-size:clamp(30px,3.4vw,52px); }
 .im-page p,.im-page dd { line-height:1.52; text-wrap:pretty; }
 .im-page a { text-decoration:none; }
-.im-page :is(a,summary,button):hover { text-decoration:underline; text-underline-offset:.2em; }
+.im-page .im-contact:hover,.im-offer a:hover { color:var(--text); }
+.im-controls button:not([aria-selected=true]):hover { background:var(--surface-soft); }
 .im-page :is(a,summary,button,.im-offer):focus-visible { outline:3px solid var(--copper); outline-offset:3px; }
 .im-head { display:grid; grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr); align-items:center; gap:clamp(28px,5.5vw,85px); padding-block:clamp(24px,3vw,44px) clamp(45px,6.5vw,94px); }
 .im-head h1 { font-size:clamp(38px,4.5vw,70px); line-height:1; text-wrap:initial; }

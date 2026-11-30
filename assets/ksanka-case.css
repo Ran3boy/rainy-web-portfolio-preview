@@ -103,7 +103,7 @@
 }
 
 .ks-exhibit a:is(:hover, :focus-visible) .ks-caption > span:first-child {
-  text-decoration: underline;
+  color: #85482e;
 }
 
 .ks-plate :focus-visible {

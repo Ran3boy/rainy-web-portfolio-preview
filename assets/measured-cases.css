@@ -87,7 +87,7 @@
 .mc-archive-source { display:flex; justify-content:space-between; flex-wrap:wrap; align-items:center; gap:12px; margin-top:24px; font-size:.85rem; }
 .mc-archive-source > span:last-child { color:var(--copper); }
 @media (hover:hover) and (pointer:fine) {
-  .mc-evidence-link:hover .mc-evidence-caption > span:first-child,.mc-back:hover,.mc-archive-entry:hover h3 { text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:.19em; }
+  .mc-evidence-link:hover .mc-evidence-caption > span:first-child,.mc-back:hover,.mc-archive-entry:hover h3 { color:var(--copper); }
   .mc-enquire:hover { background:color-mix(in srgb,var(--copper) 88%,var(--text)); }
 }
 @media (prefers-reduced-motion:no-preference) and (hover:hover) and (pointer:fine) {

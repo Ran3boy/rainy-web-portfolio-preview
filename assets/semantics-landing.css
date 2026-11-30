@@ -49,7 +49,8 @@
 .sm-fields dd { margin: 5px 0 0; font-size: clamp(1.02rem, 1.38vw, 1.32rem); letter-spacing: -.025em; line-height: 1.24; }
 .sm-fields small { display: block; margin-top: 5px; font-size: .85rem; letter-spacing: 0; line-height: 1.4; color: var(--sm-paper-muted); }
 .sm-fields .sm-destination { grid-column: 1 / -1; border-top: 1px solid #b9b9ac; }
-.sm-destination a { text-decoration: underline; text-underline-offset: .22em; text-decoration-thickness: 1px; }
+.sm-destination a { color: #723c24; }
+.sm-destination a:hover { color: #4d2a1c; }
 .sm-decision { flex: 1; background: var(--glass-surface, var(--surface)); color: #faf7ef; padding: clamp(15px, 1.6vw, 24px) clamp(16px, 2vw, 34px) clamp(19px, 2vw, 30px); border-radius: var(--radius-media, 14px); box-shadow: var(--service-edge); }
 .sm-decision > span { color: #e7b492; }
 .sm-decision h3 { margin-block: 5px 9px; font-size: clamp(1.35rem, 2.05vw, 2.12rem); line-height: 1.13; letter-spacing: -.045em; }
@@ -81,7 +82,7 @@
 .sm-method .sm-tools { max-width: none; margin-top: clamp(22px, 3vw, 45px); border-top: 1px solid #abaea0; padding-top: 19px; color: #46483e; font-size: .99rem; }
 .sm-tools .rw-tool { color: #2c2f29; white-space: nowrap; }
 .sm-estimate h3:not(:first-child) { margin-top: 29px; }
-.sm-estimate a { text-decoration: underline; color: #e6b395; text-underline-offset: .2em; }
+.sm-estimate a { color: #e6b395; }
 
 @media (max-width: 870px) {
   .sm-book-head { flex-wrap: wrap; align-items: start; gap: 15px; }

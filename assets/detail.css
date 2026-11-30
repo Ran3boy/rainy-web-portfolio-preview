@@ -60,10 +60,9 @@
   gap: 0.55em;
   color: var(--copper, #ddb79b);
   font-weight: 580;
-  text-underline-offset: 0.24em;
 }
 .rw-link:hover {
-  text-decoration: underline;
+  color: #efc8b0;
 }
 .rw-arrow {
   display: inline-block;
@@ -111,7 +110,7 @@
   color: inherit;
 }
 .rw-crumb a:hover {
-  text-decoration: underline;
+  color: var(--copper);
 }
 .rw-opening {
   padding-block: clamp(24px, 3.2vw, 52px) var(--rw-pad);
@@ -193,8 +192,7 @@
   font-size: 0.92rem;
 }
 .rw-directory li a:hover strong {
-  text-decoration: underline;
-  text-underline-offset: 0.15em;
+  color: var(--copper);
 }
 .rw-brief-row,
 .rw-project-notes {
@@ -225,7 +223,7 @@
   letter-spacing: -0.045em;
 }
 .rw-end-link:hover {
-  text-decoration: underline;
+  color: var(--copper);
 }
 .rw-service-cover,
 .rw-case-title {
@@ -459,7 +457,7 @@
 }
 .rw-media-link:hover b,
 .rw-report-link:hover small {
-  text-decoration: underline;
+  color: var(--copper);
 }
 .rw-project-notes {
   grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);

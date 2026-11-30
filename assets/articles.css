@@ -35,8 +35,6 @@
   align-items: center;
   min-height: 44px;
   color: var(--journal-ink);
-  text-underline-offset: .25em;
-  text-decoration-thickness: 1px;
   white-space: nowrap;
   font-size: 15px;
 }
@@ -338,8 +336,6 @@
 }
 .ed-contents a:hover {
   color: var(--text);
-  text-decoration: underline;
-  text-underline-offset: .2em;
 }
 .ed-prose {
   width: 100%;
@@ -369,8 +365,6 @@
 .ed-prose section a,
 .ed-related a {
   color: #dab095;
-  text-decoration-thickness: 1px;
-  text-underline-offset: .19em;
 }
 .ed-prose section a:hover,
 .ed-related a:hover {
