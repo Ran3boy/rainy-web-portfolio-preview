@@ -317,6 +317,9 @@
   font-size: clamp(17px, 1.28vw, 20px);
   line-height: 1.64;
 }
+.ed-prose .rw-tool-inline > span {
+  align-self: baseline;
+}
 .ed-prose section p + p,
 .ed-prose section :is(ul,ol) + p {
   margin-top: .95em;
