@@ -66,7 +66,7 @@
       progress.value = step + 1;
       count.textContent = `Шаг ${step + 1} из ${steps.length}`;
       back.hidden = step === 0;
-      next.replaceChildren(step === steps.length - 1 ? "К заявке " : "Далее ", ...(progressArrow ? [progressArrow] : []));
+      next.replaceChildren(step === steps.length - 1 ? "Перейти к заявке " : "Далее ", ...(progressArrow ? [progressArrow] : []));
       if (focus) steps[step].querySelector("legend").focus();
     }
 
