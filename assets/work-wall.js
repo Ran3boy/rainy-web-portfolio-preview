@@ -16,7 +16,7 @@
   }
   if (track) {
     const cards = [...track.children];
-    let visibleCards = cards;
+    let visibleCards = cards.filter(card => !card.hidden);
     const controls = reel.querySelector(".ww-reel-controls");
     const previous = controls.querySelector("[data-reel-prev]");
     const next = controls.querySelector("[data-reel-next]");
@@ -84,7 +84,9 @@
           button.setAttribute("aria-pressed", String(button.dataset.reelFilter === key));
         }
         for (const card of cards) {
-          card.hidden = key !== "all" && !card.dataset.reelCategory?.split(/\s+/).includes(key);
+          card.hidden = key === "all"
+            ? card.hasAttribute("data-reel-only")
+            : !card.dataset.reelCategory?.split(/\s+/).includes(key);
         }
         visibleCards = cards.filter(card => !card.hidden);
         const count = visibleCards.length;
