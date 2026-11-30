@@ -49,7 +49,6 @@
 .sm-fields dd { margin: 5px 0 0; font-size: clamp(1.02rem, 1.38vw, 1.32rem); letter-spacing: -.025em; line-height: 1.24; }
 .sm-fields small { display: block; margin-top: 5px; font-size: .85rem; letter-spacing: 0; line-height: 1.4; color: var(--sm-paper-muted); }
 .sm-fields .sm-destination { grid-column: 1 / -1; border-top: 1px solid #b9b9ac; }
-.sm-destination code { font: 500 clamp(.92rem, 1.3vw, 1.18rem)/1.4 ui-monospace, Menlo, monospace; overflow-wrap: anywhere; }
 .sm-destination a { text-decoration: underline; text-underline-offset: .22em; text-decoration-thickness: 1px; }
 .sm-decision { flex: 1; background: var(--glass-surface, var(--surface)); color: #faf7ef; padding: clamp(15px, 1.6vw, 24px) clamp(16px, 2vw, 34px) clamp(19px, 2vw, 30px); border-radius: var(--radius-media, 14px); box-shadow: var(--service-edge); }
 .sm-decision > span { color: #e7b492; }

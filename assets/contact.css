@@ -262,7 +262,7 @@
 .ct-dialog .ct-head p { display: none; }
 .ct-dialog .ct-form { grid-template: "fields" auto "channels" auto "submit" auto / minmax(0, 1fr); gap: 18px; padding-top: 22px; }
 .ct-dialog .ct-pair { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px 12px; }
-.ct-dialog .ct-details-toggle {
+:is(.ct-dialog, .ct-section[data-contact-page]) .ct-details-toggle {
   display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; align-items: center;
   width: 100%; min-height: 44px; margin-top: 12px; padding: 7px 0;
   border: 0; background: transparent; color: var(--text); font: inherit; text-align: left; cursor: pointer;
@@ -274,9 +274,9 @@
 .ct-details-toggle[aria-expanded="true"]::after { transform: rotate(225deg); }
 .ct-details-toggle[aria-expanded="true"] .ct-details-current { display: none; }
 .ct-details-current { grid-column: 1; color: var(--muted); font-size: .86rem; }
-.ct-dialog .ct-details-toggle[aria-expanded="false"] + .ct-details { display: none; }
-.ct-dialog .ct-details { margin: 8px 0 0; }
-.ct-dialog .ct-details legend { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
+:is(.ct-dialog, .ct-section[data-contact-page]) .ct-details-toggle[aria-expanded="false"] + .ct-details { display: none; }
+:is(.ct-dialog, .ct-section[data-contact-page]) .ct-details { margin: 8px 0 0; }
+:is(.ct-dialog, .ct-section[data-contact-page]) .ct-details legend { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
 .ct-dialog .ct-details > label { margin-top: 10px; }
 .ct-dialog .ct-methods legend { margin-bottom: 7px; font-size: 1rem; letter-spacing: normal; }
 .ct-dialog .ct-channel-list { display: flex; flex-wrap: wrap; gap: 4px; }
@@ -302,6 +302,11 @@ html.ct-locked { overflow: hidden; scrollbar-gutter: stable; }
 .ct-section[data-contact-page] { padding-top: 0; }
 /* The Contacts page already introduces this form. Its heading returns in the dialog. */
 .ct-section[data-contact-page] .ct-head { display: none; }
+.ct-quick { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.ct-quick .btn { padding-inline: clamp(12px, 1.5vw, 22px); }
+.ct-quick .btn-quiet { border-color: var(--ct-field-line); color: var(--text); }
+.ct-quick .btn-quiet svg { display: block; width: 18px; height: 18px; }
+.ct-quick a:focus-visible { outline: 2px solid var(--copper); outline-offset: 3px; }
 
 @media (max-width: 880px) {
   .ct-fields .ct-pair { grid-template-columns: 1fr; }
@@ -324,8 +329,12 @@ html.ct-locked { overflow: hidden; scrollbar-gutter: stable; }
   .ct-dialog .ct-fields label { gap: 5px; }
   .ct-dialog .ct-fields input { padding-block: 10px; }
 }
+@media (max-width: 380px) {
+  .ct-quick .btn { padding-inline: 8px; gap: 10px; }
+}
 @media (hover: hover) and (pointer: fine) {
   .ct-primary:hover { background: color-mix(in srgb, var(--copper) 80%, var(--text)); }
+  .ct-quick .btn-quiet:hover { border-color: var(--copper); color: var(--copper); }
   .ct-channel-direct:hover, .ct-channel:not(:has(input:checked)):hover { background: var(--surface); color: var(--text); }
   .ct-copy:hover, .ct-close:hover { color: var(--copper); }
   .ct-fields :is(textarea, input):hover, .ct-select:has(select:enabled:hover) > span { border-color: var(--muted); }

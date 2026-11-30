@@ -44,6 +44,7 @@
 .do-page .do-included { margin-top:14px; max-width:75ch }
 .do-handoff { display:grid; grid-template-columns:1fr 1fr; gap:clamp(24px,5vw,76px) }
 .do-handoff h2 { font-size:clamp(26px,2.4vw,36px); margin-bottom:10px }
+.do-handoff .do-report { margin-top:12px }
 .do-related { display:flex; flex-wrap:wrap; gap:8px 32px; padding-block:28px 48px }
 @media(max-width:800px) {
   .do-hero > div { align-items:start; flex-wrap:wrap; gap:18px }

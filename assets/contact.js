@@ -21,6 +21,7 @@
   const manual = form.querySelector("[data-copy-manual]");
   const hint = form.querySelector("#ct-channel-hint");
   const action = form.querySelector("[data-contact-action]");
+  const actionButton = action.closest("button");
   const formats = {
     new: { service:"development", task:"new-site" },
     current: { service:"development", task:"improvements" },
@@ -29,7 +30,7 @@
   const hints = {
     draft: "При открытии черновика мессенджер получит имя, телефон и заполненные детали проекта. Проверьте текст перед отправкой.",
     profile: "Скопируйте текст заявки и вставьте его в сообщение после перехода в профиль.",
-    phone: "Откроется приложение для звонка. При желании можно сохранить текст задачи в буфер обмена.",
+    phone: "Позвонить можно сразу. Заполните поля, если хотите скопировать текст обращения.",
   };
   let trigger = null;
   let triggerMenu = null;
@@ -37,6 +38,7 @@
   let waitingForHistory = false;
   let currentContext = "";
   let appliedPreset;
+  let inlineDetailsExpanded;
 
   // The native controls remain interactive. Their visible captions can wrap long offer names.
   function syncSelectCaptions() {
@@ -86,6 +88,7 @@
     const method = selectedMethod();
     hint.textContent = hints[method.dataset.mode];
     action.textContent = method.dataset.action;
+    actionButton.formNoValidate = method.dataset.mode === "phone";
     copyButton.hidden = method.dataset.mode === "draft";
     copyStatus.textContent = "";
     manual.hidden = true;
@@ -164,9 +167,10 @@
     }
     if (applyPreset) changeContext(preset);
     if (dialog.open) return;
-    detailsToggle.setAttribute("aria-expanded", "false");
+    inlineDetailsExpanded = detailsToggle.getAttribute("aria-expanded");
     // Keep the section's place while its form is in the modal top layer.
     slot.style.minHeight = slot.getBoundingClientRect().height + "px";
+    detailsToggle.setAttribute("aria-expanded", "false");
     document.documentElement.classList.add("ct-locked");
     panel.append(content);
     dialog.showModal();
@@ -181,6 +185,7 @@
     if (!dialog.open) return;
     dialog.close();
     slot.append(content);
+    detailsToggle.setAttribute("aria-expanded", inlineDetailsExpanded);
     slot.style.removeProperty("min-height");
     document.documentElement.classList.remove("ct-locked");
     delete dialog.dataset.closing;
@@ -256,7 +261,7 @@
   dialog.addEventListener("cancel", event => { event.preventDefault(); requestClose(); });
   dialog.addEventListener("keydown", event => {
     if (event.key !== "Tab") return;
-    const last = !manual.hidden ? manual.querySelector("textarea") : !copyButton.hidden ? copyButton : action.closest("button");
+    const last = !manual.hidden ? manual.querySelector("textarea") : !copyButton.hidden ? copyButton : actionButton;
     if (event.shiftKey && (document.activeElement === closeButton || document.activeElement === title)) {
       event.preventDefault();
       last.focus();

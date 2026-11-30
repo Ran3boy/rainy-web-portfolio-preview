@@ -500,12 +500,24 @@
   text-wrap: initial;
 }
 .sv-page .sh-seo-lead p { margin-block: 18px 10px; max-width: 44ch; }
-.sv-page .sh-seo-lead .sh-inline {
+.sh-page-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 18px;
+}
+.sh-page-jump a {
   display: inline-flex;
   align-items: center;
   gap: .55em;
   min-height: 44px;
+  color: var(--text);
+  font-size: .92rem;
+  text-decoration: underline;
+  text-decoration-color: var(--muted);
+  text-underline-offset: .22em;
 }
+.sh-page-jump a:hover, .sh-page-jump svg { color: var(--copper); }
+#seo-first-month, #seo-cases, #service-details-seo { scroll-margin-top: 32px; }
 .sh-first-month { background: var(--glass-surface, var(--surface)); padding: clamp(23px, 3vw, 44px); border-radius: var(--radius-surface, 20px); box-shadow: var(--service-edge); }
 .sv-page .sh-first-month h2 { font-size: clamp(1.6rem, 2.65vw, 2.65rem); text-wrap: initial; }
 .sv-page .sh-first-month ol {
@@ -529,10 +541,11 @@
   color: var(--text);
 }
 .sh-seo-start a:hover, .sh-seo-start a:focus-visible { background: var(--surface-soft); }
-.sh-start-name { display: flex; justify-content: space-between; align-items: baseline; gap: .6em; }
-.sh-start-name svg { flex: none; color: var(--copper); }
 .sh-seo-start strong { font-size: clamp(1.12rem, 1.85vw, 1.68rem); line-height: 1.18; font-weight: 550; color: var(--copper); }
 .sh-start-scope { font-size: .9rem; line-height: 1.45; color: var(--muted); }
+.sh-start-action { margin-top: auto; padding-top: .5em; font-size: .9rem; color: var(--text); text-underline-offset: .25em; }
+.sh-start-action svg { margin-inline-start: .25em; color: var(--copper); }
+.sh-seo-start a:hover .sh-start-action { text-decoration: underline; }
 @media (max-width: 960px) {
   .sv-page .sh-seo-mast { column-gap: 24px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
 }

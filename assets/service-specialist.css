@@ -27,7 +27,7 @@
   letter-spacing: -.045em;
   color: #c9b6a5;
 }
-.sv-page .sp-heading > p,
+.sv-page .sp-geo-intro > p,
 .sv-page .sp-pf-head > p,
 .sv-page .sp-local-title > p {
   color: #cecec8;
@@ -50,9 +50,14 @@
 .sp-tabs button[aria-selected=true] { background: var(--sp-active-color); color: var(--sp-active-ink) }
 .sp-tabs button:focus-visible { outline: 2px solid currentColor; outline-offset: -5px }
 .sp-label { font-size: .82rem; line-height: 1.4; font-weight: 600 }
+.sp-geo-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 18px; margin-top: 16px }
+.sp-geo-actions .sv-enquire { margin: 0; gap: 10px; min-height: 44px; background: var(--copper) }
+.sp-geo-actions .sv-enquire:hover { background: var(--text) }
+.sv-page .sp-geo-actions .sp-text-link { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; margin: 0 }
+.sp-geo-actions svg { flex: none }
 .sp-geo-example {
-  --sp-active-color: #34322d;
-  --sp-active-ink: #fff8ea;
+  --sp-active-color: var(--copper);
+  --sp-active-ink: var(--bg);
   padding-bottom: clamp(50px, 6vw, 94px);
 }
 .sp-geo-head {
@@ -65,13 +70,14 @@
 .sv-page .sp-geo-head h2 { font-size: clamp(1.35rem, 2.1vw, 1.9rem); letter-spacing: -.04em }
 .sv-page .sp-geo-head p { color: #bebeb7; font-size: .88rem }
 .sp-proof {
-  color: #302c27;
-  background: #e9e3d7;
+  color: var(--text);
+  background: var(--glass-surface, var(--surface));
+  box-shadow: var(--service-edge);
   padding: clamp(25px, 4vw, 64px);
   border-radius: var(--radius-surface, 20px);
 }
-.sp-proof-top { display: flex; align-items: baseline; gap: clamp(16px, 3vw, 50px); padding-bottom: 18px; border-bottom: 1px solid #aaa398 }
-.sp-proof-top > span { color: #695e51; font-size: .9rem; flex: none }
+.sp-proof-top { display: flex; align-items: baseline; gap: clamp(16px, 3vw, 50px); padding-bottom: 18px; border-bottom: 1px solid var(--line) }
+.sp-proof-top > span { color: var(--muted); font-size: .9rem; flex: none }
 .sv-page .sp-proof-top > p { color: inherit; font-size: clamp(1.04rem, 1.6vw, 1.5rem); font-weight: 550 }
 .sp-proof .sp-tabs { margin: 21px 0 15px }
 .sp-proof-page {
@@ -79,14 +85,14 @@
   grid-template-columns: minmax(0, 1.75fr) minmax(15rem, .72fr);
   gap: clamp(30px, 7%, 94px);
   align-items: end;
-  min-height: clamp(215px, 18vw, 268px);
+  min-height: clamp(168px, 15vw, 220px);
   padding: 16px 0 2px;
 }
-.sp-proof-page + .sp-proof-page:not([hidden]) { border-top: 1px solid #b7ad9e }
+.sp-proof-page + .sp-proof-page:not([hidden]) { border-top: 1px solid var(--line) }
 [data-sv-ready] .sp-proof-page + .sp-proof-page:not([hidden]) { border-top: none }
-.sp-proof-copy .sp-label { color: #695e51 }
+.sp-proof-copy .sp-label { color: var(--muted) }
 .sv-page .sp-proof-copy > p {
-  color: #25241e;
+  color: var(--text);
   margin-top: 14px;
   line-height: 1.03;
   font-size: clamp(2.25rem, 4.3vw, 4.55rem);
@@ -98,14 +104,22 @@
   font-family: Georgia, "Times New Roman", serif;
   font-weight: 400;
   letter-spacing: -.045em;
-  color: #80432d;
+  color: var(--copper);
   text-decoration: underline;
   text-decoration-thickness: .04em;
   text-underline-offset: .14em;
 }
-.sp-proof-note { border-top: 1px solid #9e7960; padding-top: 13px }
-.sv-page .sp-proof-note h3 { font-size: 1.02rem; letter-spacing: -.018em; line-height: 1.3; color: #573e30 }
-.sv-page .sp-proof-note p { font-size: .98rem; line-height: 1.47; color: #474139; margin-top: 8px }
+.sp-proof-note { border-top: 1px solid var(--line); padding-top: 13px }
+.sv-page .sp-proof-note h3 { font-size: 1.02rem; letter-spacing: -.018em; line-height: 1.3; color: var(--text) }
+.sv-page .sp-proof-note p { font-size: .98rem; line-height: 1.47; color: var(--muted); margin-top: 8px }
+.sp-report { margin: clamp(24px, 3vw, 40px) 0 0; padding-top: 20px; border-top: 1px solid var(--line); scroll-margin-top: 32px }
+.sp-report figcaption { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 16px; margin-bottom: 12px }
+.sv-page .sp-report h3 { font-size: clamp(1.12rem, 1.7vw, 1.48rem); color: var(--text) }
+.sv-page .sp-report figcaption p { font-size: .84rem; color: var(--copper) }
+.sp-report dl { display: grid; gap: 8px; margin: 0; font-size: .94rem; line-height: 1.45 }
+.sp-report dl > div { display: grid; grid-template-columns: minmax(7.5rem, .24fr) minmax(0, 1fr); gap: 0 18px }
+.sp-report dt { color: var(--muted) }
+.sp-report dd { margin: 0 }
 .sp-geo-formats,
 .sp-risk-layout,
 .sp-platform-inner {
@@ -254,7 +268,7 @@
 }
 @media (max-width: 800px) {
   .sv-page .sp-heading, .sv-page .sp-pf-head { grid-template-columns: minmax(0, 1fr); gap: 14px }
-  .sv-page .sp-heading p, .sv-page .sp-pf-head p { max-width: 55ch }
+  .sv-page .sp-geo-intro > p, .sv-page .sp-pf-head p { max-width: 55ch }
   .sp-local-hero { grid-template-columns: minmax(0, .9fr) minmax(0, 1fr); grid-template-areas: "heading map" "tasks tasks" }
   .sp-map-sheet { min-height: 270px }
   .sp-map-task .sp-tabs { margin-bottom: 14px }
@@ -275,6 +289,7 @@
   .sp-proof-page { grid-template-columns: minmax(0, 1fr); gap: 22px; padding: 10px 0 }
   .sv-page .sp-proof-copy > p { margin-top: 8px; font-size: clamp(2.1rem, 8.2vw, 3rem) }
   .sp-proof-note { padding-top: 10px }
+  .sp-report dl > div { grid-template-columns: minmax(0, 1fr) }
   .sp-geo-formats,.sp-risk-layout,.sp-platform-inner { grid-template-columns: minmax(0, 1fr); row-gap: 25px }
   .sp-measures { grid-template-columns: minmax(0, 1fr); gap: 9px }
   .sp-measure-top { flex-direction: row; min-height: auto; align-items: center }
