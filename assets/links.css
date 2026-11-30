@@ -7,6 +7,8 @@ a[href], a[href] *, .ww-feature-link, .se-exhibit figcaption {
   background-color: color-mix(in srgb, currentColor 9%, transparent);
   border-radius: 4px;
 }
+/* The whole case is clickable, so the title needs no separate hover fill. */
+.ww-case:hover { background-color: transparent; }
 :where(main p, main dd) > :where(a[href]:not([class], :has(img, svg, [aria-hidden="true"]))) {
   font-weight: 600;
 }
