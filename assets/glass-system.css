@@ -123,7 +123,7 @@
   box-shadow: var(--glass-highlight), var(--glass-shadow);
 }
 
-:is(.ed-home.journal-home, .ww-section, .ct-section:not([data-contact-page])) {
+:is(.ed-home.journal-home, .sd-section, .ww-section, .ct-section:not([data-contact-page])) {
   border-radius: var(--radius-band);
 }
 
