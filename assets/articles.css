@@ -119,16 +119,12 @@
   line-height: 1.48;
   color: var(--journal-dim);
 }
-.journal-story:focus-visible :is(h2, h3), .journal-story:active :is(h2, h3) {
-  text-decoration: underline;
-  text-underline-offset: .15em;
-  text-decoration-thickness: 1px;
+.journal-story:is(:focus-visible, :active) :is(h2, h3) {
+  color: var(--journal-accent);
 }
 @media (hover: hover) and (pointer: fine) {
   .journal-story:hover :is(h2, h3) {
-    text-decoration: underline;
-    text-underline-offset: .15em;
-    text-decoration-thickness: 1px;
+    color: var(--journal-accent);
   }
   @media (prefers-reduced-motion: no-preference) {
     .journal-cover > img { transition: transform .38s cubic-bezier(.22,.67,.24,1); }
@@ -146,8 +142,7 @@
 .journal-text-entry h2 { margin-top: 0; }
 .journal-text-entry h2 a, .ed-byline, .ed-crumb a { text-decoration: none; }
 .journal-text-entry h2 a:hover, .ed-byline:hover, .ed-crumb a:hover {
-  text-decoration: underline;
-  text-underline-offset: .19em;
+  color: var(--copper);
 }
 .ed-arrow { font-weight: 400; color: var(--copper); }
 .ed-directory-head h1, .ed-mast h1, .ed-prose h2 { font-weight: 500; text-wrap: balance; }

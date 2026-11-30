@@ -3,12 +3,6 @@
 a[href], a[href] *, .ww-feature-link, .se-exhibit figcaption {
   text-decoration-line: none !important;
 }
-:where(a[href]:hover) {
-  background-color: color-mix(in srgb, currentColor 9%, transparent);
-  border-radius: 4px;
-}
-/* The whole case is clickable, so the title needs no separate hover fill. */
-.ww-case:hover { background-color: transparent; }
 :where(main p, main dd) > :where(a[href]:not([class], :has(img, svg, [aria-hidden="true"]))) {
   font-weight: 600;
 }
@@ -70,9 +64,7 @@ a[href], a[href] *, .ww-feature-link, .se-exhibit figcaption {
 .ww-sources a { min-height: 36px; }
 .sv-page .sh-proof .sh-source { min-height: 38px; }
 @media (hover:hover) {
-  .ed-prose section :is(p,li,dd) a:hover {
-    color: #fff2e8; background: #382d25; border-radius: 2px;
-  }
+  :where(main :is(p, dd) > a[href]:not([class])):hover { color: var(--copper); }
   .sv-page .sh-proof .sh-source:hover, .ww-sources a:hover { border-color: currentColor; }
   .rw-inner .sh-order:hover .sh-link-arrow { border-color: currentColor; }
 }

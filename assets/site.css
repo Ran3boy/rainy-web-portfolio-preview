@@ -486,8 +486,9 @@ html:has(#rw-finder[open]) {
 .finder-group-2 a span {
   color: var(--copper);
 }
-.finder-group-2 a:hover {
-  background: #2c2e2f;
+.finder-group-2 a:is(:hover, :focus-visible) {
+  color: var(--copper);
+  border-bottom-color: currentColor;
 }
 .site-foot-2 {
   background: #0d0e10;
