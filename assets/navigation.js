@@ -110,9 +110,11 @@
       : "Совпадений нет. Попробуйте другое название.";
   }
   let opener;
+  let origin;
   let waitingForHistory = false;
   function show(resetQuery) {
     if (dialog.open || document.querySelector("dialog[open]")) return;
+    origin = { url: location.href, left: scrollX, top: scrollY };
     opener = document.activeElement;
     if (
       !opener ||
@@ -151,6 +153,8 @@
   dialog.addEventListener("close", () => {
     if (dialog.open) return;
     if (opener?.isConnected) opener.focus({ preventScroll: true });
+    if (origin?.url === location.href)
+      scrollTo({ left: origin.left, top: origin.top, behavior: "instant" });
   });
   dialog.addEventListener("click", (e) => {
     // Following the current fragment again does not produce a navigation event.
