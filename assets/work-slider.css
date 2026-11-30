@@ -134,10 +134,10 @@
 .ww-reel-case:focus-visible { outline: 3px solid var(--copper); outline-offset: -3px; }
 .ww-reel-case:focus-visible .ww-reel-art { outline: 3px solid var(--copper); outline-offset: -3px; }
 .ww-reel-art { position: relative; aspect-ratio: 2.35; overflow: hidden; background: var(--surface-soft); }
-.ww-reel-art img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
-.ww-reel-art--mark img { width: min(100%, 180px); margin: auto; padding: 10px; object-fit: contain; }
+.ww-reel-art > img { position: absolute; display: block; }
+.ww-reel-art:not(.case-cover) > img { inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.ww-reel-art--mark:not(.case-cover) > img { width: min(100%, 180px); margin: auto; padding: 10px; object-fit: contain; }
 .ww-reel-caption { display: grid; gap: 5px; flex: 1; align-content: start; position: relative; padding: clamp(16px, 1.7vw, 26px); }
-.ww-reel-case:not(:has(.ww-reel-art)) .ww-reel-caption { align-content: center; }
 .ww-reel-kind { margin: 0; padding-right: 24px; color: var(--copper); font-size: clamp(12px,.95vw,15px); }
 .ww-reel-caption h4 { margin: 0; padding-right: 21px; font-size: clamp(23px,2.25vw,34px); line-height: 1.07; font-weight: 500; letter-spacing: -.045em; }
 .ww-reel-reading { margin-top: 6px; }

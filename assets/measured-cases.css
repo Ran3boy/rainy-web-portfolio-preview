@@ -1,7 +1,9 @@
 /* Verified calendar comparisons; all values stay visible without JS or hover. */
 .mc-case { --mc-space:clamp(42px,6vw,86px); padding-bottom:clamp(32px,5vw,72px); }
 .mc-case .mc-crumb { padding-block:22px 30px; }
-.mc-case .mc-header { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.85fr); gap:24px 7%; align-items:end; padding-block:clamp(18px,3vw,42px) var(--mc-space); }
+.mc-case .mc-header { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.85fr); gap:24px 7%; align-items:center; padding-block:clamp(18px,3vw,42px) var(--mc-space); }
+.mc-header-context { display:grid; gap:18px; }
+.mc-header-context .case-cover { border-radius:clamp(12px,1.4vw,20px); }
 .rw-inner .mc-case h1 { margin:10px 0 0; font-size:clamp(42px,6.7vw,96px); line-height:1.01; letter-spacing:-.055em; overflow-wrap:anywhere; }
 .rw-inner .mc-case h2 { font-size:clamp(27px,3.4vw,48px); line-height:1.09; letter-spacing:-.043em; font-weight:500; margin:0; }
 .rw-inner .mc-case p { line-height:1.5; margin:0; }
