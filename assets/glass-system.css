@@ -76,7 +76,7 @@
   border-radius: 6px;
 }
 
-.rw-faq-item[open] {
+.rw-faq-item::before {
   background: var(--glass-surface);
   box-shadow: inset 0 0 0 1px var(--glass-border), var(--glass-highlight);
 }
