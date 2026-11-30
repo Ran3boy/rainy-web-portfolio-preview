@@ -1,7 +1,7 @@
 (() => {
   const motion = matchMedia("(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) and (forced-colors: none)");
   const surfaces = [
-    ".ww-advertising", ".ww-report", ".ww-reel-case", ".quote-sheet", ".eg-card", ".sd-panels",
+    ".ww-advertising", ".ww-report", ".ww-reel-case", ".quote-sheet", ".eg-card", ".sd-panels", ".rw-lead-card",
     ".lc-spread", ".da-spread", ".case-site-feature", ".mc-work", ".mc-archive-entry", ".ec-volt-edition",
     ".mc-result:not(.mc-svyatsy .mc-result)", ".paid-case-teaser", ".case-sequence > a",
     ".sd-surface", ".sl-commission", ".sl-delivery", ".sh-proof", ".sh-seo-implementation",

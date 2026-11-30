@@ -39,6 +39,7 @@
   let currentContext = "";
   let appliedPreset;
   let inlineDetailsExpanded;
+  let preparedNote = "";
 
   // The native controls remain interactive. Their visible captions can wrap long offer names.
   function syncSelectCaptions() {
@@ -166,11 +167,18 @@
       triggerMenu = origin.closest("details[open]");
     }
     if (applyPreset) changeContext(preset);
+    const field = form.elements.note;
+    if (applyPreset && preset.note && (preset.note !== preparedNote || !field.value.startsWith(preparedNote))) {
+      const existing = preparedNote && field.value.startsWith(preparedNote)
+        ? field.value.slice(preparedNote.length).trimStart() : field.value.trim();
+      preparedNote = preset.note;
+      field.value = [preparedNote, existing].filter(Boolean).join("\n\n");
+    }
     if (dialog.open) return;
     inlineDetailsExpanded = detailsToggle.getAttribute("aria-expanded");
     // Keep the section's place while its form is in the modal top layer.
     slot.style.minHeight = slot.getBoundingClientRect().height + "px";
-    detailsToggle.setAttribute("aria-expanded", "false");
+    detailsToggle.setAttribute("aria-expanded", String(Boolean(preset.note) || preset.task === "express-audit"));
     document.documentElement.classList.add("ct-locked");
     panel.append(content);
     dialog.showModal();
@@ -249,7 +257,8 @@
     const anchor = event.target.closest?.("a[data-enquire]");
     if (!anchor || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
-    openFrom(getPreset(new URL(anchor.href).searchParams, anchor), anchor);
+    const origin = anchor.hasAttribute("data-audit-action") ? document.querySelector(".rw-floating-contact") : anchor;
+    openFrom(getPreset(new URL(anchor.href).searchParams, anchor), origin);
   }, true);
   document.addEventListener("submit", event => {
     const estimate = event.target.closest?.("form[data-contact-trigger-form]");
@@ -257,6 +266,10 @@
     event.preventDefault();
     openFrom(getPreset(new URLSearchParams(new FormData(estimate)), estimate), event.submitter || estimate.querySelector('button[type="submit"]'));
   }, true);
+  document.addEventListener("rw:lead-enquiry", event => {
+    const { preset, origin } = event.detail;
+    openFrom(preset, origin);
+  });
   closeButton.addEventListener("click", requestClose);
   dialog.addEventListener("cancel", event => { event.preventDefault(); requestClose(); });
   dialog.addEventListener("keydown", event => {
