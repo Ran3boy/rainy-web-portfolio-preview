@@ -8,10 +8,10 @@
 .tg-intro h1 { font-size:clamp(42px,4.65vw,78px); max-width:16ch; }
 .tg-intro > p { margin-top:24px; font-size:clamp(17px,1.5vw,22px); max-width:44ch; }
 .tg-hero-actions { margin-top:clamp(24px,2.7vw,40px); display:flex; flex-wrap:wrap; align-items:center; gap:8px 22px; }
-.tg-button,.tg-text-link,.tg-link,.tg-inline-link,.tg-related a { display:inline-flex; align-items:center; gap:.7em; min-height:44px; }
+.tg-button,.tg-text-link,.tg-link,.tg-inline-link { display:inline-flex; align-items:center; gap:.7em; min-height:44px; }
 .tg-button { background:var(--copper); color:var(--bg); padding:13px 18px; border-radius:var(--radius-ui, 12px); font-weight:600; }
 .tg-button:hover { background:var(--text); }
-.tg-page :is(.tg-text-link,.tg-link,.tg-inline-link,.tg-related a):hover { text-decoration:underline; text-underline-offset:.23em; }
+.tg-page :is(.tg-text-link,.tg-link,.tg-inline-link):hover { text-decoration:underline; text-underline-offset:.23em; }
 .tg-text-link,.tg-inline-link { color:var(--copper); }
 .tg-choice { padding-block:clamp(14px,2vw,32px) 0; scroll-margin-block:100px; }
 .tg-choice-grid { display:grid; grid-template-columns:minmax(190px,.7fr) minmax(0,2.3fr); margin-top:24px; }
@@ -33,7 +33,7 @@
 .tg-result { background:var(--surface-soft); display:flex; flex-direction:column; align-items:flex-start; justify-content:space-between; gap:16px; border-radius:var(--radius-surface, 20px); }
 .tg-result dt { font-size:14px; color:var(--muted); margin-bottom:10px; }
 .tg-result dd { font-size:clamp(18px,1.55vw,24px); line-height:1.3; letter-spacing:-.035em; }
-.tg-link,.tg-related a { color:var(--copper); }
+.tg-link { color:var(--copper); }
 .tg-scope { padding-block-start:clamp(48px,6.4vw,96px); scroll-margin-block:100px; }
 .tg-price-intro { display:grid; grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); gap:24px; align-items:start; }
 .tg-price-intro p { font-size:clamp(17px,1.45vw,21px); max-width:56ch; }
@@ -45,7 +45,6 @@
 .tg-expenses { display:grid; grid-template-columns:1fr 1fr; gap:24px 42px; margin-top:26px; }
 .tg-expenses h3 { font-size:22px; }
 .tg-expenses p { color:var(--muted); margin-top:8px; max-width:58ch; }
-.tg-related { display:flex; flex-wrap:wrap; gap:6px 30px; padding-block:32px clamp(30px,4vw,60px); }
 @media (max-width:940px) {
   .tg-hero { grid-template-columns:minmax(0,1fr) minmax(0,.9fr); gap:22px; }
   .tg-intro h1 { font-size:clamp(36px,4.3vw,48px); }

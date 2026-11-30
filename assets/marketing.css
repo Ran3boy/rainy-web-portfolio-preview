@@ -42,10 +42,6 @@
 .ms-delivery li > span { flex:0 0 28px; font-size:12px; color:var(--copper); margin-top:6px; }
 .ms-agreement { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:60px; padding-block:30px 58px; }
 .ms-agreement h2 { font-size:28px; line-height:1.2; margin:14px 0 18px; }
-.ms-related { padding-block:12px 34px; }
-.ms-related > div { display:flex; flex-wrap:wrap; gap:12px 35px; margin-top:12px; }
-.ms-related a { display:inline-flex; gap:16px; align-items:center; padding-block:12px; font-size:17px; }
-.ms-page .ms-all { color:var(--muted); font-size:14px; margin-top:12px; }
 .ms-directory { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:34px; padding:10px 0 48px; }
 .sd-directory .ms-directory-heading { margin:0 0 4px; color:var(--copper); font-size:18px; font-weight:500; }
 .ms-directory ul { list-style:none; padding:14px 0 0; }

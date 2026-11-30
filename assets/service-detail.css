@@ -37,10 +37,6 @@
 .sl-delivery li { font-size: clamp(19px,1.7vw,24px); line-height: 1.45; letter-spacing: -.025em; }
 .sl-agreement { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: clamp(28px,8vw,120px); padding-top: clamp(40px,5.4vw,78px); }
 .sl-agreement h2 { font-size: clamp(24px,2.05vw,30px); margin-bottom: 14px; letter-spacing: -.035em; }
-.sl-related { padding-block: clamp(46px,5.4vw,80px) 24px; }
-.sl-related > div { display: flex; flex-wrap: wrap; gap: 10px 30px; margin-top: 12px; }
-.sl-related a { display: inline-flex; align-items: center; gap: 12px; padding-block: 12px; font-size: 16px; }
-.sl-page .sl-parent { display: flex; width: fit-content; margin-top: 12px; color: var(--muted); font-size: 14px; }
 .sl-page a:not(.sl-cta):hover { color: var(--copper); }
 @media (prefers-reduced-motion: no-preference) {
   .sl-page a { transition: color .18s ease, background .18s ease; }

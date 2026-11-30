@@ -72,9 +72,6 @@
 .ca-request h3 { font-size:18px; flex-shrink:0; }
 .ca-request ul { list-style:none; display:flex; flex-wrap:wrap; gap:8px; padding:0; }
 .ca-request li { font-size:13px; padding:9px 12px; color:var(--muted); background:var(--bg); border-radius:var(--radius-ui, 12px); }
-.ca-related { display:flex; flex-wrap:wrap; gap:12px 34px; padding-block:0 20px; }
-.ca-related a { display:inline-flex; align-items:center; gap:18px; font-size:15px; min-height:44px; color:var(--muted); }
-.ca-related a:hover { color:var(--copper); }
 @media (prefers-reduced-motion:no-preference) {
   .ca-offer[data-sv-interacted] .ca-panel:not([hidden]) { animation:ca-enter .24s ease-out; }
   @keyframes ca-enter { from { transform:translateY(5px); } to { transform:none; } }
@@ -131,8 +128,6 @@
   .ca-fee dd { font-size:15px; }
   .ca-request { padding-top:28px; }
   .ca-request li { font-size:12px; }
-  .ca-related { gap:0 24px; }
-  .ca-related a { font-size:14px; }
 }
 .ca-page .ca-format-link { display:inline-flex; align-items:center; gap:10px; min-height:44px; margin-top:8px; text-decoration:underline; text-underline-offset:4px; color:var(--bg); }
 .ca-page .ca-format-link:focus-visible { outline-color:var(--bg) }

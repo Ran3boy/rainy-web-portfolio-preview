@@ -23,7 +23,6 @@
 }
 .sv-crumb { padding-block: clamp(16px, 2.3vw, 34px) 0; }
 .sv-page :where(button, a, summary, [tabindex]):focus-visible { outline: 3px solid #b47141; outline-offset: 4px; }
-.sv-page .sv-related-nav { display: flex; flex-wrap: wrap; align-items: baseline; gap: 20px 42px; justify-content: space-between; padding-block: 24px 45px; }
 .sv-budget { margin-top: clamp(28px, 4.8vw, 76px); padding-block: clamp(34px, 4.2vw, 66px); }
 .sv-budget-grid { display: grid; grid-template-columns: .9fr 1.05fr 1.05fr; gap: clamp(24px, 5vw, 80px); }
 .sv-budget h2, .sd-index-close h2 { color: var(--text); font-size: clamp(2.4rem, 4.2vw, 4rem); }

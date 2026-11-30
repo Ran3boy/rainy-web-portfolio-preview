@@ -63,8 +63,6 @@
 .pc-estimate p { max-width:57ch; }
 .pc-estimate p+p { margin-top:14px; }
 .pc-page .pc-estimate h2 { margin:0; }
-.pc-related { display:flex; flex-wrap:wrap; align-items:center; gap:0 clamp(18px,3vw,44px); padding-block:clamp(28px,4.5vw,68px); }
-.pc-related a { display:flex; align-items:center; gap:8px; min-height:44px; color:var(--copper); }
 @media (max-width:800px) {
   .pc-hero,.pc-page .pc-choice,.pc-page .pc-estimate { gap:24px; }
   .pc-sheet { padding:22px; }

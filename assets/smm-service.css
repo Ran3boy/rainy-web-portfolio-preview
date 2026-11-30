@@ -33,9 +33,6 @@
 .smm-brief p { max-width:62ch; font-size:clamp(16px,1.4vw,20px); }
 .smm-brief p+p { margin-top:12px; color:var(--muted); }
 .smm-page .smm-brief a { color:var(--copper); text-decoration:underline; text-underline-offset:.2em; }
-.smm-related svg { color:var(--copper); flex:none; }
-.smm-related { display:flex; flex-wrap:wrap; gap:5px 26px; padding-block:clamp(28px,4vw,54px); }
-.smm-related a { display:inline-flex; min-height:44px; align-items:center; gap:8px; text-decoration:none; }
 .smm-page :is(a,button,summary):hover { text-decoration:underline; text-underline-offset:.22em; }
 .smm-page :is(a,button,summary,.smm-panel):focus-visible { outline:3px solid var(--copper); outline-offset:3px; }
 .smm-action:focus-visible { outline-color:var(--text); }
