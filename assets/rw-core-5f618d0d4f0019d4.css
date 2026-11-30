@@ -3,73 +3,16 @@
   font-family: "Onest";
   font-style: normal;
   font-display: swap;
-  font-weight: 400;
-  src: url(/rainy-web-portfolio-preview/assets/shared/onest-cyrillic-400-normal.woff2) format("woff2");
+  font-weight: 400 700;
+  src: url(/rainy-web-portfolio-preview/assets/shared/onest-cyrillic-variable-v11.woff2) format("woff2");
   unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
 }
 @font-face {
   font-family: "Onest";
   font-style: normal;
   font-display: swap;
-  font-weight: 400;
-  src: url(/rainy-web-portfolio-preview/assets/shared/onest-latin-400-normal.woff2) format("woff2");
-  unicode-range:
-    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
-    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,
-    U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: "Onest";
-  font-style: normal;
-  font-display: swap;
-  font-weight: 500;
-  src: url(/rainy-web-portfolio-preview/assets/shared/onest-cyrillic-500-normal.woff2) format("woff2");
-  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
-}
-@font-face {
-  font-family: "Onest";
-  font-style: normal;
-  font-display: swap;
-  font-weight: 500;
-  src: url(/rainy-web-portfolio-preview/assets/shared/onest-latin-500-normal.woff2) format("woff2");
-  unicode-range:
-    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
-    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,
-    U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: "Onest";
-  font-style: normal;
-  font-display: swap;
-  font-weight: 600;
-  src: url(/rainy-web-portfolio-preview/assets/shared/onest-cyrillic-600-normal.woff2) format("woff2");
-  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
-}
-@font-face {
-  font-family: "Onest";
-  font-style: normal;
-  font-display: swap;
-  font-weight: 600;
-  src: url(/rainy-web-portfolio-preview/assets/shared/onest-latin-600-normal.woff2) format("woff2");
-  unicode-range:
-    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
-    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,
-    U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: "Onest";
-  font-style: normal;
-  font-display: swap;
-  font-weight: 700;
-  src: url(/rainy-web-portfolio-preview/assets/shared/onest-cyrillic-700-normal.woff2) format("woff2");
-  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
-}
-@font-face {
-  font-family: "Onest";
-  font-style: normal;
-  font-display: swap;
-  font-weight: 700;
-  src: url(/rainy-web-portfolio-preview/assets/shared/onest-latin-700-normal.woff2) format("woff2");
+  font-weight: 400 700;
+  src: url(/rainy-web-portfolio-preview/assets/shared/onest-latin-variable-v11.woff2) format("woff2");
   unicode-range:
     U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
     U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,
@@ -264,6 +207,9 @@ img {
 .desktop-links-2 a[aria-current],
 .desktop-links-2 .section-current {
   background: #ffffff0c;
+}
+.mobile-page-links-2 a:is([aria-current], .section-current) {
+  color: var(--copper);
 }
 .chevron-2 {
   border: solid currentColor;
@@ -580,40 +526,74 @@ html:has(#rw-finder[open]) {
 }
 .foot-wrap-2 {
   display: grid;
-  grid-template-columns: 1fr auto auto auto;
+  grid-template-columns: minmax(170px, 1fr) minmax(0, 4fr);
   align-items: start;
-  gap: clamp(28px, 6vw, 112px);
-  padding-block: 32px 42px;
+  gap: clamp(26px, 4vw, 60px);
+  padding-block: clamp(34px, 5vw, 64px) 25px;
 }
 .foot-brand-2 > a {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  font-size: 19px;
+  font-size: 23px;
   letter-spacing: -0.04em;
   font-weight: 500;
   color: var(--text);
 }
 .foot-brand-2 p {
-  margin-top: 7px;
-  font-size: 13px;
+  margin: 12px 0 0;
+  max-width: 22ch;
+  font-size: 15px;
+  line-height: 1.45;
 }
-.foot-wrap-2 nav,
-.foot-contacts-2 {
+.foot-services-2 {
   display: grid;
-  gap: 5px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px clamp(14px, 2.4vw, 34px);
+}
+.foot-group-2 h2 {
+  margin: 1px 0 8px;
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: -.025em;
+}
+.foot-group-2 ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.foot-group-2 a {
+  display: inline-block;
+  padding-block: 5px;
+  line-height: 1.4;
+}
+.foot-end-2 {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  gap: 12px clamp(16px, 3vw, 42px);
+  align-items: center;
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+}
+.foot-pages-2,
+.foot-contacts-2 {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  column-gap: clamp(13px, 1.9vw, 25px);
+}
+.foot-pages-2 a,
+.foot-contacts-2 a {
+  padding-block: 7px;
+}
+.foot-services-2,
+.foot-end-2 {
   font-size: 14px;
 }
-.foot-wrap-2 nav {
-  grid-template-columns: 1fr 1fr;
-  column-gap: 28px;
-}
-.foot-wrap-2 nav a,
-.foot-contacts-2 a {
-  padding: 4px 0;
-}
-.site-foot-2 a:hover {
-  color: var(--text);
+.site-foot-2 a:is(:hover, :focus-visible, [aria-current]) {
+  color: var(--copper);
 }
 .lost-2 {
   padding-block: 15vh 22vh;
@@ -635,6 +615,9 @@ html:has(#rw-finder[open]) {
   .nav-services-2 > summary {
     padding-inline: 12px;
   }
+}
+@media (max-width: 970px) {
+  .foot-wrap-2 { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 820px) {
   :root { --site-header-height: 83px; }
@@ -671,9 +654,11 @@ html:has(#rw-finder[open]) {
     background: currentColor;
     transform: rotate(90deg);
   }
-  .foot-wrap-2 {
-    gap: 24px;
-  }
+  .foot-end-2 { grid-template-columns: minmax(0, 1fr) auto; }
+  .foot-pages-2 { grid-column: 1 / -1; }
+}
+@media (max-width: 720px) {
+  .foot-services-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 600px) {
   :root { --site-header-height: 76px; }
@@ -717,23 +702,7 @@ html:has(#rw-finder[open]) {
     padding: 0 12px;
     gap: 7px;
   }
-  .foot-wrap-2 {
-    grid-template-columns: 1fr auto;
-    gap: 24px 16px;
-    padding-block: 26px;
-  }
-  .foot-wrap-2 nav {
-    grid-column: 1;
-    grid-row: 2;
-  }
-  .foot-contacts-2 {
-    grid-column: 1;
-    grid-row: 3;
-  }
-  .to-top-2 {
-    grid-column: 2;
-    grid-row: 1;
-  }
+  .foot-group-2 a { padding-block: 7px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .nav-shell-2 *,
