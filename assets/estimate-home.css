@@ -152,10 +152,10 @@
   font-weight: 700;
   line-height: 1.3;
 }
-.quote-prices > div:has(.quote-service-name:active) { background: var(--surface-soft); }
+.quote-prices > div:has(.quote-service-name:active) { background: rgb(255 255 255 / .04); }
 @media (hover: hover) {
   .quote-choice:not(:has(:checked)):hover, .quote-more summary:hover { color: var(--copper); }
-  .quote-prices > div:has(.quote-service-name:hover) { background: var(--surface-soft); }
+  .quote-prices > div:has(.quote-service-name:hover) { background: rgb(255 255 255 / .04); }
   .quote-contact:hover { background: var(--text); border-color: var(--text); }
 }
 @media (prefers-reduced-motion: no-preference) {
