@@ -15,7 +15,7 @@
   scroll-margin-top: 22px;
 }
 
-.ct-content, .ct-form, .ct-fields, .ct-submit, .ct-methods { min-width: 0; }
+.ct-content, .ct-form, .ct-form-scroll, .ct-fields, .ct-submit, .ct-methods { min-width: 0; }
 .ct-content [hidden], .ct-dialog [hidden] { display: none !important; }
 
 .ct-head, .ct-form {
@@ -49,12 +49,13 @@
 }
 
 .ct-form {
-  grid-template-areas: "fields channels" "submit channels";
+  grid-template-areas: "fields channels" "hint channels" "submit channels";
   padding-top: clamp(24px, 2.8vw, 43px);
-  row-gap: 18px;
 }
 
+.ct-form-scroll { display: contents; }
 .ct-fields { grid-area: fields; }
+.ct-section .ct-fields { margin-bottom: 18px; }
 .ct-pair { display: grid; grid-template-columns: minmax(0, .94fr) minmax(0, 1.06fr); gap: 16px 24px; }
 
 .ct-fields label, .ct-manual {
@@ -196,7 +197,7 @@
 .ct-channel:has(input:checked) strong { color: var(--copper); }
 
 .ct-submit { grid-area: submit; }
-.ct-hint { max-width: 55ch; margin: 0 0 14px; font-size: .93rem; line-height: 1.48; color: var(--muted); }
+.ct-hint { grid-area: hint; max-width: 55ch; margin: 0 0 14px; font-size: .93rem; line-height: 1.48; color: var(--muted); }
 .ct-actions { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; }
 .ct-primary, .ct-copy, .ct-close {
   appearance: none;
@@ -232,7 +233,7 @@
 .ct-fallback a { display: flex; align-items: center; gap: 8px; min-height: 44px; color: var(--copper); }
 
 .ct-dialog {
-  --ct-pad: clamp(16px, 3vw, 30px);
+  --ct-pad: clamp(14px, 3vw, 24px);
   --ct-vertical-gap: max(12px, env(safe-area-inset-top), env(safe-area-inset-bottom));
   position: fixed;
   inset: calc(var(--ct-visual-top, 0px) + var(--ct-visual-height, 100dvh) / 2) auto auto 50%;
@@ -245,22 +246,49 @@
   max-height: calc(var(--ct-visual-height, 100dvh) - 2 * var(--ct-vertical-gap));
   height: auto;
   padding: 0;
-  overflow: auto;
-  overscroll-behavior: contain;
-  scrollbar-width: thin;
+  overflow: clip;
 }
 
+.ct-dialog[open] { display: grid; grid-template-rows: minmax(0, 1fr); }
 .ct-dialog:not([open]) { display: none; }
 .ct-dialog::backdrop { background: rgb(8 9 11 / .73); }
-.ct-dialog-bar { position: sticky; z-index: 2; top: 6px; height: 0; display: flex; justify-content: flex-end; padding-right: 6px; }
+.ct-dialog-bar { position: absolute; z-index: 2; inset: 5px 7px auto auto; }
 .ct-close { display: grid; place-items: center; align-self: start; width: 44px; height: 44px; padding: 0; background: var(--bg); color: var(--muted); border-radius: 50%; }
 .ct-close span:first-child { display: none; }
 .ct-close span:last-child { font-size: 26px; font-weight: 400; }
-.ct-dialog-slot { padding: var(--ct-pad); }
-.ct-dialog .ct-head { display: block; }
-.ct-dialog .ct-head h2 { padding-right: 30px; font-size: clamp(27px, 4vw, 37px); }
+.ct-dialog-slot, .ct-dialog .ct-content {
+  display: grid;
+  min-height: 0;
+  grid-template-rows: minmax(0, 1fr);
+}
+.ct-dialog .ct-content { grid-template-rows: auto minmax(0, 1fr); }
+.ct-dialog .ct-head {
+  display: flex;
+  align-items: center;
+  min-height: 54px;
+  padding: 10px 57px 10px var(--ct-pad);
+  border-bottom: 1px solid var(--line);
+}
+.ct-dialog .ct-head h2 { font-size: clamp(25px, 3.2vw, 32px); }
 .ct-dialog .ct-head p { display: none; }
-.ct-dialog .ct-form { grid-template: "fields" auto "channels" auto "submit" auto / minmax(0, 1fr); gap: 18px; padding-top: 22px; }
+.ct-dialog .ct-form {
+  min-height: 0;
+  grid-template: minmax(0, 1fr) auto / minmax(0, 1fr);
+  padding: 0;
+}
+.ct-dialog .ct-form-scroll {
+  display: grid;
+  align-content: start;
+  grid-template-areas: "fields" "channels" "hint";
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+  min-height: 0;
+  padding: 12px var(--ct-pad);
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scroll-padding: 12px;
+}
 .ct-dialog .ct-pair { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px 12px; }
 :is(.ct-dialog, .ct-section[data-contact-page]) .ct-details-toggle {
   display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; align-items: center;
@@ -293,9 +321,21 @@
   order: 2; display: flex; align-items: center; gap: 6px; min-height: 44px; font-size: .85rem;
 }
 .ct-dialog .ct-direct-label { display: inline; }
+.ct-dialog .ct-submit {
+  grid-area: auto;
+  padding: 6px var(--ct-pad);
+  border-top: 1px solid var(--line);
+}
 .ct-dialog .ct-actions { justify-content: center; }
-.ct-dialog .ct-primary { padding-inline: 16px; gap: 12px; }
-.ct-dialog .ct-hint { max-width: 46ch; margin: 0 auto 12px; text-align: center; font-size: .88rem; }
+.ct-dialog .ct-primary { min-height: 44px; padding: 10px 16px; gap: 12px; }
+.ct-dialog .ct-hint { max-width: 56ch; margin: 0; font-size: .88rem; }
+.ct-dialog .ct-submit-feedback {
+  max-height: clamp(28px, calc(var(--ct-visual-height, 100dvh) - 230px), 120px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+.ct-dialog .ct-manual { padding-inline: 4px; padding-bottom: 4px; }
 .ct-dialog .ct-status { text-align: center; }
 html.ct-locked { overflow: hidden; scrollbar-gutter: stable; }
 
@@ -317,7 +357,8 @@ html.ct-locked { overflow: hidden; scrollbar-gutter: stable; }
   .ct-head { display: block; }
   .ct-head h2 { font-size: clamp(38px, 8.8vw, 55px); }
   .ct-head p { margin-top: 13px; }
-  .ct-section .ct-form { grid-template-columns: minmax(0, 1fr); grid-template-areas: "fields" "channels" "submit"; gap: 22px; }
+  .ct-section .ct-form { grid-template-columns: minmax(0, 1fr); grid-template-areas: "fields" "channels" "hint" "submit"; }
+  .ct-section :is(.ct-fields, .ct-methods) { margin-bottom: 22px; }
   .ct-methods { padding: 0; border: 0; }
   .ct-methods legend { margin-bottom: 12px; }
   .ct-channel { min-height: 50px; }
@@ -325,9 +366,21 @@ html.ct-locked { overflow: hidden; scrollbar-gutter: stable; }
 }
 @media (max-width: 440px) {
   .ct-dialog .ct-pair { grid-template-columns: 1fr; }
-  .ct-dialog .ct-form { gap: 12px; padding-top: 16px; }
   .ct-dialog .ct-fields label { gap: 5px; }
   .ct-dialog .ct-fields input { padding-block: 10px; }
+  .ct-dialog .ct-actions:has(.ct-copy:not([hidden])) {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    gap: 8px;
+  }
+  .ct-dialog .ct-copy { overflow-wrap: anywhere; }
+}
+@media (min-width: 540px) and (max-height: 580px) {
+  .ct-dialog .ct-form-scroll {
+    grid-template-areas: "fields channels" "hint hint";
+    grid-template-columns: minmax(0, 1.11fr) minmax(0, 1fr);
+  }
+  .ct-dialog .ct-fields > .ct-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 380px) {
   .ct-quick .btn { padding-inline: 8px; gap: 10px; }

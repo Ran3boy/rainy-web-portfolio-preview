@@ -4,7 +4,17 @@
 
   const panels = new Map([...dialog.querySelectorAll("[data-lead-panel]")].map(panel => [panel.dataset.leadPanel, panel]));
   const closeButton = dialog.querySelector("[data-lead-close]");
+  const viewport = window.visualViewport;
   let origin = null;
+
+  function updateViewport() {
+    if (!dialog.open || !viewport) return;
+    dialog.style.setProperty("--rw-lead-visual-height", viewport.height + "px");
+    dialog.style.setProperty("--rw-lead-visual-top", viewport.offsetTop + "px");
+  }
+
+  viewport?.addEventListener("resize", updateViewport);
+  viewport?.addEventListener("scroll", updateViewport);
 
   function forward(preset) {
     const opener = origin;
@@ -33,7 +43,9 @@
         }
       }
       dialog.showModal();
-      dialog.scrollTop = 0;
+      updateViewport();
+      const scroll = selected.querySelector(".rw-lead-scroll") || dialog;
+      scroll.scrollTop = 0;
       title.focus({ preventScroll: true });
     });
   }
@@ -55,6 +67,7 @@
     const next = form.querySelector("[data-quiz-next]");
     const progress = form.querySelector("[data-quiz-progress]");
     const count = form.querySelector("[data-quiz-count]");
+    const scroll = form.querySelector(".rw-lead-scroll") || dialog;
     const progressArrow = next.querySelector("svg");
     let step = 0;
 
@@ -67,7 +80,10 @@
       count.textContent = `Шаг ${step + 1} из ${steps.length}`;
       back.hidden = step === 0;
       next.replaceChildren(step === steps.length - 1 ? "Перейти к заявке " : "Далее ", ...(progressArrow ? [progressArrow] : []));
-      if (focus) steps[step].querySelector("legend").focus();
+      if (focus) {
+        scroll.scrollTop = 0;
+        steps[step].querySelector("legend").focus({ preventScroll: true });
+      }
     }
 
     back.addEventListener("click", () => {

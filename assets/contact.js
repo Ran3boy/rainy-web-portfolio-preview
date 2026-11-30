@@ -7,6 +7,7 @@
   const form = content.querySelector("[data-enquiry]");
   const dialog = document.querySelector("#rw-contact-dialog");
   const panel = dialog.querySelector("[data-contact-panel]");
+  const formScroll = form.querySelector("[data-contact-scroll]") || dialog;
   const closeButton = dialog.querySelector("[data-contact-close]");
   const title = content.querySelector("#ct-title");
   const service = form.elements.service;
@@ -156,6 +157,16 @@
     if (!dialog.open || !window.visualViewport) return;
     dialog.style.setProperty("--ct-visual-height", visualViewport.height + "px");
     dialog.style.setProperty("--ct-visual-top", visualViewport.offsetTop + "px");
+    const active = document.activeElement;
+    if (!formScroll.contains(active) || !active.matches("input:not([type=radio]), select, textarea")) return;
+    const field = active.getBoundingClientRect();
+    const viewport = formScroll.getBoundingClientRect();
+    const padding = 4;
+    if (field.top < viewport.top + padding || field.height + 2 * padding > viewport.height) {
+      formScroll.scrollTop += field.top - viewport.top - padding;
+    } else if (field.bottom > viewport.bottom - padding) {
+      formScroll.scrollTop += field.bottom - viewport.bottom + padding;
+    }
   }
 
   function openPanel(preset, origin, applyPreset = true) {
@@ -182,8 +193,8 @@
     document.documentElement.classList.add("ct-locked");
     panel.append(content);
     dialog.showModal();
-    dialog.scrollTop = 0;
     updateViewport();
+    formScroll.scrollTop = 0;
     title.focus({preventScroll:true});
     // Never submit a field or open a software keyboard merely by opening a panel.
   }
