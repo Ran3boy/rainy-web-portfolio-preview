@@ -55,7 +55,8 @@
   color: #eeede7;
   font-size: .9rem;
   font-weight: 500;
-  border-radius: 8px 8px 0 0;
+  border-radius: var(--radius-ui, 12px);
+  margin-bottom: 6px;
   cursor: pointer;
 }
 .al-file > label[for="al-broken"] { grid-column: 1; }
@@ -64,17 +65,14 @@
 .al-choice:focus-visible + label { outline: 3px solid #e5a47d; outline-offset: 2px; z-index: 2; }
 .al-sheet {
   --muted: #514d46;
-  --fold: clamp(21px, 3vw, 50px);
-  position: relative;
-  isolation: isolate;
   grid-column: 1 / -1;
   width: 100%;
   color: var(--audit-ink);
   background: var(--audit-paper);
-  clip-path: polygon(0 0, calc(100% - var(--fold)) 0, 100% var(--fold), 100% 100%, 0 100%);
+  border-radius: var(--radius-surface, 20px);
+  box-shadow: var(--service-edge);
   padding: clamp(18px, 2vw, 32px) clamp(22px, 3vw, 50px) 16px;
 }
-.al-sheet::before { content: ""; position: absolute; z-index: -1; inset: 0 0 auto auto; width: var(--fold); height: var(--fold); background: #b78d73; }
 .al-sheet-body { display: grid; }
 .al-entry { grid-area: 1 / 1; visibility: hidden; }
 #al-broken:checked ~ .al-sheet .al-entry-broken,
@@ -102,7 +100,7 @@
   }
   @keyframes al-read-in { from { transform: translateY(6px); } to { transform: none; } }
 }
-.al-report { --muted: #514d46; background: var(--audit-paper); color: var(--audit-ink); }
+.al-report { --muted: #514d46; background: var(--audit-paper); color: var(--audit-ink); border-radius: var(--radius-surface, 20px); box-shadow: var(--service-edge); }
 .al-report-grid, .al-handoff-grid {
   display: grid;
   grid-template-columns: minmax(0, .84fr) minmax(0, 1.16fr);
@@ -142,7 +140,7 @@
 .al-tools { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: clamp(22px, 4vw, 65px); padding-top: 20px; margin-top: 7px; }
 .al-tools p > span:last-child { display: block; margin-top: 9px; max-width: 33ch; color: #b7b7b2; font-size: .9rem; line-height: 1.5; }
 .al-tools .rw-tool { font-size: 1.03rem; }
-.al-handoff { background: #252626; }
+.al-handoff { background: var(--glass-surface, var(--surface)); border-radius: var(--radius-surface, 20px); box-shadow: var(--service-edge); }
 .al-handoff h2 { color: #e1b69b; }
 .al-handoff-body section + section { margin-top: 32px; }
 .al-handoff-body p { margin-top: 10px; }

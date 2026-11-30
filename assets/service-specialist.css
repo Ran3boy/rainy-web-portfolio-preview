@@ -39,7 +39,7 @@
   background: transparent;
   border: 1px solid transparent;
   color: inherit;
-  border-radius: 2px;
+  border-radius: var(--radius-ui, 12px);
   min-height: 44px;
   padding: 8px 13px;
   font-size: .92rem;
@@ -68,7 +68,7 @@
   color: #302c27;
   background: #e9e3d7;
   padding: clamp(25px, 4vw, 64px);
-  border-radius: 3px;
+  border-radius: var(--radius-surface, 20px);
 }
 .sp-proof-top { display: flex; align-items: baseline; gap: clamp(16px, 3vw, 50px); padding-bottom: 18px; border-bottom: 1px solid #aaa398 }
 .sp-proof-top > span { color: #695e51; font-size: .9rem; flex: none }
@@ -136,8 +136,8 @@
   gap: 10px;
   margin-bottom: clamp(46px, 6vw, 90px);
 }
-.sp-measure { color: #f1f0e7; background: #282d2b; padding: clamp(20px, 3.1vw, 48px) }
-.sp-measure-ranks { color: #242723; background: #d4d6c8 }
+.sp-measure { color: #f1f0e7; background: var(--glass-surface, var(--surface)); padding: clamp(20px, 3.1vw, 48px); border-radius: var(--radius-surface, 20px); box-shadow: var(--service-edge); }
+.sp-measure-ranks { color: #242723; background: #d4d6c8; border-radius: var(--radius-surface, 20px); box-shadow: var(--service-edge); }
 .sp-measure-top { display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; gap: 6px 12px; border-bottom: 1px solid currentColor; padding-bottom: 14px }
 .sv-page .sp-measure-top h3,
 .sp-tool { font-size: .89rem; font-weight: 550; line-height: 1.3; color: inherit; letter-spacing: -.012em }
@@ -174,7 +174,7 @@
 .sv-page .sp-measure-detail-body p { color: inherit; font-size: .97rem; line-height: 1.5 }
 .sv-page .sp-measure-detail-body p + p { margin-top: 10px }
 .sp-measure-detail-body strong { font-weight: 600 }
-.sp-pf-warning { background: #d2ad91; color: #2c241e }
+.sp-pf-warning { background: #d2ad91; color: #2c241e; border-radius: var(--radius-surface, 20px); box-shadow: var(--service-edge); }
 .sp-risk-layout { padding-block: clamp(35px, 5.4vw, 82px) }
 .sv-page .sp-risk-layout h2 { color: inherit }
 .sv-page .sp-risk-layout > div:first-child > p { margin-top: 8px; color: #544034 }
@@ -195,7 +195,7 @@
 .sv-page .sp-local-title h1 { font-size: clamp(3rem, 5.4vw, 5.8rem); }
 .sv-page .sp-local-title h1 span { color: #bec2b4 }
 .sv-page .sp-local-title p { margin-top: 19px; max-width: 41ch }
-.sp-map-sheet { position: relative; margin: 0; grid-area: map; border-radius: 3px; overflow: hidden; background: #d4d6c4; min-height: 365px; align-self: stretch }
+.sp-map-sheet { position: relative; margin: 0; grid-area: map; border-radius: var(--radius-media, 14px); overflow: hidden; background: #d4d6c4; min-height: 365px; align-self: stretch }
 .sp-map-sheet svg { width: 100%; height: 100%; position: absolute; inset: 0 }
 .sp-map-terrain { fill: #cecfbb }
 .sp-map-park { fill: #93a899 }
@@ -211,7 +211,7 @@
 .sp-local-hero:has([aria-controls="map-entry"][aria-selected=true]) .sp-map-main { translate: 15px -27px }
 .sp-local-hero:has([aria-controls="map-entry"][aria-selected=true]) .sp-map-walk { stroke-dashoffset: 0; opacity: 1 }
 .sp-local-hero:has([aria-controls="map-branch"][aria-selected=true]) .sp-map-other { opacity: 1; translate: 0 0 }
-.sp-map-sheet figcaption { position: absolute; bottom: 0; left: 0; padding: 8px 13px; background: #f1edde; color: #384035; font-size: .8rem }
+.sp-map-sheet figcaption { position: absolute; bottom: 0; left: 0; padding: 8px 13px; background: #f1edde; border-start-end-radius: var(--radius-ui, 12px); color: #384035; font-size: .8rem }
 .sp-map-task { grid-area: tasks; align-self: end }
 .sp-map-task .sp-tabs { border-block: 1px solid #4c504b; padding-block: 5px; margin-bottom: 19px }
 .sp-map-answer + .sp-map-answer:not([hidden]) { margin-top: 18px }
@@ -221,7 +221,7 @@
 [data-sv-ready] .sp-map-answer[hidden] { display: block !important; visibility: hidden; pointer-events: none; }
 .sv-page .sp-map-answer h2 { font-size: clamp(1.24rem, 1.9vw, 1.7rem); letter-spacing: -.035em; line-height: 1.12 }
 .sv-page .sp-map-answer p { font-size: 1rem; color: #bfc0b8; margin-top: 9px; line-height: 1.49 }
-.sp-platforms { color: #272b26; background: #dce0d4 }
+.sp-platforms { color: #272b26; background: #dce0d4; border-radius: var(--radius-surface, 20px); box-shadow: var(--service-edge); }
 .sp-platform-inner { padding-block: clamp(36px, 5.9vw, 90px) }
 .sv-page .sp-platform-inner > div > p { color: #445044 }
 .sp-platforms ul { padding: 0; list-style: none }
@@ -295,7 +295,7 @@
 .sp-local-check { padding-block: clamp(36px, 6vw, 92px); }
 .sp-local-check, .sp-map-evidence { scroll-margin-top: 5rem; }
 .sv-page .sp-branch-link, .sp-map-report a { color: var(--copper); display: inline-flex; gap: 9px; align-items: center; padding: 4px 0; min-height: 44px; margin-top: 12px; }
-.sp-map-evidence { background: var(--surface); }
+.sp-map-evidence { background: var(--glass-surface, var(--surface)); border-radius: var(--radius-surface, 20px); box-shadow: var(--service-edge); }
 .sp-map-evidence-inner { padding-block: clamp(32px, 5vw, 76px); display: grid; grid-template-columns: minmax(0,.83fr) minmax(0,1.17fr); gap: clamp(24px, 6vw, 92px); }
 .sv-page .sp-map-evidence h2, .sv-page .sp-map-evidence h3 { margin: 0; font-weight: 500; letter-spacing: -.045em; line-height: 1.12; }
 .sv-page .sp-map-evidence h2 { font-size: clamp(32px, 3.8vw, 56px); }

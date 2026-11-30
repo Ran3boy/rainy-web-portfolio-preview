@@ -10,12 +10,12 @@
 .ms-lead { display:flex; gap:50px; align-items:flex-end; justify-content:space-between; }
 .ms-lead > p { max-width:57ch; font-size:clamp(18px,1.6vw,23px); line-height:1.55; color:var(--muted); }
 .ms-intro-link { display:flex; align-items:center; gap:20px; flex-shrink:0; font-size:15px; min-height:44px; }
-.ms-choice { background:var(--surface); padding-block:46px; scroll-margin-top:100px; }
+.ms-choice { background:var(--glass-surface, var(--surface)); padding-block:46px; scroll-margin-top:100px; border-radius:var(--radius-surface, 20px); box-shadow:var(--service-edge); }
 .ms-choice-grid { display:grid; grid-template-columns:minmax(0,.85fr) minmax(0,1.25fr); gap:clamp(30px,7vw,100px); }
 .ms-choice h2, .ms-scope h2 { font-size:clamp(27px,3vw,43px); line-height:1.15; margin-top:14px; }
 .ms-controls { margin-top:32px; }
 .ms-controls:not([hidden]) { display:grid; gap:6px; }
-.ms-controls button { display:flex; justify-content:space-between; align-items:center; gap:15px; background:transparent; border:0; color:var(--muted); font:inherit; font-size:clamp(17px,1.45vw,21px); text-align:left; padding:14px 18px; border-radius:5px; min-height:52px; cursor:pointer; }
+.ms-controls button { display:flex; justify-content:space-between; align-items:center; gap:15px; background:transparent; border:0; color:var(--muted); font:inherit; font-size:clamp(17px,1.45vw,21px); text-align:left; padding:14px 18px; border-radius:var(--radius-ui, 12px); min-height:52px; cursor:pointer; }
 .ms-controls button[aria-selected=true] { background:var(--copper); color:var(--bg); }
 .ms-controls button > span:last-child { opacity:0; }
 .ms-controls button[aria-selected=true] > span:last-child { opacity:1; }

@@ -7,11 +7,10 @@
 .do-hero h1 em { color:var(--copper); display:block; font-style:normal }
 .do-hero > div { display:flex; justify-content:space-between; align-items:end; gap:36px; margin-top:26px }
 .do-hero p { font-size:clamp(17px,1.5vw,22px); line-height:1.48; max-width:64ch; text-wrap:pretty }
-.do-primary { display:inline-flex; align-items:center; justify-content:center; gap:24px; padding:14px 20px; width:max-content; max-width:100%; flex:none; background:var(--copper); border-radius:3px; color:var(--bg); font-weight:600 }
+.do-primary { display:inline-flex; align-items:center; justify-content:center; gap:24px; padding:14px 20px; width:max-content; max-width:100%; flex:none; background:var(--copper); border-radius:var(--radius-ui, 12px); color:var(--bg); font-weight:600 }
 .do-primary:hover { background:var(--text) }
-.do-choices { display:grid; grid-template-columns:minmax(0,.92fr) minmax(0,1.15fr); background:var(--surface); }
-.do-fold { position:relative; isolation:isolate; display:flex; flex-flow:column; justify-content:space-between; align-items:flex-start; gap:36px; padding:clamp(24px,3.5vw,58px); color:var(--bg) }
-.do-fold::before { content:""; position:absolute; z-index:-1; inset:0; background:var(--copper); clip-path:polygon(0 0,calc(100% - 34px) 0,100% 34px,100% 100%,0 100%) }
+.do-choices { display:grid; grid-template-columns:minmax(0,.92fr) minmax(0,1.15fr); background:var(--glass-surface, var(--surface)); border-radius:var(--radius-surface, 20px); box-shadow:var(--service-edge); }
+.do-fold { display:flex; flex-flow:column; justify-content:space-between; align-items:flex-start; gap:36px; padding:clamp(24px,3.5vw,58px); color:var(--bg); background:var(--service-copper-glass); border-radius:var(--radius-surface, 20px); box-shadow:var(--service-edge); }
 .do-fold h2 { max-width:13ch; font-size:clamp(32px,3.5vw,52px) }
 .do-tabs:not([hidden]) { display:flex; flex-wrap:wrap; gap:6px }
 .do-tabs button { font:inherit; font-size:15px; min-height:44px; padding:9px 15px; border:1px solid var(--ink); border-radius:30px; background:transparent; color:var(--bg); cursor:pointer }
@@ -36,7 +35,7 @@
 .do-price-head h2 { font-size:clamp(34px,4.1vw,60px) }
 .do-price-head p,.do-handoff p { color:var(--muted); max-width:56ch }
 .do-price-head { margin-bottom:24px }
-.do-rate { background:var(--surface); padding:clamp(20px,3vw,42px) }
+.do-rate { background:var(--glass-surface, var(--surface)); padding:clamp(20px,3vw,42px); border-radius:var(--radius-surface, 20px); box-shadow:var(--service-edge); }
 .do-rate > div { display:flex; flex-wrap:wrap; gap:12px 30px; justify-content:space-between; align-items:baseline }
 .do-rate dt { font-size:clamp(19px,1.65vw,26px); font-weight:500; letter-spacing:-.035em }
 .do-rate dd { display:flex; flex-wrap:wrap; align-items:baseline; gap:5px 12px }

@@ -8,12 +8,12 @@
 .serm-choice { display:grid; grid-template-columns:minmax(0,.63fr) minmax(0,1.37fr); gap:clamp(18px,4.5vw,70px); align-items:start; scroll-margin-block:100px; }
 .serm-menu { padding-top:12px; }
 .serm-tabs:not([hidden]) { display:grid; gap:2px; margin-top:24px; }
-.serm-tabs button { display:flex; justify-content:space-between; align-items:center; gap:12px; min-height:48px; padding:8px 12px; border:0; border-radius:3px; text-align:left; font:inherit; color:var(--muted); background:transparent; cursor:pointer; }
+.serm-tabs button { display:flex; justify-content:space-between; align-items:center; gap:12px; min-height:48px; padding:8px 12px; border:0; border-radius:var(--radius-ui, 12px); text-align:left; font:inherit; color:var(--muted); background:transparent; cursor:pointer; }
 .serm-tabs button[aria-selected=true] { color:var(--copper); background:var(--surface-soft); }
 .serm-tabs svg { flex:none; visibility:hidden; }
 .serm-tabs [aria-selected=true] svg { visibility:visible; }
 .serm-panels { display:grid; gap:18px; }
-.serm-panel { display:flex; flex-direction:column; align-items:flex-start; padding:clamp(22px,3.4vw,50px); background:var(--surface); }
+.serm-panel { display:flex; flex-direction:column; align-items:flex-start; padding:clamp(22px,3.4vw,50px); background:var(--glass-surface, var(--surface)); border-radius:var(--radius-surface, 20px); box-shadow:var(--service-edge); }
 .serm-choice[data-sv-ready] .serm-panel { grid-area:1 / 1; }
 .serm-choice[data-sv-ready] .serm-panel[hidden] { display:flex !important; visibility:hidden; pointer-events:none; }
 .serm-panel header { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:16px 24px; align-items:start; width:100%; }
@@ -24,7 +24,7 @@
 .serm-page .serm-panel > p { margin-top:22px; max-width:60ch; color:var(--muted); }
 .serm-panel dl { margin-block:22px; max-width:58ch; }
 .serm-panel dt { margin-bottom:5px; font-weight:600; }
-.serm-page .serm-cta { display:inline-flex; justify-content:center; align-items:center; gap:12px; min-height:46px; padding:11px 16px; border-radius:3px; margin-top:auto; color:var(--bg); background:var(--copper); font-weight:500; text-decoration:none; }
+.serm-page .serm-cta { display:inline-flex; justify-content:center; align-items:center; gap:12px; min-height:46px; padding:11px 16px; border-radius:var(--radius-ui, 12px); margin-top:auto; color:var(--bg); background:var(--copper); font-weight:500; text-decoration:none; }
 .serm-brief { display:grid; grid-template-columns:1fr 1fr; align-items:start; gap:clamp(22px,5vw,78px); padding-top:clamp(45px,6.5vw,92px); }
 .serm-related a { display:inline-flex; align-items:center; gap:8px; min-height:44px; color:var(--copper); text-decoration:none; }
 .serm-related svg { flex:none; color:var(--copper); }

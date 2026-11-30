@@ -33,11 +33,11 @@
 .rd-case-head h2 { font-size: clamp(1.25rem,1.9vw,1.8rem); letter-spacing: -.025em; line-height: 1.08; }
 .rd-case-head p { display: flex; align-items: center; flex-wrap: wrap; gap: .2em .32em; margin-top: 5px; color: #bebfb8; font-size: .91rem; }
 .rd-case-head .rw-tool-icon { width: 1.08em; height: 1.08em; }
-.rd-tabs { display: flex; gap: 2px; padding: 3px; border-radius: 9px; background: #26292a; }
+.rd-tabs { display: flex; gap: 2px; padding: 3px; border-radius: var(--radius-media, 14px); background: var(--glass-surface, var(--surface)); box-shadow: var(--service-edge); }
 .rd-tabs button {
   border: 0;
   background: transparent;
-  border-radius: 6px;
+  border-radius: var(--radius-ui, 12px);
   color: #c7c8c1;
   min-height: 42px;
   padding: 8px 15px;
@@ -53,7 +53,8 @@
   gap: clamp(30px,5.4vw,90px);
   padding: clamp(28px,4.2vw,73px) clamp(36px,7.7vw,138px);
   background: var(--rd-print);
-  border-radius: 3px;
+  border-radius: var(--radius-surface, 20px);
+  box-shadow: var(--service-edge);
 }
 .rd-screen {
   display: block;
@@ -67,7 +68,7 @@
 .rd-screen-desktop {
   background: #efefeb;
   box-shadow: 0 20px 38px -15px #263b344d;
-  border-radius: 3px;
+  border-radius: var(--radius-media, 14px);
 }
 .rd-screen-desktop .rd-capture { border-radius: inherit; }
 .rd-screen-phone {
@@ -93,7 +94,7 @@
 .rd-case [data-sv-panel] + [data-sv-panel]:not([hidden]) { margin-top: 24px; }
 .rd-case[data-sv-ready] [data-sv-panel] + [data-sv-panel]:not([hidden]) { margin-top: 0; }
 
-.rd-work { background: var(--rd-paper); color: #222421; }
+.rd-work { background: var(--rd-paper); color: #222421; border-radius: var(--radius-surface, 20px); box-shadow: var(--service-edge); }
 .rd-work-layout { display: grid; grid-template-columns: minmax(0,.84fr) minmax(0,1.16fr); gap: clamp(42px,7vw,125px); padding-block: clamp(62px,8vw,126px); }
 .rd-work-lead h2, .rd-scope h2 { font-size: clamp(2.3rem,4.45vw,4.5rem); line-height: 1.02; }
 .rd-work-lead p { max-width: 33ch; margin-top: clamp(20px,2.7vw,44px); color: #4d5048; font-size: clamp(1.02rem,1.22vw,1.18rem); line-height: 1.6; }
