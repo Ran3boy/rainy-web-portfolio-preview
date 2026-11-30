@@ -26,6 +26,7 @@
   border-radius: 5px;
   background: #edf2f1;
 }
+.da-ksanka-makeup .da-logo img { width: clamp(150px, 14.8vw, 236px); }
 .rw-inner .da-description {
   margin-block: clamp(15px, 1.6vw, 24px) 0;
   max-width: 43ch;
