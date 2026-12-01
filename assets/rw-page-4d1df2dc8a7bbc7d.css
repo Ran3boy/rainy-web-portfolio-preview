@@ -34,12 +34,17 @@
 }
 @media (prefers-reduced-motion: no-preference) {
   .h-hero-light::before {
-    transition: transform 1650ms cubic-bezier(.16, 1, .3, 1), opacity 1650ms ease-out;
+    animation: hero-light-drift 7.4s ease-in-out infinite alternate;
   }
-  /* The light follows the active card, including manual slides. */
-  .h-hero:has(.h-sheet:nth-child(even)[data-depth="0"]) .h-hero-light::before {
-    opacity: .74;
-    transform: translate(-5%, 5%) rotate(-11deg);
+  @keyframes hero-light-drift {
+    from {
+      opacity: .78;
+      transform: translate(-9%, 4%) rotate(-12deg);
+    }
+    to {
+      opacity: .98;
+      transform: translate(8%, -6%) rotate(-23deg);
+    }
   }
 }
 .h-byline {
@@ -2859,6 +2864,7 @@
 }
 .rw-faq :is(.rw-faq-answer, .rw-faq-intro) a {
   color: var(--copper);
+  font-weight: 650;
 }
 .rw-faq :is(.rw-faq-answer, .rw-faq-intro) a:focus-visible {
   outline: 2px solid currentColor;
