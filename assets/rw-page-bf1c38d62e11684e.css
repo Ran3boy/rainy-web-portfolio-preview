@@ -2453,7 +2453,7 @@
   min-width: 0;
 }
 @media (max-width: 420px) {
-  .sv-page .seo-client-heading h2 { font-size: clamp(1.8rem, 8.8vw, 2.18rem); }
+  .sv-page .seo-client-heading h3 { font-size: clamp(1.8rem, 8.8vw, 2.18rem); }
   .seoa-sevzap .lc-identity { flex-wrap: wrap; gap: 11px; }
 }
 
@@ -2859,6 +2859,7 @@
 }
 .rw-faq :is(.rw-faq-answer, .rw-faq-intro) a {
   color: var(--copper);
+  font-weight: 650;
 }
 .rw-faq :is(.rw-faq-answer, .rw-faq-intro) a:focus-visible {
   outline: 2px solid currentColor;
