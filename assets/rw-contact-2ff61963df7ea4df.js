@@ -29,7 +29,7 @@
     seo: { service:"seo", task:"promotion" },
   };
   const hints = {
-    draft: "При открытии черновика мессенджер получит имя, телефон и заполненные детали проекта. Проверьте текст перед отправкой.",
+    draft: "При переходе мессенджер получит имя, телефон и детали проекта.",
     profile: "Скопируйте текст заявки и вставьте его в сообщение после перехода в профиль.",
     phone: "Позвонить можно сразу. Заполните поля, если хотите скопировать текст обращения.",
   };
@@ -47,6 +47,7 @@
     for (const select of [service, task]) select.nextElementSibling.textContent = select.selectedOptions[0]?.textContent || "";
     const selected = [service, task].filter(select => select.value).map(select => select.selectedOptions[0].textContent);
     detailsCurrent.textContent = selected.join(", ") || "По желанию";
+    detailsCurrent.toggleAttribute("data-selected", selected.length > 0);
   }
 
   function populateTasks(selected = "") {
@@ -121,7 +122,7 @@
       const field = manual.querySelector("textarea");
       manual.hidden = false;
       field.value = text;
-      field.focus();
+      field.focus({preventScroll:true});
       field.select();
       let copied = false;
       try { copied = document.execCommand("copy"); } catch { /* Manual selection stays available. */ }
