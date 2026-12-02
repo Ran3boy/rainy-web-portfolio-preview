@@ -1986,6 +1986,22 @@
   background: var(--surface);
 }
 .ed-data-figure figcaption { color: var(--text); font-weight: 600; }
+.ed-brand-palette {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(8px, 2vw, 16px);
+  margin: 14px 0 0;
+  font-size: 14px;
+}
+.ed-brand-palette dd { margin: 6px 0 0; }
+.ed-brand-chip {
+  display: block;
+  height: clamp(35px, 6vw, 60px);
+  margin-bottom: 6px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-ui);
+  background: var(--ed-brand-color);
+}
 .ed-prose .ed-redirect-flow,
 .ed-check-states {
   display: grid;
@@ -2509,6 +2525,9 @@
   position: relative;
   display: block;
   scale: 1;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
   filter: drop-shadow(0 1px 1px #171310a6);
   mask-image: radial-gradient(circle at center, transparent 1.3px, black 2.1px);
 }
