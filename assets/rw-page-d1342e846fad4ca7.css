@@ -1446,9 +1446,6 @@
   font-size: clamp(17px, 1.28vw, 20px);
   line-height: 1.64;
 }
-.ed-prose .rw-tool-inline > span {
-  align-self: baseline;
-}
 .ed-prose section p + p,
 .ed-prose section :is(ul,ol) + p {
   margin-top: .95em;
@@ -1526,6 +1523,14 @@
   line-height: 1.48;
 }
 .ed-table-scroll table:has(thead th:nth-child(3)) { min-width: 34rem; }
+.ed-table-scroll caption {
+  position: sticky;
+  inset-inline-start: 0;
+  width: min(100%, calc(100cqi - 2px));
+  padding: 12px clamp(10px, 1.5vw, 18px);
+  text-align: start;
+  font-weight: 550;
+}
 .ed-table-scroll :is(th, td) {
   padding: 11px clamp(10px, 1.5vw, 18px);
   text-align: start;
@@ -1584,7 +1589,7 @@
   list-style: none;
 }
 .ed-check-states { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.ed-redirect-flow > li,
+.ed-prose .ed-redirect-flow > li,
 .ed-check-states > div {
   min-width: 0;
   margin: 0;
@@ -1666,6 +1671,15 @@
   color: var(--copper);
 }
 .ed-offer-link:hover { color: var(--text); }
+.ed-archive-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  margin-top: 20px;
+  color: var(--copper);
+}
+.ed-archive-link svg { width: 1em; }
 .ed-related {
   margin-top: clamp(44px, 5vw, 72px);
   padding: clamp(16px, 2vw, 28px);
