@@ -155,13 +155,9 @@
 }
 .h-reasons {
   margin-top: clamp(2px, .7vw, 10px);
-  padding: clamp(18px, 2.25vw, 32px);
-  border: 1px solid var(--glass-border);
-  border-radius: var(--radius-media);
-  background: var(--glass-surface);
 }
 .h-reasons h2 {
-  margin: 0 0 clamp(12px, 1.65vw, 22px);
+  margin: 0 0 clamp(10px, 1.1vw, 16px);
   color: var(--copper);
   font-size: clamp(16px, 1.35vw, 21px);
   font-weight: 550;
@@ -170,10 +166,18 @@
 .h-reasons ul {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px clamp(18px, 3vw, 48px);
+  gap: clamp(10px, 1.2vw, 18px);
   margin: 0;
   padding: 0;
   list-style: none;
+}
+.h-reasons li {
+  min-width: 0;
+  padding: clamp(14px, 1.7vw, 25px);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-media);
+  background: var(--glass-surface);
+  box-shadow: var(--glass-highlight);
 }
 .h-reasons h3 {
   margin: 0;
@@ -207,7 +211,7 @@
     opacity: .43;
   }
   .h-hero-light::before { inset: 3% -32% -6% -32%; }
-  .h-reasons ul { grid-template-columns: 1fr; gap: 14px; }
+  .h-reasons ul { grid-template-columns: 1fr; }
   .h-reasons p { max-width: 41ch; margin-top: 3px; }
 }
 @media (max-width: 365px) {
@@ -1760,6 +1764,23 @@
   .ed-prose :is(h2, h3[id]) {
     scroll-margin-top: 12px;
   }
+}
+
+.ed-prose .ed-example {
+  margin: clamp(22px, 3vw, 36px) 0;
+}
+.ed-example img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: clamp(12px, 2vw, 22px);
+}
+.ed-example figcaption {
+  max-width: 62ch;
+  margin-top: 12px;
+  color: #c4c1b9;
+  font-size: clamp(15px, 1.15vw, 18px);
+  line-height: 1.5;
 }
 
 /* Estimate heading. */

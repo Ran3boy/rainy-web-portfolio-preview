@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="Arial, Helvetica, sans-serif">
+<title>Выбор посадочной по двум разным задачам читателя</title>
+<rect x="0" y="0" width="640" height="360" rx="0" fill="#f5eee2"/>
+<text x="30" y="48" fill="#242c2b" font-size="29" font-weight="700" text-anchor="start">Какой URL отвечает на запрос?</text>
+<rect x="32" y="79" width="572" height="61" rx="30" fill="#242c2b"/>
+<text x="318" y="118" fill="#fff8e9" font-size="25" font-weight="600" text-anchor="middle">«замена молнии на сапогах цена»</text>
+<path d="M319 141V164 M172 190V164H469V190" fill="none" stroke="#4e5e5b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="30" y="194" width="279" height="130" rx="12" fill="#c6ddd1"/>
+<text x="46" y="237" fill="#242c2b" font-size="25" font-weight="700" text-anchor="start">Страница услуги</text>
+<text x="46" y="276" fill="#242c2b" font-size="22" font-weight="500" text-anchor="start">Есть цена</text>
+<text x="46" y="305" fill="#242c2b" font-size="22" font-weight="500" text-anchor="start">и условия ремонта</text>
+<rect x="331" y="194" width="279" height="130" rx="12" fill="#eadcc7"/>
+<text x="347" y="237" fill="#242c2b" font-size="25" font-weight="700" text-anchor="start">Статья</text>
+<text x="347" y="276" fill="#242c2b" font-size="22" font-weight="500" text-anchor="start">Как заменить</text>
+<text x="347" y="305" fill="#242c2b" font-size="22" font-weight="500" text-anchor="start">молнию самому</text>
+</svg>
