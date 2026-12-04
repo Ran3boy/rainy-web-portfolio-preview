@@ -2371,9 +2371,31 @@ html.rw-media-open {
   content: "";
 }
 
-.pg-disclosure[open] .pg-pin::before,
-.pg-pin:hover::before {
+.pg-disclosure[open] .pg-pin::before {
   box-shadow: 0 0 0 5px color-mix(in srgb, var(--copper), transparent 65%);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .pg-pin:hover::before { box-shadow: 0 0 0 5px color-mix(in srgb, var(--copper), transparent 65%); }
+}
+
+.pg-pin::before { transform-origin: center; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .pg-stage { --pg-reveal-ease: cubic-bezier(.25, .65, .3, 1); }
+
+  .pg-stage[data-pg-reveal="shown"] .pg-pin::before {
+    transition: opacity 470ms var(--pg-reveal-ease) var(--pg-delay),
+      transform 480ms var(--pg-reveal-ease) var(--pg-delay);
+  }
+  .pg-stage[data-pg-reveal="waiting"] .pg-pin::before {
+    opacity: 0;
+    transform: translateY(5px) scale(.93);
+  }
+  .pg-stage[data-pg-reveal="shown"] :is(.pg-pin-origin, .pg-pin-line) {
+    transition: opacity 440ms var(--pg-reveal-ease) var(--pg-delay);
+  }
+  .pg-stage[data-pg-reveal="waiting"] :is(.pg-pin-origin, .pg-pin-line) { opacity: 0; }
 }
 
 .pg-pin:focus-visible {
@@ -2406,37 +2428,27 @@ html.rw-media-open {
 .pg-popup {
   position: absolute;
   z-index: 2;
-  bottom: calc(100% - var(--pg-hit-y, var(--pg-y)) + 18px);
-  left: clamp(106px, var(--pg-hit-x, var(--pg-x)), 100% - 106px);
-  display: grid;
-  width: 196px;
-  max-width: calc(100% - 16px);
-  gap: 2px;
-  padding: 12px 15px;
-  transform: translateX(-50%);
+  inset: 50% auto auto 50%;
+  width: max-content;
+  max-width: min(210px, calc(100% - 16px));
+  padding: 8px 12px;
+  transform: translate(-50%, -50%);
   border: 1px solid var(--line);
-  border-radius: 13px;
+  border-radius: 10px;
   background: var(--bg);
   color: var(--text);
+  font-size: 15px;
+  font-weight: 550;
+  line-height: 1.25;
   overflow-wrap: anywhere;
   box-shadow: 0 8px 26px color-mix(in srgb, var(--bg), transparent 28%);
   pointer-events: auto;
-}
-
-.pg-marker[data-placement="below"] .pg-popup {
-  top: calc(var(--pg-hit-y, var(--pg-y)) + 18px);
-  bottom: auto;
 }
 
 .pg-marker[data-pg-positioned] .pg-popup {
   inset: var(--pg-popup-top) auto auto var(--pg-popup-left);
   transform: none;
 }
-
-.pg-popup strong { font-size: 17px; }
-.pg-popup span, .pg-popup p { font-size: 13px; }
-.pg-popup span { color: var(--muted); }
-.pg-popup p { margin: 3px 0 0; }
 
 /* Verified calendar comparisons; all values stay visible without JS or hover. */
 .mc-case { --mc-space:clamp(42px,6vw,86px); padding-bottom:clamp(32px,5vw,72px); }
