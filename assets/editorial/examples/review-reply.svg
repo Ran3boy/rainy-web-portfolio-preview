@@ -1,17 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="system-ui, Arial, Helvetica, sans-serif">
 <title>Публичный ответ на отзыв и уточнения лично</title>
-<rect x="0" y="0" width="640" height="360" rx="0" fill="#f5eee2"/>
-<text x="30" y="48" fill="#242c2b" font-size="29" font-weight="700" text-anchor="start">Какие детали обсуждать публично</text>
-<rect x="27" y="79" width="279" height="248" rx="10" fill="#fff8e9" stroke="#242c2b" stroke-width="2"/>
-<rect x="324" y="79" width="289" height="248" rx="10" fill="#c6ddd1" stroke="#242c2b" stroke-width="2"/>
-<text x="45" y="126" fill="#242c2b" font-size="23" font-weight="700" text-anchor="start">В ответе</text>
-<path d="M45 146L280 146" fill="none" stroke="#4e5e5b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="45" y="194" fill="#242c2b" font-size="23" font-weight="500" text-anchor="start">Ремонт завершён</text>
-<text x="45" y="237" fill="#242c2b" font-size="23" font-weight="500" text-anchor="start">Можно позвонить</text>
-<text x="45" y="280" fill="#242c2b" font-size="23" font-weight="500" text-anchor="start">в мастерскую</text>
-<text x="344" y="126" fill="#242c2b" font-size="23" font-weight="700" text-anchor="start">В личном разговоре</text>
-<path d="M344 146L579 146" fill="none" stroke="#4e5e5b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="344" y="194" fill="#242c2b" font-size="23" font-weight="500" text-anchor="start">Номер заказа</text>
-<text x="344" y="237" fill="#242c2b" font-size="23" font-weight="500" text-anchor="start">Дата визита</text>
-<text x="344" y="280" fill="#242c2b" font-size="23" font-weight="500" text-anchor="start">Телефон клиента</text>
+<defs><linearGradient id="rainy-example-backdrop" x1="0" x2="95%" y1="0" y2="100%"><stop stop-color="#1A293E"/><stop offset="1" stop-color="#111722"/></linearGradient></defs>
+<rect x="0" y="0" width="640" height="360" rx="0" fill="url(#rainy-example-backdrop)"/>
+<text x="30" y="48" fill="#E3EDFF" font-size="29" font-weight="700" text-anchor="start">Какие детали обсуждать публично</text>
+<rect x="27" y="79" width="279" height="248" rx="10" fill="#202D40" stroke="#E3EDFF" stroke-width="2"/>
+<rect x="324" y="79" width="289" height="248" rx="10" fill="#263D60" stroke="#E3EDFF" stroke-width="2"/>
+<text x="45" y="126" fill="#E3EDFF" font-size="23" font-weight="700" text-anchor="start">В ответе</text>
+<path d="M45 146L280 146" fill="none" stroke="#A9BDD9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="45" y="194" fill="#E3EDFF" font-size="23" font-weight="500" text-anchor="start">Ремонт завершён</text>
+<text x="45" y="237" fill="#E3EDFF" font-size="23" font-weight="500" text-anchor="start">Можно позвонить</text>
+<text x="45" y="280" fill="#E3EDFF" font-size="23" font-weight="500" text-anchor="start">в мастерскую</text>
+<text x="344" y="126" fill="#E3EDFF" font-size="23" font-weight="700" text-anchor="start">В личном разговоре</text>
+<path d="M344 146L579 146" fill="none" stroke="#A9BDD9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="344" y="194" fill="#E3EDFF" font-size="23" font-weight="500" text-anchor="start">Номер заказа</text>
+<text x="344" y="237" fill="#E3EDFF" font-size="23" font-weight="500" text-anchor="start">Дата визита</text>
+<text x="344" y="280" fill="#E3EDFF" font-size="23" font-weight="500" text-anchor="start">Телефон клиента</text>
+<rect x="3" y="3" width="634" height="354" rx="14" fill="none" stroke="#718FB9" stroke-opacity=".33"/>
 </svg>

@@ -1,18 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="system-ui, Arial, Helvetica, sans-serif">
 <title>Визиты со звонком и их доля в поисковом трафике</title>
-<rect x="0" y="0" width="640" height="360" rx="0" fill="#f5eee2"/>
-<text x="30" y="48" fill="#242c2b" font-size="29" font-weight="700" text-anchor="start">Визиты из поиска с первичным звонком</text>
-<text x="31" y="86" fill="#4e5e5b" font-size="22" font-weight="500" text-anchor="start">Cosmic Detailing, 2026 год</text>
-<text x="32" y="138" fill="#242c2b" font-size="24" font-weight="500" text-anchor="start">Сентябрь</text>
-<rect x="172" y="120" width="180" height="26" rx="4" fill="#126458"/>
-<text x="365" y="141" fill="#242c2b" font-size="26" font-weight="700" text-anchor="start">20</text>
-<text x="610" y="141" fill="#242c2b" font-size="25" font-weight="700" text-anchor="end">0,76%</text>
-<text x="172" y="175" fill="#4e5e5b" font-size="22" font-weight="500" text-anchor="start">из 2 628 визитов</text>
-<text x="32" y="228" fill="#242c2b" font-size="24" font-weight="500" text-anchor="start">Октябрь</text>
-<rect x="172" y="210" width="234" height="26" rx="4" fill="#126458"/>
-<text x="419" y="231" fill="#242c2b" font-size="26" font-weight="700" text-anchor="start">26</text>
-<text x="610" y="231" fill="#242c2b" font-size="25" font-weight="700" text-anchor="end">0,98%</text>
-<text x="172" y="265" fill="#4e5e5b" font-size="22" font-weight="500" text-anchor="start">из 2 644 визитов</text>
-<path d="M31 299L607 299" fill="none" stroke="#eadcc7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="32" y="331" fill="#4e5e5b" font-size="23" font-weight="500" text-anchor="start">Доля от всех поисковых визитов за месяц</text>
+<defs><linearGradient id="rainy-example-backdrop" x1="0" x2="95%" y1="0" y2="100%"><stop stop-color="#1A293E"/><stop offset="1" stop-color="#111722"/></linearGradient></defs>
+<rect x="0" y="0" width="640" height="360" rx="0" fill="url(#rainy-example-backdrop)"/>
+<text x="30" y="48" fill="#E3EDFF" font-size="29" font-weight="700" text-anchor="start">Визиты из поиска с первичным звонком</text>
+<text x="31" y="86" fill="#A9BDD9" font-size="22" font-weight="500" text-anchor="start">Cosmic Detailing, 2026 год</text>
+<text x="32" y="138" fill="#E3EDFF" font-size="24" font-weight="500" text-anchor="start">Сентябрь</text>
+<rect x="172" y="120" width="180" height="26" rx="4" fill="#92BBFF"/>
+<text x="365" y="141" fill="#E3EDFF" font-size="26" font-weight="700" text-anchor="start">20</text>
+<text x="610" y="141" fill="#E3EDFF" font-size="25" font-weight="700" text-anchor="end">0,76%</text>
+<text x="172" y="175" fill="#A9BDD9" font-size="22" font-weight="500" text-anchor="start">из 2 628 визитов</text>
+<text x="32" y="228" fill="#E3EDFF" font-size="24" font-weight="500" text-anchor="start">Октябрь</text>
+<rect x="172" y="210" width="234" height="26" rx="4" fill="#92BBFF"/>
+<text x="419" y="231" fill="#E3EDFF" font-size="26" font-weight="700" text-anchor="start">26</text>
+<text x="610" y="231" fill="#E3EDFF" font-size="25" font-weight="700" text-anchor="end">0,98%</text>
+<text x="172" y="265" fill="#A9BDD9" font-size="22" font-weight="500" text-anchor="start">из 2 644 визитов</text>
+<path d="M31 299L607 299" fill="none" stroke="#41546E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32" y="331" fill="#A9BDD9" font-size="23" font-weight="500" text-anchor="start">Доля от всех поисковых визитов за месяц</text>
+<rect x="3" y="3" width="634" height="354" rx="14" fill="none" stroke="#718FB9" stroke-opacity=".33"/>
 </svg>

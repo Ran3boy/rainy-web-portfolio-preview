@@ -1,17 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="system-ui, Arial, Helvetica, sans-serif">
 <title>Стоимость подходящего обращения при трёх, четырёх и пяти обращениях</title>
-<rect x="0" y="0" width="640" height="360" rx="0" fill="#f5eee2"/>
-<text x="30" y="48" fill="#242c2b" font-size="29" font-weight="700" text-anchor="start">Цена одного подходящего обращения</text>
-<text x="32" y="87" fill="#4e5e5b" font-size="24" font-weight="500" text-anchor="start">Расход за тест — 8 000 ₽</text>
-<text x="34" y="143" fill="#242c2b" font-size="25" font-weight="500" text-anchor="start">3 шт.</text>
-<rect x="113" y="120" width="284" height="32" rx="5" fill="#aa462d"/>
-<text x="459" y="144" fill="#242c2b" font-size="26" font-weight="700" text-anchor="start">≈ 2 667 ₽</text>
-<text x="34" y="207" fill="#242c2b" font-size="25" font-weight="500" text-anchor="start">4 шт.</text>
-<rect x="113" y="184" width="213" height="32" rx="5" fill="#aa462d"/>
-<text x="459" y="208" fill="#242c2b" font-size="26" font-weight="700" text-anchor="start">2 000 ₽</text>
-<text x="34" y="271" fill="#242c2b" font-size="25" font-weight="500" text-anchor="start">5 шт.</text>
-<rect x="113" y="248" width="171" height="32" rx="5" fill="#126458"/>
-<text x="459" y="272" fill="#242c2b" font-size="26" font-weight="700" text-anchor="start">1 600 ₽</text>
-<path d="M305 112L305 289" fill="none" stroke="#242c2b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
-<text x="305" y="325" fill="#242c2b" font-size="24" font-weight="700" text-anchor="middle">Порог 1 800 ₽</text>
+<defs><linearGradient id="rainy-example-backdrop" x1="0" x2="95%" y1="0" y2="100%"><stop stop-color="#1A293E"/><stop offset="1" stop-color="#111722"/></linearGradient></defs>
+<rect x="0" y="0" width="640" height="360" rx="0" fill="url(#rainy-example-backdrop)"/>
+<text x="30" y="48" fill="#E3EDFF" font-size="29" font-weight="700" text-anchor="start">Цена одного подходящего обращения</text>
+<text x="32" y="87" fill="#A9BDD9" font-size="24" font-weight="500" text-anchor="start">Расход за тест — 8 000 ₽</text>
+<text x="34" y="143" fill="#E3EDFF" font-size="25" font-weight="500" text-anchor="start">3 шт.</text>
+<rect x="113" y="120" width="284" height="32" rx="5" fill="#C9B0E8"/>
+<text x="459" y="144" fill="#E3EDFF" font-size="26" font-weight="700" text-anchor="start">≈ 2 667 ₽</text>
+<text x="34" y="207" fill="#E3EDFF" font-size="25" font-weight="500" text-anchor="start">4 шт.</text>
+<rect x="113" y="184" width="213" height="32" rx="5" fill="#C9B0E8"/>
+<text x="459" y="208" fill="#E3EDFF" font-size="26" font-weight="700" text-anchor="start">2 000 ₽</text>
+<text x="34" y="271" fill="#E3EDFF" font-size="25" font-weight="500" text-anchor="start">5 шт.</text>
+<rect x="113" y="248" width="171" height="32" rx="5" fill="#92BBFF"/>
+<text x="459" y="272" fill="#E3EDFF" font-size="26" font-weight="700" text-anchor="start">1 600 ₽</text>
+<path d="M305 112L305 289" fill="none" stroke="#E3EDFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<text x="305" y="325" fill="#E3EDFF" font-size="24" font-weight="700" text-anchor="middle">Порог 1 800 ₽</text>
+<rect x="3" y="3" width="634" height="354" rx="14" fill="none" stroke="#718FB9" stroke-opacity=".33"/>
 </svg>

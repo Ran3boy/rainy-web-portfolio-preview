@@ -1,22 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="system-ui, Arial, Helvetica, sans-serif">
 <title>Проверка общей кнопки на трёх разных страницах</title>
-<rect x="0" y="0" width="640" height="360" rx="0" fill="#f5eee2"/>
-<text x="30" y="48" fill="#242c2b" font-size="29" font-weight="700" text-anchor="start">Одна кнопка в общем шаблоне</text>
-<rect x="40" y="92" width="155" height="148" rx="10" fill="#fff8e9" stroke="#242c2b" stroke-width="2"/>
-<rect x="52" y="106" width="131" height="46" rx="4" fill="#c6ddd1"/>
-<path d="M55 170L155 170" fill="none" stroke="#4e5e5b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="56" y="189" width="86" height="24" rx="12" fill="#126458"/>
-<path d="M99 216v54" fill="none" stroke="#126458" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="240" y="92" width="155" height="148" rx="10" fill="#fff8e9" stroke="#242c2b" stroke-width="2"/>
-<rect x="252" y="106" width="131" height="46" rx="4" fill="#eadcc7"/>
-<path d="M255 170L355 170" fill="none" stroke="#4e5e5b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="256" y="189" width="86" height="24" rx="12" fill="#126458"/>
-<path d="M299 216v54" fill="none" stroke="#126458" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="440" y="92" width="155" height="148" rx="10" fill="#fff8e9" stroke="#242c2b" stroke-width="2"/>
-<rect x="452" y="106" width="131" height="46" rx="4" fill="#edc576"/>
-<path d="M455 170L555 170" fill="none" stroke="#4e5e5b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="456" y="189" width="86" height="24" rx="12" fill="#126458"/>
-<path d="M499 216v54" fill="none" stroke="#126458" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M99 270h400 M300 270v20" fill="none" stroke="#126458" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="320" y="325" fill="#242c2b" font-size="25" font-weight="700" text-anchor="middle">Проверка на трёх страницах услуг</text>
+<defs><linearGradient id="rainy-example-backdrop" x1="0" x2="95%" y1="0" y2="100%"><stop stop-color="#1A293E"/><stop offset="1" stop-color="#111722"/></linearGradient></defs>
+<rect x="0" y="0" width="640" height="360" rx="0" fill="url(#rainy-example-backdrop)"/>
+<text x="30" y="48" fill="#E3EDFF" font-size="29" font-weight="700" text-anchor="start">Одна кнопка в общем шаблоне</text>
+<rect x="40" y="92" width="155" height="148" rx="10" fill="#202D40" stroke="#E3EDFF" stroke-width="2"/>
+<rect x="52" y="106" width="131" height="46" rx="4" fill="#263D60"/>
+<path d="M55 170L155 170" fill="none" stroke="#A9BDD9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="56" y="189" width="86" height="24" rx="12" fill="#92BBFF"/>
+<path d="M99 216v54" fill="none" stroke="#92BBFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="240" y="92" width="155" height="148" rx="10" fill="#202D40" stroke="#E3EDFF" stroke-width="2"/>
+<rect x="252" y="106" width="131" height="46" rx="4" fill="#41546E"/>
+<path d="M255 170L355 170" fill="none" stroke="#A9BDD9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="256" y="189" width="86" height="24" rx="12" fill="#92BBFF"/>
+<path d="M299 216v54" fill="none" stroke="#92BBFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="440" y="92" width="155" height="148" rx="10" fill="#202D40" stroke="#E3EDFF" stroke-width="2"/>
+<rect x="452" y="106" width="131" height="46" rx="4" fill="#355687"/>
+<path d="M455 170L555 170" fill="none" stroke="#A9BDD9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="456" y="189" width="86" height="24" rx="12" fill="#92BBFF"/>
+<path d="M499 216v54" fill="none" stroke="#92BBFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M99 270h400 M300 270v20" fill="none" stroke="#92BBFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="325" fill="#E3EDFF" font-size="25" font-weight="700" text-anchor="middle">Проверка на трёх страницах услуг</text>
+<rect x="3" y="3" width="634" height="354" rx="14" fill="none" stroke="#718FB9" stroke-opacity=".33"/>
 </svg>

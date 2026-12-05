@@ -1,26 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="system-ui, Arial, Helvetica, sans-serif">
 <title>Сравнение контактов и обращений по одному объявлению</title>
-<rect x="0" y="0" width="640" height="360" rx="0" fill="#f5eee2"/>
-<text x="30" y="48" fill="#242c2b" font-size="29" font-weight="700" text-anchor="start">Что изменилось за два периода</text>
-<text x="169" y="89" fill="#4e5e5b" font-size="22" font-weight="500" text-anchor="middle">До правки</text>
-<text x="395" y="89" fill="#4e5e5b" font-size="22" font-weight="500" text-anchor="middle">После</text>
-<path d="M169 166.60000000000002L395 125.80000000000001" fill="none" stroke="#126458" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="169" cy="166.60000000000002" r="7" fill="#126458"/>
-<circle cx="395" cy="125.80000000000001" r="7" fill="#126458"/>
-<text x="145" y="174.60000000000002" fill="#126458" font-size="24" font-weight="700" text-anchor="end">18</text>
-<text x="414" y="133.8" fill="#126458" font-size="25" font-weight="700" text-anchor="start">24</text>
-<text x="463" y="133.8" fill="#126458" font-size="23" font-weight="500" text-anchor="start">Контакты</text>
-<path d="M169 241.4L395 227.8" fill="none" stroke="#242c2b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="169" cy="241.4" r="7" fill="#242c2b"/>
-<circle cx="395" cy="227.8" r="7" fill="#242c2b"/>
-<text x="145" y="249.4" fill="#242c2b" font-size="24" font-weight="700" text-anchor="end">7</text>
-<text x="414" y="235.8" fill="#242c2b" font-size="25" font-weight="700" text-anchor="start">9</text>
-<text x="463" y="235.8" fill="#242c2b" font-size="23" font-weight="500" text-anchor="start">Обращения</text>
-<path d="M169 268.6L395 268.6" fill="none" stroke="#aa462d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="169" cy="268.6" r="7" fill="#aa462d"/>
-<circle cx="395" cy="268.6" r="7" fill="#aa462d"/>
-<text x="145" y="276.6" fill="#aa462d" font-size="24" font-weight="700" text-anchor="end">3</text>
-<text x="414" y="276.6" fill="#aa462d" font-size="25" font-weight="700" text-anchor="start">3</text>
-<text x="463" y="284.6" fill="#aa462d" font-size="23" font-weight="500" text-anchor="start">Подходящие</text>
-<text x="31" y="331" fill="#4e5e5b" font-size="22" font-weight="500" text-anchor="start">Одно объявление, по 28 дней</text>
+<defs><linearGradient id="rainy-example-backdrop" x1="0" x2="95%" y1="0" y2="100%"><stop stop-color="#1A293E"/><stop offset="1" stop-color="#111722"/></linearGradient></defs>
+<rect x="0" y="0" width="640" height="360" rx="0" fill="url(#rainy-example-backdrop)"/>
+<text x="30" y="48" fill="#E3EDFF" font-size="29" font-weight="700" text-anchor="start">Что изменилось за два периода</text>
+<text x="169" y="89" fill="#A9BDD9" font-size="22" font-weight="500" text-anchor="middle">До правки</text>
+<text x="395" y="89" fill="#A9BDD9" font-size="22" font-weight="500" text-anchor="middle">После</text>
+<path d="M169 166.60000000000002L395 125.80000000000001" fill="none" stroke="#92BBFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="169" cy="166.60000000000002" r="7" fill="#92BBFF"/>
+<circle cx="395" cy="125.80000000000001" r="7" fill="#92BBFF"/>
+<text x="145" y="174.60000000000002" fill="#92BBFF" font-size="24" font-weight="700" text-anchor="end">18</text>
+<text x="414" y="133.8" fill="#92BBFF" font-size="25" font-weight="700" text-anchor="start">24</text>
+<text x="463" y="133.8" fill="#92BBFF" font-size="23" font-weight="500" text-anchor="start">Контакты</text>
+<path d="M169 241.4L395 227.8" fill="none" stroke="#E3EDFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="169" cy="241.4" r="7" fill="#E3EDFF"/>
+<circle cx="395" cy="227.8" r="7" fill="#E3EDFF"/>
+<text x="145" y="249.4" fill="#E3EDFF" font-size="24" font-weight="700" text-anchor="end">7</text>
+<text x="414" y="235.8" fill="#E3EDFF" font-size="25" font-weight="700" text-anchor="start">9</text>
+<text x="463" y="235.8" fill="#E3EDFF" font-size="23" font-weight="500" text-anchor="start">Обращения</text>
+<path d="M169 268.6L395 268.6" fill="none" stroke="#C9B0E8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="169" cy="268.6" r="7" fill="#C9B0E8"/>
+<circle cx="395" cy="268.6" r="7" fill="#C9B0E8"/>
+<text x="145" y="276.6" fill="#C9B0E8" font-size="24" font-weight="700" text-anchor="end">3</text>
+<text x="414" y="276.6" fill="#C9B0E8" font-size="25" font-weight="700" text-anchor="start">3</text>
+<text x="463" y="284.6" fill="#C9B0E8" font-size="23" font-weight="500" text-anchor="start">Подходящие</text>
+<text x="31" y="331" fill="#A9BDD9" font-size="22" font-weight="500" text-anchor="start">Одно объявление, по 28 дней</text>
+<rect x="3" y="3" width="634" height="354" rx="14" fill="none" stroke="#718FB9" stroke-opacity=".33"/>
 </svg>

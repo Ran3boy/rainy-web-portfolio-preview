@@ -1,37 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="system-ui, Arial, Helvetica, sans-serif">
 <title>Один шаблон и шесть заполненных карточек</title>
-<rect x="0" y="0" width="640" height="360" rx="0" fill="#f5eee2"/>
-<text x="30" y="48" fill="#242c2b" font-size="29" font-weight="700" text-anchor="start">Один шаблон для шести работ</text>
-<rect x="45" y="99" width="134" height="170" rx="10" fill="#fff8e9" stroke="#242c2b" stroke-width="2"/>
-<rect x="52" y="106" width="120" height="79.89999999999999" rx="3" fill="#eadcc7"/>
-<path d="M53 214.60000000000002L138.8 214.60000000000002" fill="none" stroke="#242c2b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M53 238.4L112.0 238.4" fill="none" stroke="#4e5e5b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M195 182L251 182" fill="none" stroke="#126458" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M242.6 187.4 L251.0 182.0 L242.6 176.6" fill="none" stroke="#126458" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="276" y="87" width="93" height="76" rx="10" fill="#fff8e9" stroke="#242c2b" stroke-width="2"/>
-<rect x="283" y="94" width="79" height="35.72" rx="3" fill="#c6ddd1"/>
-<path d="M284 138.68L341.1 138.68" fill="none" stroke="#242c2b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M284 149.32L322.5 149.32" fill="none" stroke="#4e5e5b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="391" y="87" width="93" height="76" rx="10" fill="#fff8e9" stroke="#242c2b" stroke-width="2"/>
-<rect x="398" y="94" width="79" height="35.72" rx="3" fill="#edc576"/>
-<path d="M399 138.68L456.1 138.68" fill="none" stroke="#242c2b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M399 149.32L437.5 149.32" fill="none" stroke="#4e5e5b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="506" y="87" width="93" height="76" rx="10" fill="#fff8e9" stroke="#242c2b" stroke-width="2"/>
-<rect x="513" y="94" width="79" height="35.72" rx="3" fill="#dcc4b1"/>
-<path d="M514 138.68L571.1 138.68" fill="none" stroke="#242c2b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M514 149.32L552.5 149.32" fill="none" stroke="#4e5e5b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="276" y="183" width="93" height="76" rx="10" fill="#fff8e9" stroke="#242c2b" stroke-width="2"/>
-<rect x="283" y="190" width="79" height="35.72" rx="3" fill="#b9cccc"/>
-<path d="M284 234.68L341.1 234.68" fill="none" stroke="#242c2b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M284 245.32L322.5 245.32" fill="none" stroke="#4e5e5b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="391" y="183" width="93" height="76" rx="10" fill="#fff8e9" stroke="#242c2b" stroke-width="2"/>
-<rect x="398" y="190" width="79" height="35.72" rx="3" fill="#d7cfa9"/>
-<path d="M399 234.68L456.1 234.68" fill="none" stroke="#242c2b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M399 245.32L437.5 245.32" fill="none" stroke="#4e5e5b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="506" y="183" width="93" height="76" rx="10" fill="#fff8e9" stroke="#242c2b" stroke-width="2"/>
-<rect x="513" y="190" width="79" height="35.72" rx="3" fill="#c9bfcd"/>
-<path d="M514 234.68L571.1 234.68" fill="none" stroke="#242c2b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M514 245.32L552.5 245.32" fill="none" stroke="#4e5e5b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="40" y="311" fill="#242c2b" font-size="23" font-weight="500" text-anchor="start">Общий макет</text>
-<text x="276" y="311" fill="#242c2b" font-size="23" font-weight="500" text-anchor="start">Фото и текст для каждой</text>
+<defs><linearGradient id="rainy-example-backdrop" x1="0" x2="95%" y1="0" y2="100%"><stop stop-color="#1A293E"/><stop offset="1" stop-color="#111722"/></linearGradient></defs>
+<rect x="0" y="0" width="640" height="360" rx="0" fill="url(#rainy-example-backdrop)"/>
+<text x="30" y="48" fill="#E3EDFF" font-size="29" font-weight="700" text-anchor="start">Один шаблон для шести работ</text>
+<rect x="45" y="99" width="134" height="170" rx="10" fill="#202D40" stroke="#E3EDFF" stroke-width="2"/>
+<rect x="52" y="106" width="120" height="79.89999999999999" rx="3" fill="#41546E"/>
+<path d="M53 214.60000000000002L138.8 214.60000000000002" fill="none" stroke="#E3EDFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M53 238.4L112.0 238.4" fill="none" stroke="#A9BDD9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M195 182L251 182" fill="none" stroke="#92BBFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M242.6 187.4 L251.0 182.0 L242.6 176.6" fill="none" stroke="#92BBFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="276" y="87" width="93" height="76" rx="10" fill="#202D40" stroke="#E3EDFF" stroke-width="2"/>
+<rect x="283" y="94" width="79" height="35.72" rx="3" fill="#263D60"/>
+<path d="M284 138.68L341.1 138.68" fill="none" stroke="#E3EDFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M284 149.32L322.5 149.32" fill="none" stroke="#A9BDD9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="391" y="87" width="93" height="76" rx="10" fill="#202D40" stroke="#E3EDFF" stroke-width="2"/>
+<rect x="398" y="94" width="79" height="35.72" rx="3" fill="#355687"/>
+<path d="M399 138.68L456.1 138.68" fill="none" stroke="#E3EDFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M399 149.32L437.5 149.32" fill="none" stroke="#A9BDD9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="506" y="87" width="93" height="76" rx="10" fill="#202D40" stroke="#E3EDFF" stroke-width="2"/>
+<rect x="513" y="94" width="79" height="35.72" rx="3" fill="#445670"/>
+<path d="M514 138.68L571.1 138.68" fill="none" stroke="#E3EDFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M514 149.32L552.5 149.32" fill="none" stroke="#A9BDD9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="276" y="183" width="93" height="76" rx="10" fill="#202D40" stroke="#E3EDFF" stroke-width="2"/>
+<rect x="283" y="190" width="79" height="35.72" rx="3" fill="#2B5369"/>
+<path d="M284 234.68L341.1 234.68" fill="none" stroke="#E3EDFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M284 245.32L322.5 245.32" fill="none" stroke="#A9BDD9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="391" y="183" width="93" height="76" rx="10" fill="#202D40" stroke="#E3EDFF" stroke-width="2"/>
+<rect x="398" y="190" width="79" height="35.72" rx="3" fill="#43577E"/>
+<path d="M399 234.68L456.1 234.68" fill="none" stroke="#E3EDFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M399 245.32L437.5 245.32" fill="none" stroke="#A9BDD9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="506" y="183" width="93" height="76" rx="10" fill="#202D40" stroke="#E3EDFF" stroke-width="2"/>
+<rect x="513" y="190" width="79" height="35.72" rx="3" fill="#514D72"/>
+<path d="M514 234.68L571.1 234.68" fill="none" stroke="#E3EDFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M514 245.32L552.5 245.32" fill="none" stroke="#A9BDD9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40" y="311" fill="#E3EDFF" font-size="23" font-weight="500" text-anchor="start">Общий макет</text>
+<text x="276" y="311" fill="#E3EDFF" font-size="23" font-weight="500" text-anchor="start">Фото и текст для каждой</text>
+<rect x="3" y="3" width="634" height="354" rx="14" fill="none" stroke="#718FB9" stroke-opacity=".33"/>
 </svg>

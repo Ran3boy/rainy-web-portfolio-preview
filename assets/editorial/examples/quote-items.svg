@@ -1,17 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="system-ui, Arial, Helvetica, sans-serif">
 <title>Учебный пример строк запроса на разные втулки</title>
-<rect x="0" y="0" width="640" height="360" rx="0" fill="#f5eee2"/>
-<text x="30" y="48" fill="#242c2b" font-size="29" font-weight="700" text-anchor="start">Фрагмент запроса поставщику</text>
-<rect x="31" y="83" width="578" height="244" rx="10" fill="#fff8e9" stroke="#242c2b" stroke-width="2"/>
-<text x="55" y="128" fill="#242c2b" font-size="26" font-weight="700" text-anchor="start">В запросе две позиции</text>
-<path d="M55 150L585 150" fill="none" stroke="#4e5e5b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="57" y="186" fill="#4e5e5b" font-size="22" font-weight="500" text-anchor="start">Артикул</text>
-<text x="236" y="186" fill="#4e5e5b" font-size="22" font-weight="500" text-anchor="start">Изделие</text>
-<text x="581" y="186" fill="#4e5e5b" font-size="23" font-weight="500" text-anchor="end">Количество</text>
-<text x="57" y="237" fill="#126458" font-size="27" font-weight="700" text-anchor="start">ВТ-06</text>
-<text x="235" y="237" fill="#242c2b" font-size="25" font-weight="500" text-anchor="start">Втулка М6</text>
-<text x="580" y="237" fill="#242c2b" font-size="26" font-weight="700" text-anchor="end">40 шт.</text>
-<text x="57" y="291" fill="#126458" font-size="27" font-weight="700" text-anchor="start">ВТ-08</text>
-<text x="235" y="291" fill="#242c2b" font-size="25" font-weight="500" text-anchor="start">Втулка М8</text>
-<text x="580" y="291" fill="#242c2b" font-size="26" font-weight="700" text-anchor="end">12 шт.</text>
+<defs><linearGradient id="rainy-example-backdrop" x1="0" x2="95%" y1="0" y2="100%"><stop stop-color="#1A293E"/><stop offset="1" stop-color="#111722"/></linearGradient></defs>
+<rect x="0" y="0" width="640" height="360" rx="0" fill="url(#rainy-example-backdrop)"/>
+<text x="30" y="48" fill="#E3EDFF" font-size="29" font-weight="700" text-anchor="start">Фрагмент запроса поставщику</text>
+<rect x="31" y="83" width="578" height="244" rx="10" fill="#202D40" stroke="#E3EDFF" stroke-width="2"/>
+<text x="55" y="128" fill="#E3EDFF" font-size="26" font-weight="700" text-anchor="start">В запросе две позиции</text>
+<path d="M55 150L585 150" fill="none" stroke="#A9BDD9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="57" y="186" fill="#A9BDD9" font-size="22" font-weight="500" text-anchor="start">Артикул</text>
+<text x="236" y="186" fill="#A9BDD9" font-size="22" font-weight="500" text-anchor="start">Изделие</text>
+<text x="581" y="186" fill="#A9BDD9" font-size="23" font-weight="500" text-anchor="end">Количество</text>
+<text x="57" y="237" fill="#92BBFF" font-size="27" font-weight="700" text-anchor="start">ВТ-06</text>
+<text x="235" y="237" fill="#E3EDFF" font-size="25" font-weight="500" text-anchor="start">Втулка М6</text>
+<text x="580" y="237" fill="#E3EDFF" font-size="26" font-weight="700" text-anchor="end">40 шт.</text>
+<text x="57" y="291" fill="#92BBFF" font-size="27" font-weight="700" text-anchor="start">ВТ-08</text>
+<text x="235" y="291" fill="#E3EDFF" font-size="25" font-weight="500" text-anchor="start">Втулка М8</text>
+<text x="580" y="291" fill="#E3EDFF" font-size="26" font-weight="700" text-anchor="end">12 шт.</text>
+<rect x="3" y="3" width="634" height="354" rx="14" fill="none" stroke="#718FB9" stroke-opacity=".33"/>
 </svg>

@@ -1,13 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="system-ui, Arial, Helvetica, sans-serif">
 <title>Учебное пересечение двух выдач для запросов о монтаже</title>
-<rect x="0" y="0" width="640" height="360" rx="0" fill="#f5eee2"/>
-<text x="30" y="48" fill="#242c2b" font-size="29" font-weight="700" text-anchor="start">Какие страницы встретились дважды?</text>
-<circle cx="261" cy="187" r="103" fill="#c6ddd1" stroke="#126458" stroke-width="2"/>
-<circle cx="379" cy="187" r="103" fill="#e8cdb8" stroke="#aa462d" stroke-width="2"/>
-<path d="M320 102.56 A103 103 0 0 1 320 271.44 A103 103 0 0 1 320 102.56" fill="#edc576" stroke="#242c2b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="218" y="198" fill="#242c2b" font-size="27" font-weight="700" text-anchor="middle">Г, Д</text>
-<text x="418" y="198" fill="#242c2b" font-size="27" font-weight="700" text-anchor="middle">Е, Ж</text>
-<text x="320" y="196" fill="#242c2b" font-size="25" font-weight="700" text-anchor="middle">А Б В</text>
-<text x="156" y="314" fill="#242c2b" font-size="26" font-weight="600" text-anchor="middle">Установка</text>
-<text x="462" y="314" fill="#242c2b" font-size="26" font-weight="600" text-anchor="middle">Монтаж, цена</text>
+<defs><linearGradient id="rainy-example-backdrop" x1="0" x2="95%" y1="0" y2="100%"><stop stop-color="#1A293E"/><stop offset="1" stop-color="#111722"/></linearGradient></defs>
+<rect x="0" y="0" width="640" height="360" rx="0" fill="url(#rainy-example-backdrop)"/>
+<text x="30" y="48" fill="#E3EDFF" font-size="29" font-weight="700" text-anchor="start">Какие страницы встретились дважды?</text>
+<circle cx="261" cy="187" r="103" fill="#263D60" stroke="#92BBFF" stroke-width="2"/>
+<circle cx="379" cy="187" r="103" fill="#3B3556" stroke="#C9B0E8" stroke-width="2"/>
+<path d="M320 102.56 A103 103 0 0 1 320 271.44 A103 103 0 0 1 320 102.56" fill="#355687" stroke="#E3EDFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="218" y="198" fill="#E3EDFF" font-size="27" font-weight="700" text-anchor="middle">Г, Д</text>
+<text x="418" y="198" fill="#E3EDFF" font-size="27" font-weight="700" text-anchor="middle">Е, Ж</text>
+<text x="320" y="196" fill="#E3EDFF" font-size="25" font-weight="700" text-anchor="middle">А Б В</text>
+<text x="156" y="314" fill="#E3EDFF" font-size="26" font-weight="600" text-anchor="middle">Установка</text>
+<text x="462" y="314" fill="#E3EDFF" font-size="26" font-weight="600" text-anchor="middle">Монтаж, цена</text>
+<rect x="3" y="3" width="634" height="354" rx="14" fill="none" stroke="#718FB9" stroke-opacity=".33"/>
 </svg>

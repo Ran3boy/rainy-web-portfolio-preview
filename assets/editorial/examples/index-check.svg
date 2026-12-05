@@ -1,18 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="system-ui, Arial, Helvetica, sans-serif">
 <title>Три отдельные проверки после изменения страницы</title>
-<rect x="0" y="0" width="640" height="360" rx="0" fill="#f5eee2"/>
-<text x="30" y="48" fill="#242c2b" font-size="29" font-weight="700" text-anchor="start">Что проверить после правки</text>
-<path d="M74 164L548 164" fill="none" stroke="#4e5e5b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 7"/>
-<circle cx="77" cy="164" r="32" fill="#fff8e9" stroke="#242c2b" stroke-width="2"/>
-<text x="77" y="174" fill="#242c2b" font-size="29" font-weight="700" text-anchor="middle">1</text>
-<text x="77" y="242" fill="#242c2b" font-size="25" font-weight="700" text-anchor="middle">Правка</text>
-<text x="77" y="274" fill="#4e5e5b" font-size="24" font-weight="500" text-anchor="middle">на сайте</text>
-<circle cx="319" cy="164" r="32" fill="#fff8e9" stroke="#242c2b" stroke-width="2"/>
-<text x="319" y="174" fill="#242c2b" font-size="29" font-weight="700" text-anchor="middle">2</text>
-<text x="319" y="242" fill="#242c2b" font-size="25" font-weight="700" text-anchor="middle">Новый</text>
-<text x="319" y="274" fill="#4e5e5b" font-size="24" font-weight="500" text-anchor="middle">обход</text>
-<circle cx="556" cy="164" r="32" fill="#126458" stroke="#242c2b" stroke-width="2"/>
-<text x="556" y="174" fill="#fff8e9" font-size="29" font-weight="700" text-anchor="middle">3</text>
-<text x="556" y="242" fill="#242c2b" font-size="25" font-weight="700" text-anchor="middle">Статус</text>
-<text x="556" y="274" fill="#4e5e5b" font-size="24" font-weight="500" text-anchor="middle">в индексе</text>
+<defs><linearGradient id="rainy-example-backdrop" x1="0" x2="95%" y1="0" y2="100%"><stop stop-color="#1A293E"/><stop offset="1" stop-color="#111722"/></linearGradient></defs>
+<rect x="0" y="0" width="640" height="360" rx="0" fill="url(#rainy-example-backdrop)"/>
+<text x="30" y="48" fill="#E3EDFF" font-size="29" font-weight="700" text-anchor="start">Что проверить после правки</text>
+<path d="M74 164L548 164" fill="none" stroke="#A9BDD9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 7"/>
+<circle cx="77" cy="164" r="32" fill="#202D40" stroke="#E3EDFF" stroke-width="2"/>
+<text x="77" y="174" fill="#E3EDFF" font-size="29" font-weight="700" text-anchor="middle">1</text>
+<text x="77" y="242" fill="#E3EDFF" font-size="25" font-weight="700" text-anchor="middle">Правка</text>
+<text x="77" y="274" fill="#A9BDD9" font-size="24" font-weight="500" text-anchor="middle">на сайте</text>
+<circle cx="319" cy="164" r="32" fill="#202D40" stroke="#E3EDFF" stroke-width="2"/>
+<text x="319" y="174" fill="#E3EDFF" font-size="29" font-weight="700" text-anchor="middle">2</text>
+<text x="319" y="242" fill="#E3EDFF" font-size="25" font-weight="700" text-anchor="middle">Новый</text>
+<text x="319" y="274" fill="#A9BDD9" font-size="24" font-weight="500" text-anchor="middle">обход</text>
+<circle cx="556" cy="164" r="32" fill="#92BBFF" stroke="#E3EDFF" stroke-width="2"/>
+<text x="556" y="174" fill="#202D40" font-size="29" font-weight="700" text-anchor="middle">3</text>
+<text x="556" y="242" fill="#E3EDFF" font-size="25" font-weight="700" text-anchor="middle">Статус</text>
+<text x="556" y="274" fill="#A9BDD9" font-size="24" font-weight="500" text-anchor="middle">в индексе</text>
+<rect x="3" y="3" width="634" height="354" rx="14" fill="none" stroke="#718FB9" stroke-opacity=".33"/>
 </svg>

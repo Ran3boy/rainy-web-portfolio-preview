@@ -1,21 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="system-ui, Arial, Helvetica, sans-serif">
 <title>Разбор трёх UTM-параметров тестовой ссылки</title>
-<rect x="0" y="0" width="640" height="360" rx="0" fill="#eadcc7"/>
-<rect x="24" y="22" width="592" height="316" rx="13" fill="#fff8e9" stroke="#242c2b" stroke-width="2"/>
-<text x="49" y="72" fill="#242c2b" font-size="30" font-weight="700" text-anchor="start">Из чего состоит тестовая метка</text>
-<path d="M49 102L586 102" fill="none" stroke="#eadcc7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="49" y="136" fill="#242c2b" font-size="25" font-weight="500" text-anchor="start">utm_source</text>
-<text x="247" y="136" fill="#4e5e5b" font-size="24" font-weight="500" text-anchor="start">=</text>
-<text x="281" y="136" fill="#126458" font-size="25" font-weight="700" text-anchor="start">yandex</text>
-<text x="584" y="136" fill="#4e5e5b" font-size="23" font-weight="500" text-anchor="end">Источник</text>
-<path d="M49 176L586 176" fill="none" stroke="#eadcc7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="49" y="210" fill="#242c2b" font-size="25" font-weight="500" text-anchor="start">utm_medium</text>
-<text x="247" y="210" fill="#4e5e5b" font-size="24" font-weight="500" text-anchor="start">=</text>
-<text x="281" y="210" fill="#126458" font-size="25" font-weight="700" text-anchor="start">cpc</text>
-<text x="584" y="210" fill="#4e5e5b" font-size="23" font-weight="500" text-anchor="end">Канал</text>
-<path d="M49 250L586 250" fill="none" stroke="#eadcc7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="49" y="284" fill="#242c2b" font-size="25" font-weight="500" text-anchor="start">utm_campaign</text>
-<text x="247" y="284" fill="#4e5e5b" font-size="24" font-weight="500" text-anchor="start">=</text>
-<text x="281" y="284" fill="#126458" font-size="25" font-weight="700" text-anchor="start">check_launch</text>
-<text x="584" y="284" fill="#4e5e5b" font-size="23" font-weight="500" text-anchor="end">Кампания</text>
+<defs><linearGradient id="rainy-example-backdrop" x1="0" x2="95%" y1="0" y2="100%"><stop stop-color="#1A293E"/><stop offset="1" stop-color="#111722"/></linearGradient></defs>
+<rect x="0" y="0" width="640" height="360" rx="0" fill="url(#rainy-example-backdrop)"/>
+<rect x="24" y="22" width="592" height="316" rx="13" fill="#202D40" stroke="#E3EDFF" stroke-width="2"/>
+<text x="49" y="72" fill="#E3EDFF" font-size="30" font-weight="700" text-anchor="start">Из чего состоит тестовая метка</text>
+<path d="M49 102L586 102" fill="none" stroke="#41546E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="49" y="136" fill="#E3EDFF" font-size="25" font-weight="500" text-anchor="start">utm_source</text>
+<text x="247" y="136" fill="#A9BDD9" font-size="24" font-weight="500" text-anchor="start">=</text>
+<text x="281" y="136" fill="#92BBFF" font-size="25" font-weight="700" text-anchor="start">yandex</text>
+<text x="584" y="136" fill="#A9BDD9" font-size="23" font-weight="500" text-anchor="end">Источник</text>
+<path d="M49 176L586 176" fill="none" stroke="#41546E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="49" y="210" fill="#E3EDFF" font-size="25" font-weight="500" text-anchor="start">utm_medium</text>
+<text x="247" y="210" fill="#A9BDD9" font-size="24" font-weight="500" text-anchor="start">=</text>
+<text x="281" y="210" fill="#92BBFF" font-size="25" font-weight="700" text-anchor="start">cpc</text>
+<text x="584" y="210" fill="#A9BDD9" font-size="23" font-weight="500" text-anchor="end">Канал</text>
+<path d="M49 250L586 250" fill="none" stroke="#41546E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="49" y="284" fill="#E3EDFF" font-size="25" font-weight="500" text-anchor="start">utm_campaign</text>
+<text x="247" y="284" fill="#A9BDD9" font-size="24" font-weight="500" text-anchor="start">=</text>
+<text x="281" y="284" fill="#92BBFF" font-size="25" font-weight="700" text-anchor="start">check_launch</text>
+<text x="584" y="284" fill="#A9BDD9" font-size="23" font-weight="500" text-anchor="end">Кампания</text>
+<rect x="3" y="3" width="634" height="354" rx="14" fill="none" stroke="#718FB9" stroke-opacity=".33"/>
 </svg>
