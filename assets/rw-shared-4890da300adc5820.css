@@ -885,7 +885,8 @@ html.ct-locked { overflow: hidden; scrollbar-gutter: stable; }
 }
 
 .rw-service-artwork-copy { min-width: 0; }
-.do-hero > .rw-service-artwork-copy { display: block; margin-top: 0; }
+.do-hero > :is(.rw-service-artwork-copy, .rw-service-artwork) { margin-top: 0; }
+.do-hero > .rw-service-artwork-copy { display: block; }
 .rw-service-artwork-copy > h1 + :is(div, p) { margin-top: clamp(15px, 2.15vw, 26px); }
 .rw-service-artwork-copy .do-primary { margin-top: 15px; }
 .sp-pf-head .rw-service-artwork-copy > p {
