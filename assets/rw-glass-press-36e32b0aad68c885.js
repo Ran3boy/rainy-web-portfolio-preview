@@ -1,7 +1,7 @@
 (() => {
   const motion = matchMedia("(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) and (forced-colors: none)");
   const surfaces = [
-    ".ww-advertising", ".ww-report", ".ww-reel-case", ".quote-sheet", ".eg-card", ".sd-panels", ".rw-lead-card", ".rw-related-card",
+    ".ww-advertising", ".ww-report", ".quote-sheet", ".sd-panels", ".ww-reel-case", ".eg-card", ".rw-lead-card", ".rw-related-card",
     ".lc-spread", ".da-spread", ".case-site-feature", ".mc-work", ".mc-archive-entry", ".ec-volt-edition",
     ".mc-result:not(.mc-svyatsy .mc-result)", ".paid-case-teaser", ".case-sequence > a",
     ".sd-surface", ".sl-commission", ".sl-delivery", ".sh-proof", ".sh-seo-implementation",
@@ -16,6 +16,85 @@
   const settling = new Map();
   let active;
   let frame = 0;
+
+  function observeReflections() {
+    if (!window.IntersectionObserver || !Element.prototype.animate) return;
+    const rowSelector = ".ww-highlights, .h-reasons > ul";
+    const reflectiveSurfaces = ".ww-advertising, .ww-report, .h-reasons > ul > li, .quote-sheet, .sd-panels";
+    const cards = new Map();
+    const groups = new Map();
+    const preference = matchMedia("(prefers-reduced-motion: no-preference) and (forced-colors: none)");
+    const threshold = .18;
+    const observer = new IntersectionObserver(entries => {
+      const updatedGroups = new Set();
+      for (const entry of entries) {
+        const card = cards.get(entry.target);
+        const { group } = card;
+        card.visible = entry.isIntersecting && entry.intersectionRatio >= threshold;
+        if (!card.visible && group.running?.card === card) group.running.animation.cancel();
+        updatedGroups.add(group);
+      }
+      for (const group of updatedGroups) advance(group);
+    }, { threshold });
+
+    function advance(group) {
+      if (group.running || !preference.matches || document.hidden) return;
+      const card = group.cards.find(item => item.visible && !item.started);
+      if (!card) return;
+
+      card.started = true;
+      const animation = card.light.animate([
+        { transform: "translate3d(-52%, 0, 0)", opacity: .78 },
+        { transform: "translate3d(65%, 0, 0)", opacity: .78 },
+      ], { duration: 1320, easing: "cubic-bezier(.22,.61,.36,1)" });
+      group.running = { card, animation };
+
+      function next() {
+        observer.unobserve(card.target);
+        group.running = null;
+        advance(group);
+      }
+      animation.finished.then(next, next);
+    }
+
+    function updateObservation() {
+      if (preference.matches && !document.hidden) {
+        for (const card of cards.values()) {
+          if (!card.started) observer.observe(card.target);
+        }
+        return;
+      }
+
+      observer.disconnect();
+      for (const card of cards.values()) card.visible = false;
+      for (const group of groups.values()) group.running?.animation.cancel();
+    }
+
+    for (const surface of document.querySelectorAll(reflectiveSurfaces)) {
+      const clip = document.createElement("span");
+      const light = document.createElement("span");
+      clip.className = "glass-reflection-clip";
+      clip.setAttribute("aria-hidden", "true");
+      light.className = "glass-reflection-light";
+      clip.append(light);
+      surface.prepend(clip);
+      surface.classList.add("glass-reflective");
+      const row = surface.closest(rowSelector) || surface;
+      if (!groups.has(row)) groups.set(row, { cards: [], running: null });
+      const group = groups.get(row);
+      // The service artwork covers the glass. Observe the text area.
+      const target = surface.querySelector(".sd-copy") || surface;
+      const card = { group, light, target, visible: false, started: false };
+      group.cards.push(card);
+      cards.set(target, card);
+    }
+    if (!cards.size) return;
+    preference.addEventListener("change", updateObservation);
+    document.addEventListener("visibilitychange", updateObservation);
+    updateObservation();
+  }
+
+  observeReflections();
 
   const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
 
