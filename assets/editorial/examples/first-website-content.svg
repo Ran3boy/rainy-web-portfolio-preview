@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 512 288" font-family="system-ui, Arial, sans-serif">
+  <title>Структура первого сайта на примере ремонта обуви</title>
+  <rect x="1" y="1" width="510" height="286" rx="12" fill="#141922" stroke="#3D4A60" stroke-width="2"/>
+
+  <rect x="21" y="18" width="470" height="113" rx="9" fill="#232E40" stroke="#536B92"/>
+  <text x="41" y="52" fill="#B8CEFF" font-size="22" font-weight="560">Первый экран</text>
+  <text x="41" y="97" fill="#F1F5FF" font-size="28" font-weight="690">Ремонт обуви</text>
+  <rect x="248" y="65" width="230" height="46" rx="7" fill="#A6C3FF"/>
+  <text x="363" y="95" fill="#101C31" font-size="20" font-weight="635" text-anchor="middle">Уточнить стоимость</text>
+
+  <path d="M256 135v15m-5-5 5 5 5-5" fill="none" stroke="#A6C3FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="21" y="156" width="470" height="114" rx="9" fill="#1C2431" stroke="#3D4A60"/>
+  <path d="M41 194h430M41 232h430" stroke="#3D4A60"/>
+  <g fill="#E7EFFF" font-size="23" font-weight="570">
+    <text x="41" y="183">Что ремонтируем</text>
+    <text x="41" y="221">Фото работ и условия</text>
+    <text x="41" y="259">Контакты</text>
+  </g>
+</svg>
