@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 480 270">
+  <rect x=".5" y=".5" width="479" height="269" rx="14" fill="#171c26" stroke="#424c5c"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="24" y="33" fill="#bacbec" font-size="16" font-weight="600">Условный план работ</text>
+    <rect x="22" y="52" width="436" height="58" rx="8" fill="#263752"/>
+    <rect x="22" y="123" width="436" height="58" rx="8" fill="#202937"/>
+    <rect x="22" y="194" width="436" height="58" rx="8" fill="#202937"/>
+    <g fill="#b9d1ff" font-size="16" font-weight="600">
+      <text x="36" y="76">Сначала</text>
+      <text x="36" y="147">После проверки записи</text>
+      <text x="36" y="218">Отложено</text>
+    </g>
+    <g fill="#e1e9fa" font-size="19" font-weight="600">
+      <text x="36" y="98">Восстановить запись с телефона</text>
+      <text x="36" y="169">Доработать страницу обслуживания</text>
+      <text x="36" y="240">Новые страницы по районам</text>
+    </g>
+  </g>
+</svg>
