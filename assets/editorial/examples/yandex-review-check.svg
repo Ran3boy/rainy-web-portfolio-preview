@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="system-ui, Arial, sans-serif">
+  <title>Что делать, если отзыв ещё не появился</title>
+  <defs>
+    <linearGradient id="backdrop" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#1A293E"/>
+      <stop offset="1" stop-color="#111722"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="638" height="358" rx="13" fill="url(#backdrop)" stroke="#3D5070" stroke-width="2"/>
+  <text x="29" y="49" fill="#E3EDFF" font-size="32" font-weight="700">Что делать после отправки</text>
+  <rect x="27" y="77" width="586" height="79" rx="8" fill="#253447"/>
+  <rect x="27" y="163" width="586" height="79" rx="8" fill="#253447"/>
+  <rect x="27" y="249" width="586" height="84" rx="8" fill="#253447"/>
+  <g fill="none" stroke="#93B8FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M279 117h34m-9-9 9 9-9 9"/>
+    <path d="M279 202h34m-9-9 9 9-9 9"/>
+    <path d="M279 290h34m-9-9 9 9-9 9"/>
+  </g>
+  <g fill="#F1F6FF" font-size="30" font-weight="650">
+    <text x="45" y="127">На проверке</text>
+    <text x="45" y="198"><tspan>Отзыв</tspan><tspan x="45" dy="30">отклонили</tspan></text>
+    <text x="45" y="286"><tspan>Не видно</tspan><tspan x="45" dy="31">в карточке</tspan></text>
+  </g>
+  <g fill="#D5E4FD" font-size="29" font-weight="500">
+    <text x="342" y="127">Дождаться решения</text>
+    <text x="342" y="212">Сверить правила</text>
+    <text x="342" y="300">Проверить филиал</text>
+  </g>
+</svg>
