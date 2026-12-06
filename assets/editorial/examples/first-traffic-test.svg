@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 480 270">
+  <rect x=".5" y=".5" width="479" height="269" rx="14" fill="#171c26" stroke="#424c5c"/>
+  <path d="M17 51H463M17 103H463M17 155H463M17 207H463M224 16V253M348 16V253" fill="none" stroke="#424c5c"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="30" y="35" fill="#bccce9" font-size="16" font-weight="600">Условный пример</text>
+    <g fill="#e1e9fa" font-size="18" font-weight="600" text-anchor="middle">
+      <text x="286" y="36">Реклама</text>
+      <text x="406" y="36">Партнёр</text>
+    </g>
+    <g fill="#e1e9fa" font-size="19">
+      <text x="30" y="85">Визиты</text>
+      <text x="30" y="137">Нажатия на связь</text>
+      <text x="30" y="189">Обращения</text>
+      <text x="30" y="241">Подходящие</text>
+    </g>
+    <g fill="#bac8df" font-size="23" font-weight="600" text-anchor="middle">
+      <text x="286" y="85">80</text><text x="406" y="85">35</text>
+      <text x="286" y="137">9</text><text x="406" y="137">7</text>
+      <text x="286" y="189">3</text><text x="406" y="189">4</text>
+    </g>
+    <g fill="#a8c4ff" font-size="24" font-weight="700" text-anchor="middle">
+      <text x="286" y="241">2</text><text x="406" y="241">3</text>
+    </g>
+  </g>
+</svg>
