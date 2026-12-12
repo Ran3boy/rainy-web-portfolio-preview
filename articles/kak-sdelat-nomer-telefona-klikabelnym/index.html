@@ -43,7 +43,10 @@
       <p>Подставьте свой номер в обе части. Если российский номер записан с начальной <code>8</code> и десятью цифрами после неё, в адресе ссылки замените начальную <code>8</code> на <code>+7</code> и уберите из адреса пробелы, скобки и дефисы. Если у отдела есть добавочный, напишите его рядом со ссылкой, чтобы посетитель увидел, какие цифры нужно набрать после соединения. <a href="https://www.rfc-editor.org/rfc/rfc3966.html#section-5.1.4">Формат адреса в RFC 3966</a>. <a href="https://www.itu.int/oth/T02020000AD/en">План нумерации России</a>. <a href="https://www.nanpa.com/numbering/555-line-numbers">Диапазон вымышленных номеров из примера</a>.</p>
       <figure class="ed-example">
     <img src="/rainy-web-portfolio-preview/assets/editorial/examples/clickable-phone-example.webp" alt="Вымышленный номер в двух частях ссылки. Адрес tel:+12025550147. Номер, видимый на странице, +1 (202) 555-0147." width="1000" height="667" loading="lazy" decoding="async">
-  </figure></section><section aria-labelledby="cms"><h2 id="cms">Как сделать ссылку в WordPress и Tilda</h2>
+  </figure>
+      <p><strong>Добавочный в адресе ссылки.</strong> В этом примере с тем же вымышленным номером «доб. 123» видно на странице, а <code>;ext=123</code> записано в <code>href</code>.</p>
+      <p><code>&lt;a href="tel:+12025550147;ext=123"&gt;+1 (202) 555-0147, доб. 123&lt;/a&gt;</code></p>
+      <p>На своей странице <a href="#proverka">откройте код элемента без звонка</a> и сверьте цифры после <code>;ext=</code> в атрибуте <code>href</code> с добавочным в подписи. Если добавочный указан только в подписи, он остаётся текстом. Стандарт описывает формат адреса. Автоматический набор добавочного зависит от приложения. <a href="https://www.rfc-editor.org/rfc/rfc3966.html#section-5.3">Добавочные номера в RFC 3966</a>.</p></section><section aria-labelledby="cms"><h2 id="cms">Как сделать ссылку в WordPress и Tilda</h2>
       <h3>Номер в блоке «Абзац» WordPress</h3>
       <ol>
         <li>Откройте нужную страницу в редакторе блоков. В блоке «Абзац» напишите номер в удобном для чтения виде и выделите его целиком.</li>
